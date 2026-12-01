@@ -1,0 +1,609 @@
+{
+  "tarih": "2026-12-01",
+  "tarihMetni": "1 Aralık 2026, Salı",
+  "sayi": 30,
+  "notlar": "Rakamlar 30 Kasım Pazartesi kapanışı; Bitcoin 7/24 işlem gördüğü için gün içi değerdir",
+  "gununOzeti": "Borsa İstanbul pazartesi günü %0,29 düşüşle 10.944,88 puanda kapandı. Merkez Bankası'nın toplam rezervlerinin üç haftada yaklaşık 24,1 milyar dolar azaldığı tahmin ediliyor. Bugün kredi kartı faizlerinde indirim yürürlüğe giriyor.",
+  "manset": {
+    "ustBaslik": "Merkez Bankası",
+    "baslik": "TCMB rezervleri üç haftada yaklaşık 24 milyar dolar eridi",
+    "spot": "Matriks Haber'in hesabına göre toplam rezervler 27 Kasım haftasında yaklaşık 5 milyar dolar azalarak 137 milyar dolara indi. Teyit edilirse bu, Mayıs 2024'ten beri en düşük seviye olacak. Rezerv, ülkenin kasasındaki döviz ve altındır.",
+    "ozet": [
+      "Üç haftalık toplam düşüşün 24,1 milyar dolar olduğu tahmin ediliyor.",
+      "Bu bir hesaplamadır; TCMB'nin resmî haftalık verisiyle netleşecek.",
+      "BIST 100 pazartesi %0,29 düşüşle 10.944,88'de kapandı.",
+      "Kredi kartı faizi bugünden itibaren %2,94 aylık oldu."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Vergi",
+      "baslik": "Vergi borcuna %18 faizle 72 aya kadar taksit hazırlığı",
+      "spot": "Hazine ve Maliye Bakanlığı'nın tecil faizini %29'dan %18'e indirmeyi planladığı bildirildi. Düzenleme henüz yayımlanmadı."
+    },
+    {
+      "ustBaslik": "Asgari Ücret",
+      "baslik": "Asgari ücret komisyonunun gelecek hafta toplanması bekleniyor",
+      "spot": "Gözler geçen yıl masaya oturmayan TÜRK-İŞ'in bu yılki kararında. Tarih resmen açıklanmadı."
+    },
+    {
+      "ustBaslik": "Bankalar",
+      "baslik": "Bankaların 10 aylık net kârı 858 milyar lirayı aştı",
+      "spot": "BDDK verilerine göre kâr geçen yılın aynı dönemine göre %9,9 arttı. Bankacılar ise artan fonlama maliyetinden şikâyetçi."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "10.945",
+      "degisim": "%0,29",
+      "yon": "down",
+      "neden": "Endeks pazartesi küçük bir düşüşle kapandı. Hisse alıp tutanlar için gün sakin geçti. (tek kaynak)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "50,81",
+      "degisim": "%0,07",
+      "yon": "up",
+      "neden": "Kur yavaş yavaş yükselmeye devam ediyor. Dolar borcu ya da ithal ürün maliyeti olanlar için bu, küçük ama sürekli bir artış demek. (tek kaynak; gün içi kotasyonlar 50,80-50,82)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,37",
+      "degisim": "%0,64",
+      "yon": "down",
+      "neden": "Euro bir önceki güne göre ucuzladı. Euro ile geliri ya da borcu olanlar için kur farkı yaratır. (tek kaynak)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "5.992",
+      "degisim": "%0,86",
+      "yon": "up",
+      "neden": "Ons altın ve dolar kuru gram fiyatını belirler. Kapalıçarşı'da 5.943 civarı da görüldü; kaynaklar arasında fark var. (tek kaynak)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.668 $",
+      "degisim": "%0,79",
+      "yon": "up",
+      "neden": "Altın dar bir aralıkta yükseldi. Bu, Türkiye'de gram altın fiyatını da etkiler."
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "44 $",
+      "degisim": "%1,78",
+      "yon": "up",
+      "neden": "Gümüş gün içinde değer kazandı; rakam öğle saatine aittir. (tek kaynak)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "58.939 $",
+      "degisim": "%1,94",
+      "yon": "down",
+      "neden": "Bitcoin kasımda yaklaşık %24 düşerek son dört yılın en sert aylık kaybına hazırlanıyor (CNBC-e). Çok oynak bir varlık olduğunu unutmamak gerekir. (tek kaynak)"
+    },
+    {
+      "ad": "S&P 500",
+      "deger": "7.345",
+      "degisim": "%0,65",
+      "yon": "up",
+      "neden": "ABD'nin 500 büyük şirketlik endeksi, yapay zekâ hisselerindeki toparlanmayla yükseldi. Küresel risk iştahı Türk borsasını da etkileyebilir."
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "24.479",
+      "degisim": "%1,45",
+      "yon": "up",
+      "neden": "Teknoloji ağırlıklı endeks çip şirketlerinin öncülüğünde yükseldi, ancak kasım ayını yaklaşık %4 düşüşle kapattı."
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "Yeni bir kurum tahmini bu sabah doğrulanamadı.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. %36 bilgisi önceki sayılarımıza dayanıyor, yeniden doğrulanamadı. Para Politikası Kurulu 10 Aralık'ta toplanacak."
+    },
+    {
+      "kurum": "Kredi kartı referans faizi",
+      "mevcut": "%2,94 (aylık, 1 Aralık'tan itibaren)",
+      "beklenti": "Önceki oran %3,11",
+      "not": "TCMB'nin üç yıl sonraki ilk indirimi bugün yürürlükte. Borcunuzu kapatmanın yerini tutmaz ama maliyeti biraz azaltır."
+    },
+    {
+      "kurum": "Vergi tecil faizi",
+      "mevcut": "%29 (yıllık)",
+      "beklenti": "%18'e indirilmesi planlanıyor",
+      "not": "Düzenleme henüz yayımlanmadı; hangi borçların kapsanacağı belli değil."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki haftalar",
+      "ozet": "Altının yönü için kurumlar temkinli; kesin bir görüş birliği yok.",
+      "neden": "ABD'de faiz artırımı konuşuluyor. Faiz artarsa altın tutmanın cazibesi azalabilir. Dolar zayıflarsa altın destek bulabilir.",
+      "kimDiyor": "Equiti analistleri son yükselişin altının görünümünden çok zorunlu satışların azalmasını yansıtabileceğini söylemişti (Longbridge/MLQ aktarımı, 27 Kasım). Commerzbank 2027 sonu için ons altın 4.100 dolar demişti (önceki sayımız).",
+      "kaynak": {
+        "ad": "Longbridge",
+        "url": "https://longbridge.com/en/news/307064405"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Konut için yeni bir kurum fiyat tahmini yok; finansman yapısı değişiyor.",
+      "neden": "Tasarruf finansman şirketlerinin konut finansmanındaki payı %15'e yaklaştı. Kredi faizleri yüksek kalırsa ev almak zorlaşabilir, düşerse talep canlanabilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. TCMB Konut Fiyat Endeksi ekimde yıllık artışın %21,1'e indiğini göstermişti (önceki sayımızdaki veri).",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da veri bulunamadı.",
+      "neden": "Satışa çıkan arsa sayısı arttıkça bölgesel fiyatlar etkilenebilir; TOKİ 61 ilde 725 arsayı açık artırmayla satışa çıkarmıştı.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, Kasım ortası).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Taşıt alımında tasarruf finansman şirketleri öne çıkıyor; fiyat için yeni bir kurum tahmini yok.",
+      "neden": "Bu şirketlerin taşıt finansmanındaki payı %75'i aştı. Kredi koşulları sıkı kaldıkça insanlar alternatif finansman yollarına yöneliyor; bu da fiyatları etkileyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor (Habertürk, TCMB Finansal İstikrar Raporu'na dayanarak, 27 Kasım).",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+      }
+    },
+    {
+      "konu": "Akaryakıt",
+      "yon": "belirsiz",
+      "vade": "Bu hafta",
+      "ozet": "Sektör kaynakları motorinde zam, benzin ve LPG'de indirim ihtimalinden söz ediyor.",
+      "neden": "Pompa fiyatları ham petrol ve döviz kuruna göre değişir. Dizel kullanan araç sahipleri ve taşımacılık maliyetleri etkilenebilir.",
+      "kimDiyor": "Ekonomim, sektör kaynaklarına dayanarak motorine iki günde toplam 5,52 TL zam gündemde olduğunu yazdı; resmî bir açıklama değil.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/motorine-cifte-zam-benzin-ve-lpgye-indirim-bekleniyor-tarih-belli-oldu-haberi-934332"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Rezervler",
+    "baslik": "Merkez Bankası'nın kasası neden küçülüyor?",
+    "spot": "Rezerv, bir ülkenin elindeki döviz ve altın stokudur. Üç haftada yaklaşık 24 milyar dolar azaldığı tahmin ediliyor.",
+    "paragraflar": [
+      "Matriks Haber'in analitik bilanço verilerinden yaptığı hesaplamaya göre TCMB'nin toplam rezervleri 27 Kasım haftasında yaklaşık 5 milyar dolar azaldı. Böylece rezervler 137 milyar dolara indi. Üç haftalık toplam düşüşün 24,1 milyar dolar olduğu tahmin ediliyor (CNBC-e).",
+      "Bu rakam resmî değil, hesaplamadır. TCMB'nin kendi haftalık verisi açıklandığında netleşecek. Dünya gazetesine göre tahminler doğrulanırsa rezervler Mayıs 2024'ten bu yana en düşük seviyesine inecek.",
+      "Rezerv neden önemli? Merkez Bankası bu stoku, kurda ani oynaklık olduğunda piyasaya döviz satarak dengelemek için kullanabilir. Stok ne kadar büyükse bu araç o kadar güçlüdür.",
+      "Rezervlerin düşmesinin birden fazla nedeni olabilir. Bu sayıdaki haberler nedenin ne olduğunu kesin biçimde açıklamıyor; bu yüzden neden yazmıyoruz. Elimizdeki tek şey rakamın yönü.",
+      "Cebinize etkisi dolaylıdır. Rezervler azaldıkça kurdaki sakinliğin ne kadar korunabileceği soru işareti olur. Bu bir kehanet değil; izlenecek bir göstergedir. Gelecek haftaların resmî verileri bu hesabı doğrulayacak ya da düzeltecek."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Rezerv",
+        "metin": "Bir ülkenin merkez bankasında tuttuğu döviz ve altın stokudur. Evdeki acil durum birikimine benzer."
+      },
+      {
+        "baslik": "Bu ne demek? Matriks hesabı",
+        "metin": "Resmî açıklama değil; analitik bilanço verilerinden yapılan tahmindir. Resmî rakam farklı çıkabilir."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Rezerv",
+      "baslik": "TCMB rezervleri 137 milyar dolara indi (tahmin)",
+      "metin": "Matriks Haber hesabına göre toplam rezervler 27 Kasım haftasında yaklaşık 5 milyar dolar azaldı; üç haftalık kayıp 24,1 milyar dolar.",
+      "etki": "Doğrudan cebe etkisi yok; kurdaki sakinliğin ne kadar korunabileceği izlenen bir gösterge.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/veriler/tcmb-rezervlerinde-3-haftalik-dusus-241-milyar-dolarlik-kayip-h42932"
+      }
+    },
+    {
+      "etiket": "Türkiye · Bankalar",
+      "baslik": "Bankaların ekim kârı 77,4 milyar lira",
+      "metin": "BDDK verilerine göre sektör ocak-ekimde 858,4 milyar lira net kâr yaptı; bu geçen yıla göre %9,9 artış.",
+      "etki": "Banka kârı mevduat ve kredi faizlerini doğrudan belirlemez ama sektörün gücünü gösterir.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/veriler/bankacilik-sektorunun-ekim-ayi-net-kari-774-milyar-lira-oldu-h42926"
+      }
+    },
+    {
+      "etiket": "Türkiye · Para",
+      "baslik": "Krediler yavaşlıyor, vadeli mevduat 15,2 trilyona çıktı",
+      "metin": "TCMB verilerine göre geniş para arzının yıllık artışı %29,3'e geriledi. TL vadeli mevduat bir ayda 405,3 milyar lira artarak 15 trilyon 240 milyar liraya ulaştı.",
+      "etki": "Kredi büyümesinin yavaşlaması, borçlanmanın hâlâ zor olduğuna işaret ediyor.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/merkez-bankasi-verilerinde-dikkat-ceken-tablo-kredilerde-buyume-yavasladi-haberi-934338"
+      }
+    },
+    {
+      "etiket": "Türkiye · Vergi",
+      "baslik": "Vergi borcuna %18 faizle 72 aya kadar taksit planı",
+      "metin": "Hazine ve Maliye Bakanlığı'nın tecil faizini yıllık %29'dan %18'e indirmeyi ve 72 aya kadar taksit imkânı vermeyi planladığı bildirildi. Düzenleme henüz yayımlanmadı.",
+      "etki": "Vergi borcu olanlar için aylık yük azalabilir. Kapsam belli olana kadar kesin bir şey söylenemez.",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html"
+      }
+    },
+    {
+      "etiket": "Türkiye · Asgari ücret",
+      "baslik": "Asgari ücret komisyonu gelecek hafta toplanabilir",
+      "metin": "2027 asgari ücretini belirleyecek komisyonun gelecek hafta toplanması bekleniyor. Geçen yıl katılmayan TÜRK-İŞ'in kararı netleşmedi.",
+      "etki": "Yaklaşık 8 milyon çalışanı ilgilendiren zam pazarlığının başlangıcı. Tarih resmen açıklanmadı.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-gorusmelerinde-gozler-turk-isin-kararinda/4142686"
+      }
+    },
+    {
+      "etiket": "Türkiye · Soruşturma",
+      "baslik": "Fon soruşturmasında 14 kişi gözaltına alındı",
+      "metin": "İstanbul Cumhuriyet Başsavcılığı'nın yürüttüğü fon soruşturması kapsamında 14 kişinin gözaltına alındığı bildirildi.",
+      "etki": "Fon sektörüne güven konusu yatırımcının gündeminde kalmaya devam ediyor. Soruşturma sürüyor; kimse hakkında hüküm yok.",
+      "kaynak": {
+        "ad": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/ck05319g1qyvo?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "etiket": "Türkiye · Akaryakıt",
+      "baslik": "Motorine zam, benzin ve LPG'ye indirim bekleniyor",
+      "metin": "Sektör kaynaklarına göre akaryakıt fiyatlarının 1 Aralık'tan itibaren değişmesi bekleniyor. Motorinde iki günde toplam 5,52 TL zam gündemde.",
+      "etki": "Dizel araç sahibi ve taşımacılıkla çalışan esnaf için maliyet artabilir. Bu henüz kesinleşmiş bir karar değil.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/motorine-cifte-zam-benzin-ve-lpgye-indirim-bekleniyor-tarih-belli-oldu-haberi-934332"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Yapay zekâ · ABD",
+      "baslik": "Nvidia CEO'su bu hafta Kongre'de ifade verecek",
+      "metin": "Çin bağlantılı iddialar sonrası görevine dönen Nvidia CEO'sunun çiplerin Çin'e ulaşması konusunda ABD Kongresi'nde ifade vermesi bekleniyor.",
+      "neden": "Teknoloji hisselerinin yönü bu tür haberlere duyarlı; Nasdaq'ın salınımı Türk yatırımcının fon ve hisse portföyünü de etkileyebilir.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/teknoloji/nvidia-krizinde-yeni-perde-jensen-huang-hesap-verecek-h42933"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Rezerv bir kasadır, kehanet değil",
+      "paragraflar": [
+        "Bugünün en çok konuşulan rakamı 24,1 milyar dolar. Üç haftada rezervlerdeki tahmini düşüş bu.",
+        "Ama bu rakamı okurken iki şeyi akılda tutmak gerekiyor. Birincisi bu bir hesaplamadır, resmî veri değil. İkincisi, rezervin neden azaldığını bu haberler tek başına açıklamıyor.",
+        "Sakin kalmak, rakamı ciddiye almamak demek değil. Gelecek haftaların resmî verileri bize daha net bir resim verecek."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Aynı gün, iki farklı borsa",
+      "paragraflar": [
+        "Pazartesi Türkiye'de BIST 100 %0,29 düştü, ABD'de Nasdaq %1,45 yükseldi. Yani küresel iyimserlik bizim borsamıza otomatik yansımadı.",
+        "Bu sefer ilgi yapay zekâ ve çip hisselerindeydi. Türk borsasında ise bankacılık verileri ve fon soruşturması gibi yerel başlıklar öne çıkıyor.",
+        "İzlenecek şeyler: TCMB'nin resmî rezerv verisi, 10 Aralık'taki faiz kararı ve asgari ücret görüşmelerinin ilk adımı."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Aralığa girerken küçük bir kontrol listesi",
+      "paragraflar": [
+        "Bugün kredi kartı referans faizi aylık %2,94'e iniyor. Kart borcunuz varsa ekstrenizi ve asgari ödeme tutarını kontrol edin.",
+        "Vergi borcunuz varsa taksit düzenlemesi henüz yayımlanmadı. Yayımlanmadan kimseye ödeme yapmayın; 'borcunuzu siliyoruz' diyen telefon ya da mesajlar dolandırıcılık işaretidir.",
+        "Garanti getiri vaat eden her teklif de aynı kategoridedir. Önce resmî kaynaktan doğrulayın."
+      ]
+    }
+  ],
+  "karikatur": {
+    "baslik": "72 Ay",
+    "dayanak": "Dayanak: Hazine ve Maliye Bakanlığı'nın vergi borcunda tecil faizini %29'dan %18'e indirip 72 aya kadar taksit vermeyi planladığı bildirildi; düzenleme henüz yayımlanmadı (TRT Haber).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Vergi borcuna yüzde 18 faizle 72 ay taksit geliyormuş, Kemal!"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "sasir",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Güzel haber Ahmet Amca."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "Altı yıl mı? Ben kira kontratımı bile yenileyemedim."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "defter",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "eller-havada",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "kafa-kasi",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Düzenleme yayımlandı mı peki?"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Hayır, henüz haber aşamasında."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "sasir",
+            "poz": "gazete",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Yani taksit var ama taksit şartları henüz yok?"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cuzdan",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "telefon",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Telefona mesaj geldi: borcunuzu siliyoruz!"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Sakın tıklama, o dolandırıcı."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Ders: yayımlanmayan kurala ödeme yapılmaz. Çay benden!"
+          }
+        ]
+      }
+    ]
+  },
+  "senaryolar": {
+    "olumlu": [
+      "Vergi taksit düzenlemesi yayımlanırsa borcu olanların aylık yükü azalabilir.",
+      "Kredi kartı faizindeki indirim kart borcu taşıyanların maliyetini biraz düşürebilir.",
+      "Küresel teknoloji hisselerindeki toparlanma sürerse borsalara destek gelebilir."
+    ],
+    "olumsuz": [
+      "Rezervlerdeki düşüş sürerse kurdaki sakinliğin korunması zorlaşabilir.",
+      "Fon soruşturması genişlerse yatırımcı güveni zayıflayabilir.",
+      "Motorine zam gelirse taşıma maliyetleri artabilir."
+    ],
+    "riskler": "Rezerv rakamı bir hesaplamadır; resmî veri farklı çıkabilirse tablo değişebilir. Brent petrol için kaynaklar farklı rakam verdiği için bu sayıda yer vermedik.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Çar 9 Aralık",
+      "olay": "Fed faiz kararı (önceki sayımızdaki takvim)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Per 10 Aralık",
+      "olay": "TCMB yılın son Para Politikası Kurulu toplantısı (önceki sayımızdaki takvim)",
+      "onem": "yuksek"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Rezerv",
+      "aciklama": "Merkez Bankası'nın kasasındaki döviz ve altın stoku. Evdeki acil durum birikimi gibi düşünebilirsin."
+    },
+    {
+      "terim": "Tecil faizi",
+      "aciklama": "Devlete olan vergi borcunu sonraya bırakıp taksitle öderken işleyen faiz."
+    },
+    {
+      "terim": "Para arzı",
+      "aciklama": "Ekonomide dolaşan toplam para miktarı: nakit, vadesiz ve vadeli mevduat gibi."
+    },
+    {
+      "terim": "Net kâr",
+      "aciklama": "Bir şirketin ya da bankanın tüm giderleri ve vergiler düşüldükten sonra elinde kalan para."
+    }
+  ],
+  "teyitNotlari": [
+    "BIST 100 (10.944,88, %0,29), dolar/TL (50,8071), euro/TL (55,3723), gram altın (5.992) ve ons altın (3.668,40) tek bir kapanış özetinden alındı; arama sonuçlarında gün içi kotasyonlarla uyumlu ama ikinci bağımsız kapanış kaynağı bulunamadı.",
+    "veri/rakamlar.json TCMB bülteni 27 Kasım tarihli; pazartesi kuru için kullanılmadı. Gümüş (44 $) rakamlar.json'daki 30 Kasım öğle değeridir.",
+    "Bitcoin rakamı (58.939 $) tek kaynaklıdır; rakamlar.json'da öğle değeri 59.317 $ idi.",
+    "ABD 10 yıllık tahvil faizi kaynaklar arasında çelişti (%4,94-4,97) ve Brent petrol için 88,9-95,7 $ arası farklı değerler görüldü; ikisi de yazılmadı.",
+    "TCMB politika faizi %36 bilgisi önceki sayılara dayanıyor, yeniden doğrulanamadı.",
+    "TCMB rezerv düşüşü (24,1 milyar dolar; 137 milyar dolar) Matriks Haber hesaplamasıdır, resmî veri değildir; CNBC-e ve Dünya aynı hesabı aktarıyor.",
+    "S&P 500, Nasdaq değerleri bir piyasa özetinden alındı; Cuma kapanışına göre yüzde değişim hesabıyla tutarlı.",
+    "Altın, konut, arsa ve otomobil beklentilerinde yeni kurum tahmini bulunamadı; önceki sayılardaki veriler tarihleriyle aktarıldı.",
+    "Asgari ücret komisyonunun toplantı tarihi resmen açıklanmadı; ajandaya eklenmedi.",
+    "WebFetch bu ortamda haber sitelerine erişemedi; haberler veri/haberler.json içindeki kayıtlara dayanır."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "CNBC-e – TCMB rezervlerinde 3 haftalık düşüş: 24,1 milyar dolarlık kayıp",
+      "url": "https://www.cnbce.com/veriler/tcmb-rezervlerinde-3-haftalik-dusus-241-milyar-dolarlik-kayip-h42932"
+    },
+    {
+      "baslik": "Dünya – Merkez Bankası rezervlerinde düşüş sürüyor",
+      "url": "https://www.dunya.com/ekonomi/merkez-bankasi-rezervlerinde-dusus-suruyor-son-25-yilin-en-dusuk-seviyesi-gorulebilir-haberi-849375"
+    },
+    {
+      "baslik": "CNBC-e – Bankacılık sektörünün ekim ayı net kârı 77,4 milyar lira oldu",
+      "url": "https://www.cnbce.com/veriler/bankacilik-sektorunun-ekim-ayi-net-kari-774-milyar-lira-oldu-h42926"
+    },
+    {
+      "baslik": "Ekonomim – Bankacılık sektörünün 10 aylık net kârı 858 milyar lirayı aştı",
+      "url": "https://www.ekonomim.com/sektorler/bankacilik-sektorunun-10-aylik-net-kari-858-milyar-lirayi-asti-haberi-934328"
+    },
+    {
+      "baslik": "Ekonomim – Merkez Bankası verilerinde dikkat çeken tablo: Kredilerde büyüme yavaşladı",
+      "url": "https://www.ekonomim.com/ekonomi/merkez-bankasi-verilerinde-dikkat-ceken-tablo-kredilerde-buyume-yavasladi-haberi-934338"
+    },
+    {
+      "baslik": "TRT Haber – Vergi borçları için faiz indirimi",
+      "url": "https://www.trthaber.com/haber/ekonomi/vergi-borclari-icin-faiz-indirimi-964788.html"
+    },
+    {
+      "baslik": "CNBC-e – Vergi borçlarında yüzde 18 faiz dönemi",
+      "url": "https://www.cnbce.com/haberler/vergi-borclarinda-yuzde-18-faiz-donemi-abdullah-tolu-detaylari-anlatti-h42925"
+    },
+    {
+      "baslik": "AA – Asgari ücret görüşmelerinde gözler TÜRK-İŞ'in kararında",
+      "url": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-gorusmelerinde-gozler-turk-isin-kararinda/4142686"
+    },
+    {
+      "baslik": "Ekonomim – Asgari ücret zammında 5 farklı senaryo",
+      "url": "https://www.ekonomim.com/ekonomi/asgari-ucret-zamminda-5-farkli-senaryo-83-milyon-calisan-etkilenecek-haberi-934318"
+    },
+    {
+      "baslik": "BBC Türkçe – Fon soruşturmasında 14 kişi gözaltına alındı",
+      "url": "https://www.bbc.com/turkce/articles/ck05319g1qyvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Ekonomim – Motorine çifte zam, benzin ve LPG'ye indirim bekleniyor",
+      "url": "https://www.ekonomim.com/ekonomi/motorine-cifte-zam-benzin-ve-lpgye-indirim-bekleniyor-tarih-belli-oldu-haberi-934332"
+    },
+    {
+      "baslik": "CNBC-e – Nvidia krizinde yeni perde: Jensen Huang hesap verecek",
+      "url": "https://www.cnbce.com/teknoloji/nvidia-krizinde-yeni-perde-jensen-huang-hesap-verecek-h42933"
+    },
+    {
+      "baslik": "Bloomberg HT – Nvidia CEO'su Huang'ın zorlu Kongre sınavı",
+      "url": "https://www.bloomberght.com/nvidia-ceo-su-huang-in-zorlu-kongre-sinavi-3796019"
+    },
+    {
+      "baslik": "CNBC-e – Bitcoin'de dört yıl sonra bir ilk",
+      "url": "https://www.cnbce.com/kripto/bitcoinde-dort-yil-sonra-bir-ilk-buyuk-dususun-ardindan-kritik-soru-g42923"
+    },
+    {
+      "baslik": "CNBC-e – Bakırda son 15 yılın en kötü ayı",
+      "url": "https://www.cnbce.com/piyasalar/bakirda-son-15-yilin-en-kotu-ayi-gozler-nvidia-ve-cinden-gelecek-gelismelerde-g42907"
+    },
+    {
+      "baslik": "CNBC-e – TCMB kredi kartı faizlerini düşürdü: Yeni oranlar 1 Aralık'ta başlıyor",
+      "url": "https://www.cnbce.com/haberler/tcmb-kredi-karti-faizlerini-dusurdu-yeni-oranlar-1-aralikta-basliyor-h42508"
+    },
+    {
+      "baslik": "Habertürk – Kredi kartı faizlerinde 3 yıl sonra ilk indirim",
+      "url": "https://www.haberturk.com/ekonomi/kredi-kartlarinda-yeni-donem-kredi-karti-faizlerinde-3-yil-sonra-ilk-indirim-3929688"
+    },
+    {
+      "baslik": "Longbridge – Altın görünümü",
+      "url": "https://longbridge.com/en/news/307064405"
+    },
+    {
+      "baslik": "Habertürk – Tasarruf finansman şirketlerinin payı yükseldi",
+      "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+    },
+    {
+      "baslik": "TRT Haber – TOKİ 61 ilde 725 arsayı açık artırmayla satışa sunacak",
+      "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+    }
+  ]
+}
