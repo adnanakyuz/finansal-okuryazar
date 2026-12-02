@@ -1,6 +1,12 @@
 {
   "sayilar": [
     {
+      "tarih": "2026-12-02",
+      "tarihMetni": "2 Aralık 2026, Çarşamba",
+      "sayi": 31,
+      "baslik": "Ekonomi üçüncü çeyrekte %3 büyüdü, beklentinin üzerinde"
+    },
+    {
       "tarih": "2026-12-01",
       "tarihMetni": "1 Aralık 2026, Salı",
       "sayi": 30,

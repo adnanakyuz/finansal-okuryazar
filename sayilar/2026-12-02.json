@@ -1,0 +1,622 @@
+{
+  "tarih": "2026-12-02",
+  "tarihMetni": "2 Aralık 2026, Çarşamba",
+  "sayi": 31,
+  "notlar": "Rakamlar 1 Aralık Salı kapanışı; altın, gümüş ve Bitcoin 7/24 işlem gördüğü için 1 Aralık akşamı değerleridir",
+  "gununOzeti": "Türkiye ekonomisi yılın üçüncü çeyreğinde yıllık %3 büyüdü; bu, beklentilerin üzerinde. Borsa İstanbul dün %1,79 yükselerek 11.140,63 puanda kapandı. Öte yandan imalat sanayisi zayıflamayı sürdürüyor ve gözler 10 Aralık'taki faiz kararında.",
+  "manset": {
+    "ustBaslik": "Büyüme",
+    "baslik": "Ekonomi üçüncü çeyrekte %3 büyüdü, beklentinin üzerinde",
+    "spot": "Türkiye'nin gelirini ölçen büyüme rakamı, yılın Temmuz-Eylül döneminde bir önceki yılın aynı dönemine göre %3 oldu. Bakan Şimşek ise yıl genelinde büyümenin Orta Vadeli Program tahmininin sınırlı altında kalabileceğini söyledi.",
+    "ozet": [
+      "Üçüncü çeyrek büyümesi yıllık %3; beklentiler bunun altındaydı (AA).",
+      "Şimşek: Büyüme bu yıl hükûmetin program tahmininin sınırlı altında gerçekleşebilir, 2027'de kademeli artması bekleniyor.",
+      "BIST 100 dün %1,79 yükselişle 11.140,63'te kapandı.",
+      "İSO imalat göstergesi kasımda 46,8'e inerek Nisan'dan beri en düşük seviyede."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Piyasalar",
+      "baslik": "Borsa İstanbul güne yükselişle başlayıp yükselişle bitirdi",
+      "spot": "BIST 100 dün %1,79 değer kazandı. Aynı gün borsada yukarı yönlü devre kesici uygulaması 6 yıl sonra yeniden başladı."
+    },
+    {
+      "ustBaslik": "Fonlar",
+      "baslik": "SPK 26 fonu yeniden alım satıma açtı",
+      "spot": "SPK, açılan fonlarda temerrüt ya da aksaklık yaşanmadığını duyurdu. Kalan kapalı fonlar için koşullar ayrıca açıklandı."
+    },
+    {
+      "ustBaslik": "Savunma",
+      "baslik": "Trump: Türkiye S-400'leri elden çıkarmayı kabul etti",
+      "spot": "ABD Başkanı Trump'ın açıklaması bu yönde. Türkiye tarafından konuyla ilgili ayrıntılı bir resmî teyit bu sayıda doğrulanamadı."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "11.141",
+      "degisim": "%1,79",
+      "yon": "up",
+      "neden": "Endeks dün güçlü bir günü geride bıraktı. Hisse alıp tutanlar için iyi bir gün oldu; ama tek günlük hareketten sonuç çıkarmamak gerekir. (AA, Dünya, Ekonomim)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "50,84",
+      "degisim": "%0,28",
+      "yon": "up",
+      "neden": "Kur yavaş yavaş yükselmeye devam ediyor. Dolar borcu ya da ithal ürün maliyeti olanlar için bu, küçük ama sürekli bir artış demek. (TCMB gösterge kuru 50,838; ECB referansı 50,833)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,48",
+      "degisim": "%0,23",
+      "yon": "down",
+      "neden": "Euro, TCMB bülteninde bir önceki güne göre gevşedi. Euro ile geliri ya da borcu olanlar için kur farkı yaratır. (tek kaynak; ECB'nin EUR/USD'si 1,0907)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "5.911",
+      "degisim": "%1,53",
+      "yon": "down",
+      "neden": "Gram altın, ons altın ve dolar kurundan hesaplanır; ons düşünce gram da geriledi. Piyasadaki alış-satış fiyatları bundan farklı olabilir. (hesaplanan değer)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.617 $",
+      "degisim": "%1,62",
+      "yon": "down",
+      "neden": "Altın üç aydır düşüyor; haberlere göre nedeni, ABD Merkez Bankası'nın faiz artırabileceği beklentisi ve dolardaki güçlenme. Bu, Türkiye'de gram altın fiyatını da etkiler. (tek kaynak rakam; neden: AA)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "43,37 $",
+      "degisim": "%1,44",
+      "yon": "down",
+      "neden": "Gümüş de altınla birlikte değer kaybetti. (tek kaynak)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "60.622 $",
+      "degisim": "%2,20",
+      "yon": "up",
+      "neden": "Bitcoin kısa sürede çok oynayabilen bir varlıktır; bu rakam günün belirli bir anına aittir. (tek kaynak)"
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "1.688 $",
+      "degisim": "%2,22",
+      "yon": "up",
+      "neden": "Kripto paralar birlikte hareket etti. Değerleri çok oynak olduğu için sakin bir bütçe aracı sayılmazlar. (tek kaynak)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "Aralıkta indirim beklentisi zayıfladı: bir strateji direktörü indirim seçeneğinin ortadan kalktığını söyledi, bir iktisatçı da indirime karşı çıktı.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. %36 bilgisi önceki sayılarımıza dayanıyor, yeniden doğrulanamadı. Para Politikası Kurulu 10 Aralık'ta toplanacak."
+    },
+    {
+      "kurum": "Kredi kartı referans faizi",
+      "mevcut": "%2,94 (aylık, 1 Aralık'tan itibaren)",
+      "beklenti": "Önceki oran %3,11",
+      "not": "Bu bilgi önceki sayımıza dayanıyor. Borcunuzu kapatmanın yerini tutmaz ama maliyeti biraz azaltır."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki haftalar ve 2027",
+      "ozet": "Altın üç aydır düşüyor; uzmanlar 2027 için hem yükseliş hem düşüş risklerinden söz ediyor.",
+      "neden": "ABD'de faiz artırımı beklentisi ve güçlü dolar altını baskılıyor. Bu baskı azalırsa altın toparlanabilir; sürerse düşüş uzayabilir.",
+      "kimDiyor": "Ekonomim, altı uzmanın olası yükselişin önündeki engelleri ve düşüş risklerini anlattığını yazdı; tek tek görüşleri bu sayıda doğrulanamadı. Görüşler ayrışıyor.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/altinda-bu-seviyeler-asilirsa-yukselis-baslayabilir-haberi-934673"
+      }
+    },
+    {
+      "konu": "Politika faizi (TCMB)",
+      "yon": "yatay",
+      "vade": "10 Aralık kararı",
+      "ozet": "Aralıkta faiz indirimi beklentisi zayıf görünüyor.",
+      "neden": "Faiz inmezse kredi ve mevduat faizlerinde kısa vadede büyük değişiklik beklenmeyebilir. Rezerv kaybı sürerse tablo değişebilir.",
+      "kimDiyor": "Ahlatcı Holding Strateji Direktörü Tonguç Erbaş aralıkta indirim seçeneğinin ortadan kalktığını söyledi (CNBC-e). Prof. Dr. Fatih Özatay da indirime karşı çıktı (Ekonomim). Resmî bir kurum tahmini bu sayıda doğrulanamadı.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/borsa/merkez-bankasi-dengeleri-degistirdi-borsada-hangi-hisseler-one-cikacak-g43048"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Konut için yeni bir kurum fiyat tahmini yok; finansman yapısı değişiyor.",
+      "neden": "Tasarruf finansman şirketlerinin konut finansmanındaki payı %15'e yaklaştı. Kredi faizleri yüksek kalırsa ev almak zorlaşabilir, düşerse talep canlanabilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. TCMB Konut Fiyat Endeksi ekimde yıllık artışın %21,1'e indiğini göstermişti (önceki sayımızdaki veri, Habertürk 27 Kasım).",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da veri bulunamadı.",
+      "neden": "Satışa çıkan arsa sayısı arttıkça bölgesel fiyatlar etkilenebilir; TOKİ 61 ilde 725 arsayı açık artırmayla satışa çıkarmıştı.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, Kasım ortası).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Taşıt alımında tasarruf finansman şirketleri öne çıkıyor; fiyat için yeni bir kurum tahmini yok.",
+      "neden": "Bu şirketlerin taşıt finansmanındaki payı %75'i aştı. Kredi koşulları sıkı kaldıkça insanlar alternatif finansman yollarına yöneliyor; bu da fiyatları etkileyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor (Habertürk, TCMB Finansal İstikrar Raporu'na dayanarak, 27 Kasım).",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Büyüme",
+    "baslik": "Ekonomi büyüdü ama imalat ve güven zayıf: Bu tablo ne anlatıyor?",
+    "spot": "Büyüme rakamı iyi geldi; öncü göstergeler ise karışık. İkisini yan yana koyunca tablo daha net görünüyor.",
+    "paragraflar": [
+      "Türkiye ekonomisi yılın üçüncü çeyreğinde bir önceki yılın aynı dönemine göre %3 büyüdü. Bu, beklentilerin üzerinde bir rakam (AA). Büyüme, ülkede üretilen mal ve hizmetlerin toplam değerinin ne kadar arttığını gösterir.",
+      "Bakan Mehmet Şimşek, büyümenin bu yıl Orta Vadeli Program (hükûmetin üç yıllık ekonomi planı) tahmininin sınırlı altında gerçekleşebileceğini söyledi. 2027'de ise büyümenin kademeli olarak artmasını bekliyor (Bloomberg HT).",
+      "Öte yandan imalat sanayisi tarafından daha zayıf sinyaller var. İSO Türkiye İmalat PMI'ı (fabrikalara sorulan anketle ölçülen bir gösterge; 50'nin altı daralma demek) kasımda 46,8'e indi. Bu, Nisan'dan beri en düşük seviye ve zayıflama 32 aydır sürüyor.",
+      "Bloomberg HT Tüketici Güven Endeksi de kasımda %7,17 düşerek 65,32'ye indi; bu, Ağustos 2024'ten beri en düşük değer. Yani üretim tarafında zayıflık, hanehalkı tarafında da temkin görülüyor.",
+      "Cebinize etkisi şöyle olabilir: Büyüme rakamı tek başına maaşınızı ya da fiyatları değiştirmez. Ama imalat zayıf kalırsa iş gücü piyasası ve gelir artışları üzerinde baskı oluşabilir. Gözler şimdi 10 Aralık'taki faiz kararında."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? PMI",
+        "metin": "Fabrika yöneticilerine üretim, sipariş ve istihdamı sorarak hesaplanır. 50'nin üstü genişleme, altı daralma işaretidir."
+      },
+      {
+        "baslik": "Bu ne demek? Yıllık büyüme",
+        "metin": "Bu çeyreğin ekonomik değerini bir önceki yılın aynı çeyreğiyle karşılaştırır."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Büyüme",
+      "baslik": "Üçüncü çeyrekte büyüme %3",
+      "metin": "Türkiye ekonomisi yılın üçüncü çeyreğinde yıllık %3 büyüdü; rakam beklentilerin üzerinde. Şimşek yıl geneli için hükûmet tahmininin sınırlı altını işaret etti.",
+      "etki": "Tek başına cebe doğrudan etkisi yok; gelir ve istihdam beklentileri için izlenen bir gösterge.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ekonomisi-yilin-ucuncu-ceyreginde-yillik-bazda-yuzde-3-buyudu/4143485"
+      }
+    },
+    {
+      "etiket": "Türkiye · Sanayi",
+      "baslik": "İmalat PMI kasımda 46,8'e geriledi",
+      "metin": "İSO verisine göre faaliyet koşullarında bozulma sürüyor. Endeks Nisan'dan beri en düşük düzeyde; zayıflama 32 aydır devam ediyor.",
+      "etki": "Sanayi zayıf kalırsa iş ve gelir artışı için baskı oluşabilir.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/imalat-gostergesi-yedi-ayin-en-dusuk-seviyesinde-3796150"
+      }
+    },
+    {
+      "etiket": "Türkiye · Fonlar",
+      "baslik": "SPK, 26 fonu yeniden alım satıma açtı",
+      "metin": "SPK, A1 Capital, Bulls ve Pardus portföy şirketlerinin kurucusu olduğu 26 fonun işlemlere yeniden açıldığını duyurdu. CNBC-e'ye göre kurul, emir iletimi ve iade işlemlerinde temerrüt ya da aksaklık yaşanmadığını belirtti.",
+      "etki": "Bu fonlara yatırımı olanlar için işlem imkânı döndü; kalan kapalı fonların durumu ayrıca izleniyor.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti/4144603"
+      }
+    },
+    {
+      "etiket": "Dünya · Petrol",
+      "baslik": "Brent petrol kasımda %20'ye yakın değer kaybetti",
+      "metin": "AA'ya göre Orta Doğu'daki savaşın gölgesinde yıl boyunca arz endişeleri fiyatı belirledi; üretimdeki toparlanma kasımda dengeyi tersine çevirdi. Aynı gün İran Meclis Başkanı Kalibaf, ABD'nin deniz ablukası kaldırılmadıkça Hürmüz Boğazı'nı açmayacaklarını söyledi (CNBC-e).",
+      "etki": "Petrol ucuzlarsa akaryakıt ve taşıma maliyetleri üzerindeki baskı azalabilir; Hürmüz'deki gerginlik ise bu eğilimi bozabilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/uretimdeki-toparlanma-kasimda-petrol-fiyatlarini-yuzde-20ye-yakin-eritti/4143584"
+      }
+    },
+    {
+      "etiket": "Dünya · Altın",
+      "baslik": "Altın düşüşünü üçüncü aya taşıdı",
+      "metin": "Fed'in faiz artıracağı beklentilerinin güçlenmesi ve dolar endeksinin yaklaşık 20 ayın zirvesine çıkmasıyla ons altın üç aydır değer kaybediyor.",
+      "etki": "Altın biriktirenler için kâğıt üzerinde değer kaybı anlamına gelir; altın kısa vadede çok oynayabilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/altin-yatirimcisinin-yuzu-uc-aydir-gulmuyor/4143593"
+      }
+    },
+    {
+      "etiket": "Şirketler",
+      "baslik": "Koç Holding, Alman Güntner için bağlayıcı teklif verdi",
+      "metin": "Koç Holding, Alman soğutma sistemleri üreticisi Güntner'in çoğunluk hisselerini almak için bağlayıcı teklif verdi ve münhasır (yalnızca bu alıcıyla yürütülen) müzakerelere başladı. İşlem, sözleşmelerin imzalanmasına bağlı.",
+      "etki": "Doğrudan cebe etkisi yok; Türk şirketlerinin yurt dışı büyümesine örnek.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/koc-holding-guntner-i-satin-almak-icin-baglayici-teklif-verdi-3796249"
+      }
+    },
+    {
+      "etiket": "Savunma",
+      "baslik": "Trump: Türkiye S-400'leri elden çıkarmayı kabul etti",
+      "metin": "BBC Türkçe'ye göre Trump, Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini ve karşılığında F-35 uçaklarını vereceklerini söyledi. Bu, Trump'ın açıklamasıdır; ayrıntılar belli değil.",
+      "etki": "Doğrudan cebe etkisi yok; Türkiye-ABD ilişkileri ve savunma sanayisi açısından izlenecek bir gelişme.",
+      "kaynak": {
+        "ad": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cm98x9lj2yxno?at_medium=RSS&at_campaign=rss"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Yapay zekâ · Uzay",
+      "baslik": "Nvidia ve SpaceX uzayda yapay zekâ altyapısı geliştiriyor",
+      "metin": "Nvidia, SpaceX işbirliğiyle yapay zekâ sistemlerinin uzayda çalışmasını sağlayacak ve yörüngede veri merkezleri kurulmasına imkân tanıyacak Kyber Galaxy altyapısını duyurdu.",
+      "neden": "Veri merkezlerinin enerji ihtiyacı büyüyor; şirketler yeni çözümler arıyor.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/nvidia-ve-spacex-ten-uzayda-yapay-zeka-altyapisi-icin-isbirligi-3796233"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "İyi rakam, tek başına iyi gün demek değil",
+      "paragraflar": [
+        "Büyüme %3 çıktı ve beklentinin üzerinde. Bu iyi bir haber.",
+        "Ama aynı sabah imalat göstergesi yedi ayın en düşüğünde, tüketici güveni de 2024'ten beri en zayıf seviyede. Tek bir rakamla tablo çizmek yanıltıcı olur.",
+        "Haberleri okurken tek rakama değil, rakamların birlikte anlattığına bakmak daha sağlıklı."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Borsa yükselirken altın neden düşüyor?",
+      "paragraflar": [
+        "BIST 100 dün %1,79 yükseldi, ons altın ise gün sonunda %1,6 geriledi. Haberlere göre altındaki baskının arkasında ABD'de faiz artırımı beklentisi ve güçlü dolar var.",
+        "Aynı gün iki farklı yönde hareket görmek şaşırtıcı değil; her varlığı farklı bir haber etkiler.",
+        "İzlenecekler: 9 Aralık'ta Fed kararı ve 10 Aralık'ta TCMB kararı."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Fonla ilgili haberleri okurken",
+      "paragraflar": [
+        "Kapalı fonlarla ilgili haberler sürüyor. Yatırım fonunuz varsa bilgileri yalnızca SPK, TEFAS ya da fonu çıkaran kurumun resmî kanallarından kontrol edin.",
+        "'Fonunuzu kurtarıyoruz, şu linke girin' gibi mesajlar dolandırıcılık işaretidir.",
+        "Garanti getiri vaat eden her teklif de aynı kategoridedir."
+      ]
+    }
+  ],
+  "karikatur": {
+    "baslik": "Yüzde Üç",
+    "dayanak": "Dayanak: Türkiye ekonomisi üçüncü çeyrekte %3 büyürken Bloomberg HT Tüketici Güven Endeksi 2024'ten beri en düşük seviyeye indi (AA, Bloomberg HT).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Ekonomi yüzde 3 büyümüş, Kemal! Beklentinin de üstünde!"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Hayırlı olsun Ahmet Amca."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "Güzel de tüketici güveni 2024'ten beri en düşükmüş."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "grafik-yukari",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "sasir",
+            "poz": "eller-havada",
+            "efekt": "soru"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "kafa-kasi",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Büyüme yukarı, güven aşağı. Nasıl oluyor bu?"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Çeyrek bir şey, çay bir şey Ahmet Amca."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cuzdan",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "telefon",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Rakam büyüyünce cüzdan da büyür sanıyordum."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "Cüzdan ayrı bir istatistik evladım."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cay",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Büyüme yüzde 3, çayın şekeri de iki küp. Hesap tamam!"
+          }
+        ]
+      }
+    ]
+  },
+  "senaryolar": {
+    "olumlu": [
+      "Büyüme sürerse 2027'de gelir ve istihdam beklentileri toparlanabilir.",
+      "Petrol fiyatları düşük kalırsa akaryakıt ve taşıma maliyetleri üzerindeki baskı azalabilir.",
+      "Fon işlemlerinde aksaklık yaşanmaması yatırımcı güvenine destek olabilir."
+    ],
+    "olumsuz": [
+      "İmalat zayıflığı sürerse iş gücü piyasası üzerinde baskı oluşabilir.",
+      "Hürmüz Boğazı'ndaki gerginlik artarsa petrol yeniden yükselebilir.",
+      "Fed faiz artırırsa gelişmekte olan ülke piyasalarında dalgalanma olabilir."
+    ],
+    "riskler": "Bu sayıdaki Dolar/TL, Euro/TL, altın, gümüş ve Bitcoin rakamları otomatik veri kaynaklarına dayanır; S&P 500, Nasdaq, Brent ve ABD 10 yıllık faizi için iki bağımsız kaynak bulunamadığından yer verilmemiştir.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Pzt 7 Aralık",
+      "olay": "Turkcell, BİM ve Aygaz dahil 13 şirketin temettü ödemeleri başlıyor (şirket takvimi)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Çar 9 Aralık",
+      "olay": "Fed faiz kararı (önceki sayımızdaki takvim)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Per 10 Aralık",
+      "olay": "TCMB yılın son Para Politikası Kurulu toplantısı",
+      "onem": "yuksek"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "PMI (satın alma yöneticileri endeksi)",
+      "aciklama": "Fabrika yöneticilerine sorulan anketlerle hesaplanan bir gösterge. 50'nin üstü üretimin büyüdüğünü, altı küçüldüğünü gösterir."
+    },
+    {
+      "terim": "Devre kesici",
+      "aciklama": "Borsada bir hisse çok sert hareket edince işlemi kısa süre durduran güvenlik önlemi."
+    },
+    {
+      "terim": "Bağlayıcı teklif",
+      "aciklama": "Bir şirketi satın almak için verilen, geri çekilmesi kolay olmayan resmî teklif."
+    },
+    {
+      "terim": "Münhasır müzakere",
+      "aciklama": "Satıcının belli bir süre yalnızca tek alıcıyla görüştüğü pazarlık süreci."
+    }
+  ],
+  "teyitNotlari": [
+    "BIST 100 (11.140,63; %1,79) AA, Dünya ve Ekonomim haberlerinde tutarlı; üç yayın aynı kapanışı veriyor.",
+    "Dolar/TL: TCMB gösterge kuru (50,838) ile ECB referansı (50,833) uyumlu. Yüzde değişim veri/rakamlar.json'daki otomatik hesaptır.",
+    "Euro/TL (55,4804) yalnızca TCMB bülteninden; ECB'nin EUR/USD'si (1,0907) ile hesaplanan çapraz kur yakın. Değişim işareti otomatik veriden alındı; önceki sayıdaki 55,37 ile kıyaslandığında artış görünüyor, çelişki not edilir.",
+    "Ons altın, gümüş, gram altın, Bitcoin ve Ethereum rakamları gold-api ve CoinGecko'dan tek kaynakla alındı (1 Aralık akşamı); ikinci kaynak bulunamadı. Gram altın hesaplanan değerdir. Borsa İstanbul'da standart altın kilogramı 6 milyon 87 bin lira (TRT Haber) olduğundan gram başına ~6.087 TL görünür; bu, hesaplanan değerden farklı bir üründür.",
+    "S&P 500, Nasdaq, Brent petrol ve ABD 10 yıllık faizi için kapanış rakamı iki kaynakla teyit edilemedi; yazılmadı.",
+    "TCMB politika faizi %36 önceki sayılara dayanıyor, yeniden doğrulanamadı. Kredi kartı referans faizi %2,94 de önceki sayıdan taşındı.",
+    "Fed kararı 9 Aralık tarihi önceki sayımızdaki takvime dayanıyor.",
+    "Konut, arsa ve otomobil beklentilerinde yeni kurum tahmini bulunamadı; önceki verilerin tarihi belirtildi.",
+    "Altın beklentisindeki uzman görüşlerinin ayrıntısı doğrulanamadı; yalnızca haberin özeti kullanıldı.",
+    "Trump'ın S-400 açıklaması tek tarafın beyanıdır; Türkiye'nin resmî teyidi bulunamadı.",
+    "WebFetch haber sitelerine erişemedi; haberler veri/haberler.json kayıtlarına dayanır."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "AA Ekonomi – Türkiye ekonomisi yılın üçüncü çeyreğinde yıllık bazda yüzde 3 büyüdü",
+      "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ekonomisi-yilin-ucuncu-ceyreginde-yillik-bazda-yuzde-3-buyudu/4143485"
+    },
+    {
+      "baslik": "Bloomberg HT – Şimşek: Büyüme, OVP tahmininin sınırlı altında gerçekleşebilir",
+      "url": "https://www.bloomberght.com/simsek-buyume-ovp-tahmininin-sinirli-altinda-gerceklesebilir-3796179"
+    },
+    {
+      "baslik": "Bloomberg HT – İmalat göstergesi yedi ayın en düşük seviyesinde",
+      "url": "https://www.bloomberght.com/imalat-gostergesi-yedi-ayin-en-dusuk-seviyesinde-3796150"
+    },
+    {
+      "baslik": "Bloomberg HT – Bloomberg HT Tüketici Güveni 2024'ten beri en düşük seviyede",
+      "url": "https://www.bloomberght.com/bloomberg-ht-tuketici-guveni-2024ten-beri-en-dusuk-seviyede-3796151"
+    },
+    {
+      "baslik": "AA Ekonomi – SPK, 26 fonu yeniden alım ve satım işlemlerine açtı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti/4144603"
+    },
+    {
+      "baslik": "CNBC-e – SPK'dan kapalı fon açıklaması: 26 fon yeniden işleme açıldı, aksaklık yaşanmadı",
+      "url": "https://www.cnbce.com/borsa/spkdan-kapali-fon-aciklamasi-26-fon-yeniden-isleme-acildi-aksaklik-yasanmadi-h43069"
+    },
+    {
+      "baslik": "BBC Türkçe – Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'",
+      "url": "https://www.bbc.com/turkce/articles/cm98x9lj2yxno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "AA Ekonomi – Üretimdeki toparlanma kasımda petrol fiyatlarını yüzde 20'ye yakın eritti",
+      "url": "https://www.aa.com.tr/tr/ekonomi/uretimdeki-toparlanma-kasimda-petrol-fiyatlarini-yuzde-20ye-yakin-eritti/4143584"
+    },
+    {
+      "baslik": "CNBC-e – İran'dan ABD'ye Hürmüz resti: Biz petrol ihraç edemiyorsak hiç kimse edememeli",
+      "url": "https://www.cnbce.com/enerji/irandan-abdye-hurmuz-resti-biz-petrol-ihrac-edemiyorsak-hic-kimse-edememeli-h43061"
+    },
+    {
+      "baslik": "AA Ekonomi – Altın yatırımcısının yüzü üç aydır gülmüyor",
+      "url": "https://www.aa.com.tr/tr/ekonomi/altin-yatirimcisinin-yuzu-uc-aydir-gulmuyor/4143593"
+    },
+    {
+      "baslik": "Bloomberg HT – Koç Holding, Güntner'i satın almak için bağlayıcı teklif verdi",
+      "url": "https://www.bloomberght.com/koc-holding-guntner-i-satin-almak-icin-baglayici-teklif-verdi-3796249"
+    },
+    {
+      "baslik": "Bloomberg HT – Arçelik, Hitachi ortaklığındaki yüzde 60 payını 293 milyon dolara devretti",
+      "url": "https://www.bloomberght.com/arcelik-hitachi-ortakligindaki-yuzde-60-payini-293-milyon-dolara-devretti-3796253"
+    },
+    {
+      "baslik": "Bloomberg HT – Nvidia ve SpaceX'ten uzayda yapay zeka altyapısı için işbirliği",
+      "url": "https://www.bloomberght.com/nvidia-ve-spacex-ten-uzayda-yapay-zeka-altyapisi-icin-isbirligi-3796233"
+    },
+    {
+      "baslik": "Ekonomim – Borsa günü yükselişle tamamladı",
+      "url": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-yukselisle-basladi-haberi-934496"
+    },
+    {
+      "baslik": "AA Ekonomi – Borsa günü yükselişle tamamladı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4144317"
+    },
+    {
+      "baslik": "Dünya – Borsa İstanbul günü yükselişle tamamladı",
+      "url": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-849526"
+    },
+    {
+      "baslik": "Ekonomim – Fatih Özatay'dan 10 Aralık uyarısı: Merkez Bankası bunu yaparsa 'intihar olur'",
+      "url": "https://www.ekonomim.com/ekonomi/fatih-ozataydan-10-aralik-uyarisi-merkez-bankasi-bunu-yaparsa-intihar-olur-haberi-934658"
+    },
+    {
+      "baslik": "CNBC-e – Merkez Bankası dengeleri değiştirdi: Borsada hangi hisseler öne çıkacak?",
+      "url": "https://www.cnbce.com/borsa/merkez-bankasi-dengeleri-degistirdi-borsada-hangi-hisseler-one-cikacak-g43048"
+    },
+    {
+      "baslik": "Ekonomim – Uzmanlar açıkladı: Altında bu seviyeler aşılırsa yükseliş başlayabilir",
+      "url": "https://www.ekonomim.com/ekonomi/altinda-bu-seviyeler-asilirsa-yukselis-baslayabilir-haberi-934673"
+    },
+    {
+      "baslik": "CNBC-e – Borsa geride kaldı, altın zirvesinden uzaklaştı: 2027'de tablo değişir mi?",
+      "url": "https://www.cnbce.com/borsa/borsa-geride-kaldi-altin-zirvesinden-uzaklasti-2027de-tablo-degisir-mi-g43037"
+    },
+    {
+      "baslik": "Bloomberg HT – İstanbul'da tüketici fiyatları aylık yüzde 1,09 arttı",
+      "url": "https://www.bloomberght.com/istanbul-da-tuketici-fiyatlari-aylik-yuzde-1-09-artti-3796191"
+    },
+    {
+      "baslik": "Ekonomim – BİM, Turkcell, Aygaz... Aralık temettü takvimi açıklandı, 13 şirket ödeme yapacak",
+      "url": "https://www.ekonomim.com/foto-galeri/ekonomi/bim-turkcell-aygaz-aralik-temettu-takvimi-aciklandi-13-sirket-odeme-yapacak-galeri-934675"
+    },
+    {
+      "baslik": "CNBC-e – Karşılıksız çeklerde dikkat çeken artış: Kasım verileri açıklandı",
+      "url": "https://www.cnbce.com/haberler/karsiliksiz-ceklerde-dikkat-ceken-artis-kasim-verileri-aciklandi-h43046"
+    },
+    {
+      "baslik": "TCMB – Gösterge kurlar",
+      "url": "https://www.tcmb.gov.tr/kurlar/today.xml"
+    },
+    {
+      "baslik": "CoinGecko – Bitcoin",
+      "url": "https://www.coingecko.com/tr/coins/bitcoin"
+    },
+    {
+      "baslik": "gold-api – Altın fiyatları",
+      "url": "https://gold-api.com"
+    },
+    {
+      "baslik": "Habertürk – Tasarruf finansman şirketlerinin payı yükseldi",
+      "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+    },
+    {
+      "baslik": "TRT Haber – TOKİ 725 arsayı satışa sunacak",
+      "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+    },
+    {
+      "baslik": "TRT Haber – Altın günü artışla kapattı",
+      "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965066.html"
+    }
+  ]
+}
