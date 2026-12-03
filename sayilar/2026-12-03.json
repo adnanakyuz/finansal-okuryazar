@@ -1,0 +1,610 @@
+{
+  "tarih": "2026-12-03",
+  "tarihMetni": "3 Aralık 2026, Perşembe",
+  "sayi": 32,
+  "notlar": "Borsa rakamları 2 Aralık Çarşamba kapanışı; kur TCMB'nin 2 Aralık bülteni; altın, gümüş ve kripto 7/24 işlem gördüğü için 3 Aralık sabahı değerleri",
+  "gununOzeti": "Türkiye'de kasım ayı enflasyonu bugün açıklanacak; yıllık oranın yeniden %30'u aşması bekleniyor. Borsa İstanbul dün %0,30 düşüşle 11.107,58'de kapandı. Vergi borçlarına 72 aya kadar taksit imkânı geldi.",
+  "manset": {
+    "ustBaslik": "Enflasyon",
+    "baslik": "Kasım enflasyonu bugün açıklanıyor: gözler %30 eşiğinde",
+    "spot": "TÜİK bugün kasım ayı fiyat artışını açıklayacak. Ekim ayında yıllık enflasyon %29,77, aylık artış %2,58 olmuştu. Beklenti, yıllık oranın yeniden %30'un üzerine çıkması yönünde.",
+    "ozet": [
+      "Ekimde fiyatlar bir önceki aya göre %2,58, bir önceki yılın aynı ayına göre %29,77 artmıştı (TRT Haber).",
+      "BBC Türkçe'ye göre kasımda yıllık enflasyonun yeniden %30'u aşması bekleniyor.",
+      "Cebine etkisi: Yıllık enflasyon yüksek kaldıkça maaş, kira ve birikimin alım gücü daha hızlı eriyor.",
+      "Kesin rakam bu yazı hazırlanırken henüz açıklanmamıştı; açıklandığında beklentiyle karşılaştırın."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Vergi",
+      "baslik": "Vergi borçlarına 72 aya kadar taksit geldi",
+      "spot": "Vadesi geçmiş kamu borçları yıllık %18 tecil faiziyle taksitlendirilebilecek. Başvurular için son tarih 5 Şubat."
+    },
+    {
+      "ustBaslik": "Otomotiv",
+      "baslik": "Otomobil satışları kasımda %29,3 düştü",
+      "spot": "Otomobil ve hafif ticari araç satışları 94 bin 19 adede indi; sektör son dört yılın en zayıf kasımını yaşadı."
+    },
+    {
+      "ustBaslik": "ABD",
+      "baslik": "Fed'in aralıkta faiz artıracağı bekleniyor",
+      "spot": "Reuters anketindeki 93 ekonomistin tamamı aralıkta 25 baz puanlık artış bekliyor; bu beklenti dünya piyasalarını etkiliyor."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "11.108",
+      "degisim": "%0,30",
+      "yon": "down",
+      "neden": "Endeks dün düşüşle kapandı. Borsada tek günlük hareketten sonuç çıkarmamak gerekir; bugün enflasyon verisi hareketi etkileyebilir. (AA, Habertürk)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "50,86",
+      "degisim": "%0,04",
+      "yon": "up",
+      "neden": "Kur yavaş yükselmeyi sürdürüyor. Dolar borcu ya da ithal ürün maliyeti olanlar için küçük ama sürekli bir artış demek. (TCMB gösterge kuru 50,859; ECB referansı 50,862)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,24",
+      "degisim": "%0,43",
+      "yon": "down",
+      "neden": "Euro, TCMB bülteninde bir önceki güne göre geriledi. Euro geliri ya da borcu olanlar için kur farkı yaratır. (tek kaynak)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "5.972",
+      "degisim": "%1,03",
+      "yon": "up",
+      "neden": "Gram altın, ons altın ve dolar kurundan hesaplanır; ons yükselince gram da arttı. Kuyumcudaki alış-satış fiyatı bundan farklı olabilir. (hesaplanan değer)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.652 $",
+      "degisim": "%0,97",
+      "yon": "up",
+      "neden": "Altın, ABD'de özel sektör istihdamının beklentinin altında gelmesinin ardından yükseldi (CNBC-e). Bu, Türkiye'de gram altını da etkiler. (rakam tek kaynak)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "44,54 $",
+      "degisim": "%2,71",
+      "yon": "up",
+      "neden": "Gümüş altınla birlikte yükseldi; gümüşün oynaklığı genellikle altından yüksektir. (tek kaynak)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "59.246 $",
+      "degisim": "%2,27",
+      "yon": "down",
+      "neden": "Bitcoin kısa sürede çok oynayabilen bir varlıktır; bu rakam günün belirli bir anına aittir. (tek kaynak)"
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "1.659 $",
+      "degisim": "%1,73",
+      "yon": "down",
+      "neden": "Kripto paralar birlikte hareket etti. Çok oynak oldukları için sakin bir bütçe aracı sayılmazlar. (tek kaynak)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "Para Politikası Kurulu 10 Aralık'ta toplanacak; karar beklentisi için bu sayıda yeni bir kurum tahmini doğrulanamadı.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. %36 bilgisi önceki sayılarımıza dayanıyor, yeniden doğrulanamadı."
+    },
+    {
+      "kurum": "Fed (ABD Merkez Bankası)",
+      "mevcut": "Bu sayıda doğrulanamadı",
+      "beklenti": "Reuters anketindeki 93 ekonomistin tamamı aralıkta 25 baz puan (yüzde çeyrek puan) artış bekliyor.",
+      "not": "ABD'de faiz artışı doları güçlendirebilir; bu da gelişmekte olan ülke piyasalarını etkileyebilir (CNBC-e, Bloomberg HT)."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki haftalar",
+      "ozet": "Altın dün ABD verisi sonrası yükseldi ama Fed faiz artışı beklentisi baskı yaratıyor.",
+      "neden": "ABD'de faiz artarsa altın tutmanın görece cazibesi azalabilir; zayıf veri ise altını destekleyebilir. İki etki birbirine karşı çalışıyor.",
+      "kimDiyor": "Reuters anketine göre ekonomistler Fed'den artış bekliyor; Citi ocakta da artış öngörüyor. Altın için açıklanmış tek bir kurum hedefi bu sayıda doğrulanamadı; görüşler ayrışıyor.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/altin/altin-ve-gumuste-yukselis-hiz-kazandi-abdden-beklenen-veri-geldi-h43136"
+      }
+    },
+    {
+      "konu": "Politika faizi (TCMB)",
+      "yon": "belirsiz",
+      "vade": "10 Aralık kararı",
+      "ozet": "Aralık toplantısı için bu sayıda yeni bir kurum tahmini doğrulanamadı.",
+      "neden": "Enflasyon verisi bugün gelecek; yüksek çıkarsa faiz indirimi beklentisi zayıflayabilir. Faiz inmezse kredi ve mevduat faizleri kısa vadede çok değişmeyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini doğrulanamadı; yön, enflasyon verisine bağlı görünüyor.",
+      "kaynak": {
+        "ad": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Konut için yeni bir kurum fiyat tahmini yok; finansman yapısı değişiyor.",
+      "neden": "Kredi faizleri yüksek kaldıkça ev almak zorlaşabilir; düşerse talep canlanabilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. Tasarruf finansman şirketlerinin konut finansmanındaki payı %15'e yaklaştı (Habertürk, 27 Kasım; önceki sayımızdaki veri).",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da veri bulunamadı.",
+      "neden": "Satışa çıkan arsa sayısı arttıkça bölgesel fiyatlar etkilenebilir; TOKİ 61 ilde 725 arsayı açık artırmayla satışa çıkarmıştı.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, Kasım ortası).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Satışlar kasımda sert düştü; fiyat için yeni bir kurum tahmini yok.",
+      "neden": "Finansmana erişim zorlaşınca talep azalıyor. Yıl sonu kampanyaları fiyatları etkileyebilir; ancak talep zayıf kalırsa indirim, finansman koşulları sıkı kalırsa da ek baskı gelebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. Kasımda satışlar %29,3 azaldı, ocak-kasımda %16,91 daraldı (Dünya, TRT Haber).",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/sektorler/otomotiv/oto-satisinda-kara-kasim-haberi-849678"
+      }
+    },
+    {
+      "konu": "ABD faizi (Fed)",
+      "yon": "yukari",
+      "vade": "Aralık toplantısı",
+      "ozet": "Ekonomistlerin tamamı aralıkta 25 baz puanlık faiz artışı bekliyor.",
+      "neden": "ABD'de faiz artışı, dolar ve tahvil getirilerini yukarı çekebilir; bu da altın ve gelişmekte olan ülke piyasalarını etkiler.",
+      "kimDiyor": "Reuters anketindeki 93 ekonomistin tamamı; Citigroup ocakta da 25 baz puan artış bekliyor. Aykırı görüş bu kaynaklarda yok.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/piyasalar/ekonomistlerden-fed-icin-yeni-senaryo-gozler-2027nin-ilk-ceyreginde-g43135"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Enflasyon",
+    "baslik": "Enflasyon rakamı bugün açıklanıyor: ne anlama gelir?",
+    "spot": "Aylık ve yıllık enflasyon aynı şey değil. İkisini ayırmak, bugünkü haberi doğru okumanın ilk adımı.",
+    "paragraflar": [
+      "TÜİK bugün kasım ayı enflasyonunu açıklayacak. Enflasyon, sepetteki ürünlerin fiyatının ne kadar arttığını gösterir.",
+      "Ekim ayında fiyatlar bir önceki aya göre %2,58 arttı. Bir önceki yılın aynı ayına göre artış ise %29,77 oldu (TRT Haber).",
+      "BBC Türkçe'ye göre bu ay yıllık oranın yeniden %30'un üzerine çıkması bekleniyor. Bunun cebe anlamı şu: 100 liraya geçen yıl alınan sepet bugün yaklaşık 130 liraya alınıyor.",
+      "Bugünkü rakam başka kararları da etkiler. Merkez Bankası 10 Aralık'ta faiz kararını verecek. Enflasyon yüksek gelirse faizin indirilmesi daha zor olabilir.",
+      "Rakam açıklandıktan sonra iki şeye bakın: aylık artış beklentiden yüksek mi düşük mü, ve yıllık oran %30'un altında mı üstünde mi. Biz bu sayıyı rakam açıklanmadan hazırladık; kesin sonuç için TÜİK'in duyurusuna bakın."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Aylık ve yıllık enflasyon",
+        "metin": "Aylık enflasyon, fiyatların bir önceki aya göre ne kadar arttığını gösterir. Yıllık enflasyon ise bir önceki yılın aynı ayına göre artışı verir."
+      },
+      {
+        "baslik": "Bu ne demek? Alım gücü",
+        "metin": "Aynı parayla alabildiğin mal ve hizmet miktarı. Fiyatlar maaştan hızlı artarsa alım gücü düşer."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Enflasyon",
+      "baslik": "Kasım enflasyonu bugün açıklanacak",
+      "metin": "TÜİK kasım ayı enflasyonunu bugün duyuracak. Ekimde aylık artış %2,58, yıllık artış %29,77 olmuştu.",
+      "etki": "Rakam; kira, maaş ve faiz beklentilerini etkiler. Yüksek çıkarsa faiz indirimi beklentisi zayıflayabilir.",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-enflasyon-rakamlarini-bugun-aciklayacak-965257.html"
+      }
+    },
+    {
+      "etiket": "Türkiye · Vergi",
+      "baslik": "Vergi borçlarına 72 aya kadar taksit imkânı",
+      "metin": "Hazine ve Maliye Bakanlığı'nın düzenlemesi Resmî Gazete'de yayımlandı. Vadesi geçmiş borçlar yıllık %18 tecil faiziyle 72 aya kadar taksitlendirilebilecek. Başvuru için son tarih 5 Şubat.",
+      "etki": "Vergi borcu olanlar için ödeme yükü yayılabilir; ama %18 faiz de ödenecek, hesabı baştan yapın.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/ekonomi/vergi-borclarina-72-ay-taksit-imkani-basvurular-icin-son-tarih-5-subat-haberi-849699"
+      }
+    },
+    {
+      "etiket": "ABD · Faiz",
+      "baslik": "Ekonomistlerin tamamı Fed'den faiz artışı bekliyor",
+      "metin": "Reuters anketine katılan 93 ekonomistin tamamı Fed'in aralık toplantısında 25 baz puanlık artış bekliyor. Çoğunluk 2027'nin ilk çeyreğinde de yeni artışlar öngörüyor.",
+      "etki": "ABD'de faiz artışı dolara talebi artırabilir; bu da Türkiye'de kuru ve altın fiyatını etkileyebilir.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/piyasalar/ekonomistlerden-fed-icin-yeni-senaryo-gozler-2027nin-ilk-ceyreginde-g43135"
+      }
+    },
+    {
+      "etiket": "ABD · İstihdam",
+      "baslik": "Özel sektör istihdamı kasımda beklentinin altında kaldı",
+      "metin": "ABD'de özel sektör istihdamı kasımda 76 bin kişi arttı; piyasa beklentisi 80 bindi. Veriden sonra altın ve gümüş yükseldi.",
+      "etki": "Zayıf iş verisi Fed'in faiz kararı beklentisini ve altın fiyatını etkileyebilir.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/veriler/abdde-ozel-sektor-istihdami-kasimda-beklentilerin-altinda-kaldi-h43140"
+      }
+    },
+    {
+      "etiket": "Türkiye · Otomotiv",
+      "baslik": "Otomobil satışları kasımda %29,3 geriledi",
+      "metin": "Otomobil ve hafif ticari araç satışları kasımda 94 bin 19 adede düştü. Ocak-kasım döneminde satışlar yıllık %16,91 daralarak 977 bin 818 oldu.",
+      "etki": "Kredi ve finansmana erişim zorlaşınca araç talebi azalıyor; ikinci el ve sıfır fiyatlarını izlemekte fayda var.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/sektorler/otomotiv/oto-satisinda-kara-kasim-haberi-849678"
+      }
+    },
+    {
+      "etiket": "Türkiye · Emekli",
+      "baslik": "Emekli maaşı için yeni formül konuşuluyor",
+      "metin": "Habertürk'e göre ekonomi yönetimi bu hafta toplanıp alternatif zam formüllerinin etkisini değerlendirecek. En düşük emekli aylığı yerine kök aylıkların iyileştirilmesi gündemde.",
+      "etki": "Henüz karar yok; kök aylık artarsa emekli maaşının tabanı değil, hesaplama temeli yükselir.",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/emekli-maaslarina-yonelik-duzenlemede-kok-ayliklarin-artirilmasi-gorusu-agirlik-kazandi-3931881"
+      }
+    },
+    {
+      "etiket": "Türkiye · Çalışma",
+      "baslik": "Asgari ücret için ortak akıl vurgusu, DİSK'ten yılda iki zam talebi",
+      "metin": "Çalışma Bakanı Işıkhan 2027 asgari ücretinde ortak aklı esas alacaklarını söyledi. DİSK ise enflasyon tek haneye inene kadar yılda iki zam istedi.",
+      "etki": "Asgari ücret; kira, tazminat ve birçok maaş hesabına referans olduğu için karar geniş kesimi ilgilendirir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-asgari-ucrette-ortak-akli-esas-alacagiz/4145918"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Yapay zekâ · Yatırım",
+      "baslik": "Google, Georgia'da 17 milyar dolarlık veri merkezi kuracak",
+      "metin": "Google, ABD'nin Georgia eyaletinde yeni bir veri merkezi kampüsü için 17 milyar dolar yatırım yapacak.",
+      "neden": "Yapay zekâ programları dev veri merkezlerinde çalışır; büyük yatırımlar bu alandaki rekabetin sürdüğünü gösterir.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/sirketler/google-georgiada-17-milyar-dolarlik-veri-merkezi-kuracak-haberi-849691"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Rakam açıklanmadan önce",
+      "paragraflar": [
+        "Bugün enflasyon rakamı açıklanıyor. Beklentiler var, ama rakam gelene kadar hepsi tahmin.",
+        "Ekimde yıllık enflasyon %29,77'ydi. Eğer %30'un üzerine çıkarsa bu, sayı olarak küçük bir fark gibi görünür. Ama aynı bütçeyle aynı sepeti almaya çalışan aile için yine de bir uyarıdır.",
+        "Rakamı okurken tek bir aya değil, son birkaç ayın gidişine bakmak daha sağlıklı olur."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Vergi taksitinde faizi hesaplayın",
+      "paragraflar": [
+        "Vergi borçlarına 72 aya kadar taksit imkânı geldi. Uzun vade taksiti küçültür, ama toplam ödemeyi artırır.",
+        "Yıllık %18 tecil faizi uygulanacak. Borcunuz varsa önce aylık ödemeyi bütçenize sığdırın, sonra toplam maliyeti hesaplayın.",
+        "Başvuru son tarihi 5 Şubat; acele etmeden, kendi bütçenize göre karar verin."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "Enflasyon beklentinin altında gelirse faiz indirimi konuşmaları güçlenebilir.",
+      "Fed'in artışı beklenenden yumuşak olursa altın ve gelişmekte olan ülke piyasaları rahatlayabilir."
+    ],
+    "olumsuz": [
+      "Enflasyon %30'un belirgin şekilde üstüne çıkarsa faiz indirimi beklentisi zayıflayabilir.",
+      "Fed beklenenden sert davranırsa dolar güçlenebilir; kur ve altın üzerinde baskı oluşabilir."
+    ],
+    "riskler": "Bu sayı, enflasyon rakamı açıklanmadan hazırlandı; gün içinde gelecek veri tabloyu değiştirebilir. Küresel tarafta ABD faiz kararı ve yapay zekâ hisselerindeki dalgalanma da piyasaları etkileyebilir.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Per 3 Aralık",
+      "olay": "TÜİK kasım ayı enflasyon rakamlarını açıklıyor (TRT Haber)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Çar 9 Aralık",
+      "olay": "Fed faiz kararı (önceki sayımızdaki takvim)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Per 10 Aralık",
+      "olay": "TCMB Para Politikası Kurulu toplantısı (önceki sayımızdaki takvim)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Per 31 Aralık",
+      "olay": "Deprem konutlarında peşin ödeme indirimi için son tarih (AFAD)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Cum 5 Şubat",
+      "olay": "Vergi borçlarını taksitlendirme başvurusu için son tarih",
+      "onem": "orta"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Aylık ve yıllık enflasyon",
+      "aciklama": "Aylık: fiyatların bir önceki aya göre artışı. Yıllık: bir önceki yılın aynı ayına göre artış."
+    },
+    {
+      "terim": "Kök aylık",
+      "aciklama": "Emekli aylığının hesaplandığı taban tutar. Zam bu tutarın üzerine yapılır."
+    },
+    {
+      "terim": "Özel sektör istihdamı",
+      "aciklama": "ABD'de devlet dışındaki işyerlerinde çalışan sayısının aylık değişimi. İş piyasasının sağlığını gösterir."
+    },
+    {
+      "terim": "Vergi yapılandırması",
+      "aciklama": "Vadesi geçmiş vergi borcunun daha uzun vadeye yayılarak ödenmesi."
+    }
+  ],
+  "karikatur": {
+    "baslik": "Beklenti",
+    "dayanak": "Dayanak: TÜİK kasım enflasyonunu bugün açıklayacak; ekimde yıllık enflasyon %29,77 olmuştu (TRT Haber).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Bugün enflasyon açıklanıyor, Kemal. Geçen ay yıllık yüzde 29,77'ydi."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Yüzde 30'u geçer diyorlar."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "Kirayı hep geçiyor zaten."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "fiyat",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "sasir",
+            "poz": "eller-havada",
+            "efekt": "soru"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "kafa-kasi",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Rakamı TÜİK açıklıyor, fiyatı kim koyuyor?"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Bakkal, Ahmet Amca. Çay da dahil."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cuzdan",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "telefon",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "gazete",
+            "efekt": "ter"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Ben cüzdanıma bakıyorum, rakamı o da açıklıyor."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "O hep ay sonunda açıklıyor."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "bagir",
+            "poz": "eller-havada",
+            "efekt": "unlem"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Resmî rakam açıklandı, çayı yine yüzde otuz zamlı içiyorsun."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "Çay bile bütçeyi aşmış!"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "telefon",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Resmî rakam ne çıkarsa çıksın, cüzdan raporu hep ay sonunda geliyor."
+          }
+        ]
+      }
+    ]
+  },
+  "teyitNotlari": [
+    "BIST 100 (11.107,58; %0,30 düşüş) AA ve Habertürk haberlerinde tutarlı.",
+    "Dolar/TL: TCMB gösterge kuru (50,859) ile ECB referansı (50,862) uyumlu. Yüzde değişim veri/rakamlar.json'daki otomatik hesaptır.",
+    "Euro/TL (55,24) yalnızca TCMB bülteninden; tek kaynak.",
+    "Ons altın, gümüş, gram altın, Bitcoin ve Ethereum rakamları gold-api ve CoinGecko'dan tek kaynakla alındı (3 Aralık sabahı); ikinci kaynak bulunamadı. Gram altın hesaplanan değerdir.",
+    "S&P 500, Nasdaq, Brent petrol ve ABD 10 yıllık faizi için kapanış rakamı iki kaynakla teyit edilemedi; yazılmadı.",
+    "Kasım enflasyonu açıklanmadan önce hazırlandı; ekim rakamları (%2,58 aylık, %29,77 yıllık) TRT Haber'e dayanır. %30 üzeri beklentisi tek kaynaktır (BBC Türkçe).",
+    "TCMB politika faizi %36 önceki sayılara dayanıyor, yeniden doğrulanamadı. Fed (9 Aralık) ve TCMB (10 Aralık) tarihleri önceki sayımızdaki takvime dayanıyor.",
+    "Konut, arsa ve otomobil beklentilerinde yeni kurum fiyat tahmini bulunamadı; önceki verilerin tarihi belirtildi.",
+    "Altın için kurum hedefi bulunamadı; görüş ayrışması haberlerin genel çerçevesine dayanır.",
+    "Web arama motoru 3 Aralık 2026 verilerini döndürmedi; haberler veri/haberler.json kayıtlarına dayanır."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "TRT Haber – Kasım ayı enflasyon rakamlarını bugün açıklayacak",
+      "url": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-enflasyon-rakamlarini-bugun-aciklayacak-965257.html"
+    },
+    {
+      "baslik": "BBC Türkçe – Enflasyon rakamları açıklanacak: Yeniden %30'un üzerine çıkması bekleniyor",
+      "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Dünya – Vergi borçlarına 72 ay taksit imkanı",
+      "url": "https://www.dunya.com/ekonomi/vergi-borclarina-72-ay-taksit-imkani-basvurular-icin-son-tarih-5-subat-haberi-849699"
+    },
+    {
+      "baslik": "CNBC-e – Ekonomistlerden Fed için yeni senaryo",
+      "url": "https://www.cnbce.com/piyasalar/ekonomistlerden-fed-icin-yeni-senaryo-gozler-2027nin-ilk-ceyreginde-g43135"
+    },
+    {
+      "baslik": "Bloomberg HT – Citi Fed tahminlerini revize etti",
+      "url": "https://www.bloomberght.com/citi-fed-tahminlerini-revize-etti-3796339"
+    },
+    {
+      "baslik": "CNBC-e – ABD'de özel sektör istihdamı kasımda beklentilerin altında kaldı",
+      "url": "https://www.cnbce.com/veriler/abdde-ozel-sektor-istihdami-kasimda-beklentilerin-altinda-kaldi-h43140"
+    },
+    {
+      "baslik": "Dünya – Oto satışında kara kasım",
+      "url": "https://www.dunya.com/sektorler/otomotiv/oto-satisinda-kara-kasim-haberi-849678"
+    },
+    {
+      "baslik": "TRT Haber – Otomobil ve hafif ticari araç pazarı daraldı",
+      "url": "https://www.trthaber.com/haber/ekonomi/otomobil-ve-hafif-ticari-arac-pazari-daraldi-965138.html"
+    },
+    {
+      "baslik": "Habertürk – Emekliye zamda yeni formül",
+      "url": "https://www.haberturk.com/ekonomi/emekli-maaslarina-yonelik-duzenlemede-kok-ayliklarin-artirilmasi-gorusu-agirlik-kazandi-3931881"
+    },
+    {
+      "baslik": "AA – Bakan Işıkhan: Asgari ücrette ortak aklı esas alacağız",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-asgari-ucrette-ortak-akli-esas-alacagiz/4145918"
+    },
+    {
+      "baslik": "CNBC-e – DİSK'ten asgari ücret için yılda iki zam talebi",
+      "url": "https://www.cnbce.com/haberler/diskten-asgari-ucret-icin-yilda-iki-zam-talebi-h43144"
+    },
+    {
+      "baslik": "Dünya – Google, Georgia'da 17 milyar dolarlık veri merkezi kuracak",
+      "url": "https://www.dunya.com/sirketler/google-georgiada-17-milyar-dolarlik-veri-merkezi-kuracak-haberi-849691"
+    },
+    {
+      "baslik": "AA – Borsa günü düşüşle tamamladı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4145720"
+    },
+    {
+      "baslik": "Habertürk – Borsa günü düşüşle tamamladı",
+      "url": "https://www.haberturk.com/ekonomi/borsa-gunu-dususle-tamamladi-3931897"
+    },
+    {
+      "baslik": "CNBC-e – Altın ve gümüşte yükseliş hız kazandı",
+      "url": "https://www.cnbce.com/altin/altin-ve-gumuste-yukselis-hiz-kazandi-abdden-beklenen-veri-geldi-h43136"
+    },
+    {
+      "baslik": "Habertürk – Tasarruf finansman şirketlerinin payı yükseldi",
+      "url": "https://www.haberturk.com/ekonomi/tasarruf-finansman-sirketlerinin-payi-yukseldi-tasitta-yuzde-75-konutta-yuzde-15-3930542"
+    },
+    {
+      "baslik": "TRT Haber – TOKİ 61 ildeki 725 arsayı açık artırmayla satışa sunacak",
+      "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+    }
+  ]
+}
