@@ -1,0 +1,697 @@
+{
+  "tarih": "2026-12-04",
+  "tarihMetni": "4 Aralık 2026, Cuma",
+  "sayi": 33,
+  "notlar": "Borsa rakamı 3 Aralık Perşembe kapanışı; kur TCMB'nin 3 Aralık bülteni; altın, gümüş ve kripto para 7/24 işlem gördüğü için 4 Aralık sabahı değerleri",
+  "gununOzeti": "Kasım enflasyonu yıllık %30,08 geldi; beklentiye paralel olduğu için sürpriz yaratmadı. Merkez Bankası'nın brüt rezervi 136,7 milyar dolarla 2,5 yılın en düşük düzeyine indi. Borsa İstanbul dün %1,98 düştü, Bitcoin ise 52 bin dolar civarına geriledi.",
+  "manset": {
+    "ustBaslik": "Enflasyon",
+    "baslik": "Kasım enflasyonu yıllık %30,08: beklentiye paralel, ama faiz indirimi kolay görünmüyor",
+    "spot": "TÜİK'e göre fiyatlar kasımda bir önceki aya göre %1,11, bir önceki yılın aynı ayına göre %30,08 arttı. Rakam beklentiyle uyumlu geldi. Ancak Merkez Bankası'nın rezerv kaybı nedeniyle 10 Aralık'ta faiz indiriminin zor olduğu yorumları yapılıyor.",
+    "ozet": [
+      "Aylık enflasyon %1,11, yıllık enflasyon %30,08 oldu (TRT Haber). Bağımsız Enflasyon Araştırma Grubu (ENAG) yıllık oranı %44,57 hesapladı (BBC Türkçe).",
+      "SSK ve Bağ-Kur emeklilerinin 5 aylık enflasyon farkı %9,49, memur ve memur emeklilerinin zam oranı %7,45 oldu (TRT Haber).",
+      "Cebine etkisi: Aralıkta kiracıya uygulanabilecek en yüksek zam oranı %31,13 olarak belli oldu (Habertürk).",
+      "Yıllık enflasyon hâlâ %30 civarında; maaş, kira ve birikimin alım gücü bu hızla aşınıyor."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Merkez Bankası",
+      "baslik": "TCMB'nin rezervi 2,5 yılın en düşük seviyesinde",
+      "spot": "Brüt rezervler 27 Kasım haftasında 136,7 milyar dolara geriledi; bu, Mayıs 2024'ten bu yana en düşük düzey."
+    },
+    {
+      "ustBaslik": "Kripto",
+      "baslik": "Bitcoin Ağustos 2024'ten bu yana en düşük seviyede",
+      "spot": "Yapay zekânın şifreleme güvenliğine yönelik yarattığı endişeler Bitcoin'i 51.972 dolara kadar çekti; altın ve gümüş yükseldi."
+    },
+    {
+      "ustBaslik": "Dış ticaret",
+      "baslik": "Kasım ihracatı yıllık %9,1 artışla rekor kırdı",
+      "spot": "Ticaret Bakanı'na göre kasımda mal ihracatı 24,6 milyar dolara ulaştı."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "10.888",
+      "degisim": "%1,98",
+      "yon": "down",
+      "neden": "Endeks dün sert düşüşle kapandı. Tek günlük harekete bakarak karar vermek riskli; enflasyon verisi sonrası satış geldi. (AA, Dünya, Habertürk)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "50,89",
+      "degisim": "%0,05",
+      "yon": "up",
+      "neden": "Kur kontrollü biçimde yavaş yükseliyor. Dolar borcu ya da ithal ürün maliyeti olanlar için küçük ama sürekli artış demek. (TCMB gösterge kuru 50,885; ECB referansı 50,883)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,09",
+      "degisim": "%0,27",
+      "yon": "down",
+      "neden": "Euro, TCMB bülteninde bir önceki güne göre geriledi. Euro geliri ya da borcu olanlar için kur farkı yaratır. (tek kaynak)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "6.048",
+      "degisim": "%1,27",
+      "yon": "up",
+      "neden": "Gram altın, ons altın ve dolar kurundan hesaplanır; ons yükselince gram da arttı. Kuyumcudaki fiyat bundan farklı olabilir. (hesaplanan değer)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.697 $",
+      "degisim": "%1,22",
+      "yon": "up",
+      "neden": "Bitcoin'deki sert düşüşle yatırımcılar altına yöneldi (AA, Dünya). Bu, Türkiye'de gram altını da etkiler. (rakam tek kaynak)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "44,62 $",
+      "degisim": "%0,16",
+      "yon": "up",
+      "neden": "Gümüş altınla birlikte yükseldi; gümüşün fiyatı genellikle altından daha oynaktır. (tek kaynak)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "52.497 $",
+      "degisim": "%11,39",
+      "yon": "down",
+      "neden": "Yapay zekâ kaynaklı güvenlik endişeleri satışı tetikledi. Kripto paralar kısa sürede çok oynayabilir; bu rakam günün belirli bir anına aittir. (AA, Habertürk, CoinGecko)"
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "1.599 $",
+      "degisim": "%3,61",
+      "yon": "down",
+      "neden": "Kripto paralar birlikte hareket etti. Çok oynak oldukları için sakin bir bütçe aracı sayılmazlar. (tek kaynak)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "Bu sayıda doğrulanamadı",
+      "beklenti": "Para Politikası Kurulu 10 Aralık'ta toplanıyor. Ekonomim'e göre enflasyon beklentiye paralel gelse de rezerv kaybı ve sıkılaştırma nedeniyle indirim zor görünüyor.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. Güncel oranı bu sayıda ikinci kaynakla teyit edemedik."
+    },
+    {
+      "kurum": "Avrupa Merkez Bankası (AMB)",
+      "mevcut": "Bu sayıda doğrulanamadı",
+      "beklenti": "AMB Yönetim Kurulu üyesi Olli Rehn, bu ay faiz artırılmasının muhtemel olduğu sinyalini verdi (Bloomberg HT).",
+      "not": "Avrupa'da faiz artışı euroyu etkileyebilir; euro geliri ya da borcu olanlar kur hareketlerini izlemeli."
+    },
+    {
+      "kurum": "Fed (ABD Merkez Bankası)",
+      "mevcut": "Bu sayıda doğrulanamadı",
+      "beklenti": "Önceki sayımızda aktardığımız Reuters anketinde ekonomistler aralıkta 25 baz puan (yüzde çeyrek puan) artış bekliyordu. ABD Başkanı Trump ise faiz indirimi istediğini yineledi (Bloomberg HT, CNBC-e).",
+      "not": "Bu sayıda yeni bir Fed tahmini doğrulanamadı."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki haftalar",
+      "ozet": "Altın, kripto paradaki sert düşüşle yükseldi; yönü ABD verileri ve faiz kararları belirleyecek.",
+      "neden": "Yatırımcılar riskli varlıklardan çıkınca altına yöneliyor. ABD'de faiz yükselirse altının cazibesi azalabilir.",
+      "kimDiyor": "Dünya'nın haberinde HSBC, Saxo Bank ve TD Securities'ten değerlendirmeler yer alıyor; içeriklerini bu sayıda doğrulayamadık. Açıklanmış net bir kurum hedefi aktaramıyoruz.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/foto-galeri/ekonomi/bitcoin-coktu-altin-yukselise-gecti-uc-dev-kurumdan-kritik-degerlendirme-galeri-849837"
+      }
+    },
+    {
+      "konu": "Politika faizi (TCMB)",
+      "yon": "belirsiz",
+      "vade": "10 Aralık kararı",
+      "ozet": "Enflasyon beklentiye paralel geldi ama indirim için rezerv kaybı engel olarak görülüyor.",
+      "neden": "Faiz inmezse kredi ve mevduat faizleri kısa vadede çok değişmeyebilir. Rezerv kaybı sürerse Merkez Bankası sıkı duruşunu koruyabilir.",
+      "kimDiyor": "Ekonomim analizi indirimin zor olduğunu söylüyor; başka kurumların tahmini bu sayıda doğrulanamadı.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/enflasyon-musaade-etse-de-merkezin-faiz-indirimi-zor-haberi-935246"
+      }
+    },
+    {
+      "konu": "Enflasyon (yıl sonu)",
+      "yon": "asagi",
+      "vade": "Yıl sonu",
+      "ozet": "ING, yıl sonunda yıllık enflasyonun %30'un altında kalacağını öngörüyor.",
+      "neden": "ING'ye göre kasım rakamı umut verici sinyaller içeriyor. Öngörü gerçekleşirse alım gücü kaybı yavaşlayabilir.",
+      "kimDiyor": "ING Think analizi (Bloomberg HT'ye göre). Başka bir kurumun yıl sonu tahmini bu sayıda doğrulanamadı.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/ing-turkiye-icin-enflasyon-ongorusunu-degistirmedi-3796423"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Konut için yeni bir kurum fiyat tahmini yok; alıcılar temkinli.",
+      "neden": "Yüksek faizler ve alternatif yatırım araçlarının getirisi ev almayı zorlaştırıyor. Kredi faizleri düşerse talep canlanabilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. Ekonomim, sahibinden.com verilerine göre alıcıların fiyat kolladığını yazıyor.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/turkiye-vitrine-bakiyor-alicilar-fiyat-kolluyor-haberi-935251"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da veri bulunamadı.",
+      "neden": "Satışa çıkan arsa sayısı arttıkça bölgesel fiyatlar etkilenebilir; TOKİ 61 ilde 725 arsayı açık artırmayla satışa çıkarmıştı.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, Kasım ortası).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Otomobil için yeni bir kurum fiyat tahmini yok; talep zayıf seyrediyor.",
+      "neden": "Faizler yüksek kaldıkça taşıt kredisi pahalı kalıyor ve talep azalabilir. Yıl sonu kampanyaları fiyatları etkileyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. Önceki sayımızda aktardığımız veriye göre kasımda otomobil ve hafif ticari araç satışları %29,3 azalmıştı. Ekonomim, erkeklerin otomobil ilanlarına baktığını ama fiyat beklediklerini yazıyor.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/turkiye-vitrine-bakiyor-alicilar-fiyat-kolluyor-haberi-935251"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Merkez Bankası",
+    "baslik": "Merkez Bankası'nın rezervi neden azaldı, bu bize ne anlatıyor?",
+    "spot": "Enflasyon verisi beklentiye uydu ama gündemin asıl konusu rezerv. Rakamlar, faiz kararının neden zor olduğunu açıklıyor.",
+    "paragraflar": [
+      "Merkez Bankası'nın brüt rezervi 27 Kasım haftasında 5 milyar 315 milyon dolar azalarak 136,7 milyar dolara indi. Bu, Mayıs 2024'ten bu yana en düşük düzey (Bloomberg HT, Habertürk).",
+      "Rezerv, Merkez Bankası'nın kasasındaki döviz ve altının toplamıdır. Ülkenin dış borç ödemesinde ve kuru dengelemesinde bu kasa kullanılır.",
+      "Ekonomim'in haberine göre Merkez Bankası 16 Eylül'den bu yana 41,2 milyar dolar, son üç ayda ise 43 milyar dolar döviz sattı. Yani kasadan çıkan para kurun hızlı yükselmesini engellemek için kullanıldı.",
+      "Reuters'ın görüştüğü dört bankacıya göre Merkez Bankası yaklaşık 60 ton altını 7 milyar dolar karşılığında swap işlemine konu etti (CNBC-e). Swap, altını bir süreliğine teminat gösterip karşılığında döviz almak demektir.",
+      "Kasım enflasyonu aylık %1,11 ile beklentiye paralel geldi. Normalde bu, faiz indirimi için olumlu bir işaret sayılır. Ancak Ekonomim'e göre rezerv kaybı nedeniyle 10 Aralık'ta indirim zor.",
+      "Cebine etkisi: Faiz inmezse kredi ve mevduat faizleri kısa vadede çok değişmeyebilir. Rezerv kaybı sürerse kur ve piyasalar üzerindeki baskıya dikkat etmek gerekir."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Brüt rezerv",
+        "metin": "Merkez Bankası'nın elindeki döviz ve altının toplamı. Bankaların ve devletin Merkez Bankası'ndan aldığı krediler de bu tutarın içinde sayılır, bu yüzden net rezerv bundan daha düşüktür."
+      },
+      {
+        "baslik": "Bu ne demek? Swap",
+        "metin": "Bir varlığı (burada altını) belirli bir süre için verip karşılığında döviz almak ve sonra geri almak. Satış değil, geçici bir takastır."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Enflasyon",
+      "baslik": "Kasım enflasyonu yıllık %30,08 oldu",
+      "metin": "TÜİK'e göre Tüketici Fiyat Endeksi kasımda aylık %1,11, yıllık %30,08 arttı. Ekonomim'e göre meyve ve sebze fiyatları etkili oldu ve rakam beklentiye paralel geldi. ENAG yıllık enflasyonu %44,57 olarak açıkladı.",
+      "etki": "Yıllık %30 civarındaki enflasyon, maaş ve birikimin alım gücünü aşındırmayı sürdürüyor.",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/kasim-enflasyonu-aciklandi-965288.html"
+      }
+    },
+    {
+      "etiket": "Türkiye · Emekli",
+      "baslik": "Emekli ve memur zam oranları belli oldu",
+      "metin": "SSK ve Bağ-Kur emeklilerinin 5 aylık enflasyon farkı %9,49, memur ve memur emeklilerinin zam oranı %7,45 olarak hesaplandı. Kirada tavan zam oranı ise %31,13.",
+      "etki": "Ocak zammının temelini bu oranlar oluşturuyor; kiracılar için aralıkta uygulanabilecek en yüksek artış %31,13.",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/memur-ve-memur-emeklisinin-5-aylik-zam-orani-belli-oldu-965293.html"
+      }
+    },
+    {
+      "etiket": "Türkiye · Rezerv",
+      "baslik": "TCMB rezervleri 2,5 yılın en düşük seviyesinde",
+      "metin": "Brüt rezerv 27 Kasım haftasında 5 milyar 315 milyon dolar azalarak 136,7 milyar dolara indi. Bu, Mayıs 2024'ten bu yana en düşük düzey.",
+      "etki": "Rezerv azalması kurun dengelenmesi için kullanılan kasanın küçüldüğü anlamına gelir; faiz kararı beklentilerini etkileyebilir.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/tcmb-rezervleri-2-5-yilin-en-dusuk-seviyesinde-3796443"
+      }
+    },
+    {
+      "etiket": "Türkiye · Merkez Bankası",
+      "baslik": "TCMB'den 60 tonluk altın swap'ı iddiası",
+      "metin": "Reuters'ın görüştüğü dört bankacıya göre Merkez Bankası yaklaşık 60 ton altını 7 milyar dolar karşılığında swap işlemine konu etti.",
+      "etki": "Swap geçici bir döviz kaynağı sağlar; Merkez Bankası'nın kasasını desteklemek için kullanılan yöntemlerden biridir. Bilgi bankacıların anlatımına dayanıyor.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/haberler/tcmbden-dikkat-ceken-altin-hamlesi-60-tonluk-swap-islemi-h43236"
+      }
+    },
+    {
+      "etiket": "Türkiye · Borsa",
+      "baslik": "Borsa İstanbul günü %1,98 düşüşle kapattı",
+      "metin": "BIST 100 endeksi 3 Aralık'ta %1,98 değer kaybederek 10.888,20 puandan tamamladı.",
+      "etki": "Endeksteki düşüş, fon ve hisse yatırımı olanların portföy değerini etkiler. Günlük hareketler kısa vadeli dalgalanma olabilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4147010"
+      }
+    },
+    {
+      "etiket": "Kripto · Bitcoin",
+      "baslik": "Bitcoin Ağustos 2024'ten bu yana en düşük düzeyde",
+      "metin": "Bitcoin, yapay zekânın kriptografik güvenliğe yönelik oluşturduğu tehditlere ilişkin endişelerle 51.972 dolara kadar geriledi. Aynı dönemde altın ve gümüş yükseldi (AA).",
+      "etki": "Kripto paralar çok oynaktır; kısa sürede değerin büyük kısmı kaybedilebilir. Sağlam bir birikim aracı olarak görülmemeli.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yapay-zeka-kaynakli-guvenlik-endiseleriyle-agustos-2024ten-bu-yana-en-dusuk-seviyeye-geriledi/4146612"
+      }
+    },
+    {
+      "etiket": "Türkiye · Dış ticaret",
+      "baslik": "Kasım ihracatı rekor kırdı",
+      "metin": "Ticaret Bakanı Bolat'a göre kasımda mal ihracatı geçen yılın aynı ayına göre %9,1 artarak 24,6 milyar dolara ulaştı.",
+      "etki": "İhracat artışı ülkeye döviz girişi demektir ve kur üzerindeki baskıyı hafifletebilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-kasimda-mal-ihracati-gecen-yilin-ayni-donemine-gore-yuzde-9-1-artarak-rekor-kirdi/4146221"
+      }
+    },
+    {
+      "etiket": "ABD · İş piyasası",
+      "baslik": "ABD'de işsizlik başvuruları 1969'dan bu yana en düşükte",
+      "metin": "28 Kasım'da biten haftada ilk kez işsizlik maaşı başvuranların sayısı 181 bine indi ve beklentinin altında kaldı.",
+      "etki": "Güçlü iş piyasası ABD'de faiz indirimi beklentisini zayıflatabilir; bu da dolar ve altın fiyatını etkiler.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/veriler/abdde-issizlik-basvurularinda-57-yilin-en-dusuk-seviyesi-beklentileri-asti-h43251"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Yapay zekâ · Çip",
+      "baslik": "Nvidia CEO'su: Yapay zekâ çipleri Çin'e kaçak yollarla girmiş olabilir",
+      "metin": "ABD Senatosu Bankacılık Komitesi'nin sorularını yanıtlayan Jensen Huang, çiplerin büyük olasılıkla Çin'e kaçak yollarla sokulduğuna inandığını söyledi.",
+      "neden": "Yapay zekâ çipleri küresel rekabetin ve ticaret kısıtlamalarının merkezinde; bu tür açıklamalar teknoloji hisselerini etkileyebilir.",
+      "kaynak": {
+        "ad": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "etiket": "Yapay zekâ · Finans",
+      "baslik": "Çin Merkez Bankası'ndan borçla yapay zekâ yatırımı uyarısı",
+      "metin": "Çin Merkez Bankası Başkanı Pan Gongşıng, yüksek riskli borçlanmaya dayanan yapay zekâ yatırımlarının küresel finansal risk oluşturabileceğini söyledi.",
+      "neden": "Yapay zekâ yatırımları büyürken borçlanma da artıyor; bu risk piyasalarda dalgalanma yaratabilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/cinden-borca-dayali-yapay-zeka-yatirimlarinin-kuresel-finansal-risk-olusturabilecegi-uyarisi/4147107"
+      }
+    },
+    {
+      "etiket": "Yapay zekâ · Şirketler",
+      "baslik": "SEC'ten şirketlere uyarı: Yapay zekâ sorumluluğu devralamaz",
+      "metin": "ABD Menkul Kıymetler ve Borsa Komisyonu, finansal raporlamada yapay zekâ kullanımının şirket yönetiminin sorumluluğunu ortadan kaldırmadığını vurguladı.",
+      "neden": "Şirketler yapay zekâyı kullansa da rakamlardan kendileri sorumlu; bu yatırımcıyı korumaya yönelik bir mesaj.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/sec-ten-sirketlere-uyari-yapay-zeka-sorumlulugu-devralamaz-3796517"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Sürpriz olmayan rakam",
+      "paragraflar": [
+        "Kasım enflasyonu beklentiye paralel geldi: aylık %1,11, yıllık %30,08. Sürpriz olmaması iyi bir şey, ama yıllık oranın hâlâ %30 civarında olması hayatın pahalı kaldığını gösteriyor.",
+        "Ekonomim'in yazdığı gibi asıl soru rakamın kendisi değil, Merkez Bankası'nın rezerv kaybı. Rezerv azaldıkça faiz kararı da zorlaşıyor.",
+        "Bu iki başlığı birlikte okumak lazım. Enflasyon bir yana, kasanın durumu da yön belirliyor. 10 Aralık'taki karar bunu gösterecek."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Bitcoin düşerken altın neden yükseldi?",
+      "paragraflar": [
+        "Bitcoin yapay zekâ kaynaklı güvenlik endişeleriyle Ağustos 2024'ten bu yana en düşük düzeye indi. Aynı gün altın ve gümüş yükseldi.",
+        "Bu, piyasada bilinen bir davranıştır: yatırımcılar belirsizlik arttığında riskli varlıklardan çıkıp güvenli sayılan varlıklara yönelir. Her zaman böyle olmak zorunda değil.",
+        "İzlenecek şeyler: ABD verileri, Merkez Bankası'nın 10 Aralık kararı ve rezerv rakamları. Bu satırlar tavsiye değil, okuma rehberidir."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Kiracı ve emekli için kasım rakamları ne anlatıyor?",
+      "paragraflar": [
+        "Aralıkta kiracıya uygulanabilecek en yüksek artış oranı %31,13. Bu bir tavandır; ev sahibiyle konuşarak daha düşük bir oran da belirlenebilir.",
+        "SSK ve Bağ-Kur emeklilerinin 5 aylık enflasyon farkı %9,49 oldu. Emekliyseniz ocak zammını hesaplarken bu farkın nasıl uygulanacağını resmî duyurulardan takip edin.",
+        "Kripto paralardaki sert düşüş bir hatırlatma: kısa sürede yüksek getiri vaat eden her şeyde kayıp riski de yüksektir. Acil durum birikiminiz için risk almamak en sağlıklısıdır."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "Rezerv kaybı yavaşlarsa Merkez Bankası'nın faiz kararındaki hareket alanı genişleyebilir.",
+      "Yıl sonuna doğru enflasyon ING'nin öngördüğü gibi %30'un altına inerse alım gücü kaybı yavaşlayabilir."
+    ],
+    "olumsuz": [
+      "Rezerv kaybı sürerse faiz indirimi ertelenebilir ve kredi maliyetleri yüksek kalabilir.",
+      "Kripto paradaki satış dalgası başka piyasalara yayılırsa dalgalanma artabilir."
+    ],
+    "riskler": "ABD'de bugün açıklanacak veriler, Avrupa Merkez Bankası'nın olası faiz artışı ve Orta Doğu'daki gerginlik piyasalarda yön değişikliği yaratabilir. Hürmüz Boğazı gerginliği nedeniyle petrolün haftalık bazda güçlü kazanca yöneldiği bildirildi (Investing.com Türkiye).",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Cum 4 Aralık",
+      "olay": "ABD'de piyasaları etkileyecek verilerin 16.30'da açıklanması bekleniyor (Dünya)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Çar 9 Aralık",
+      "olay": "Türk-İş Başkanlar Kurulu, asgari ücret tespit komisyonu toplantısından önce saat 9.30'da toplanacak (Habertürk)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Per 10 Aralık",
+      "olay": "TCMB Para Politikası Kurulu faiz kararı (Ekonomim)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Per 24 Aralık",
+      "olay": "TMSF'nin Sivas Demir Çelik varlıkları için ihale tarihi (CNBC-e)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Cum 5 Şubat",
+      "olay": "Vergi borçlarını yapılandırma başvurusu için son tarih (Ekonomim)",
+      "onem": "orta"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Dezenflasyon",
+      "aciklama": "Fiyatların artmaya devam etmesi ama artış hızının yavaşlaması. Fiyatlar düşmüyor, sadece daha yavaş yükseliyor."
+    },
+    {
+      "terim": "Kira artış tavanı",
+      "aciklama": "Ev sahibinin kiracıya uygulayabileceği en yüksek zam oranı. Bu oran 12 aylık enflasyon ortalamasına göre hesaplanır."
+    },
+    {
+      "terim": "ENAG",
+      "aciklama": "Akademisyenlerden oluşan bağımsız grup. TÜİK'ten ayrı olarak kendi enflasyon rakamını hesaplar."
+    },
+    {
+      "terim": "Haftalık işsizlik başvurusu",
+      "aciklama": "ABD'de bir haftada ilk kez işsizlik maaşı isteyenlerin sayısı. İş piyasasının sağlığını gösteren hızlı bir göstergedir."
+    }
+  ],
+  "karikatur": {
+    "baslik": "Sürpriz Yok",
+    "dayanak": "Dayanak: Kasım enflasyonu yıllık %30,08 geldi (TRT Haber); Bitcoin %11 civarında düşüşle Ağustos 2024'ten beri en düşük seviyede (AA).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Kasımda yıllık enflasyon yüzde 30,08 çıkmış, Kemal."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Beklentiye paralel, yani sürpriz yok."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "Sürprizi ben kripto ekranında yaşadım."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "kumbara",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "normal",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "kafa-kasi",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Ben hâlâ kumbaraya güveniyorum."
+          },
+          {
+            "kim": "kemal",
+            "metin": "Kumbara da çay zammını duymuştur."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cuzdan",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "ter"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Biriktirdiğimin bir kısmı ekranda eridi."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "Garanti getiri vaadine hiç inanma kızım."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "bagir",
+            "poz": "eller-havada",
+            "efekt": "unlem"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Bende fiyat belli: bardağı küçülttüm."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "Fiyat belli, bardak belirsiz!"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "telefon",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Bu ayın en istikrarlı getirisi bizim kahvenin çay zammı."
+          }
+        ]
+      }
+    ]
+  },
+  "teyitNotlari": [
+    "BIST 100 (10.888,20; %1,98 düşüş) AA, Dünya ve Habertürk haberlerinde tutarlı (kaynakların hepsi aynı haber akışına dayanıyor).",
+    "Dolar/TL: TCMB gösterge kuru 50,885 ile ECB referansı 50,883 uyumlu. Euro/TL, Ethereum ve gümüş rakamları tek kaynaktan.",
+    "Ons altın 3.697 $ (gold-api) alındı; Dünya haberinde onsun 3.770 doları aştığı yazıyor. Fark, gün içi hareketten kaynaklanıyor olabilir; resmî kapanış teyit edilemedi. Gram altın hesaplanan değerdir.",
+    "Bitcoin 52.497 $ (CoinGecko, sabah değeri); AA ve Habertürk 51.972 $ ile Ağustos 2024'ten beri en düşük seviyeyi bildiriyor. Yüzde değişim otomatik hesaptır; Dünya %14'ü aşan düşüş yazıyor, aradaki fark ölçüm anından kaynaklanıyor olabilir.",
+    "S&P 500, Nasdaq, Brent petrol ve ABD 10 yıllık faizi için iki kaynaklı kapanış rakamı bulunamadı; yazılmadı. New York borsası için yalnızca 'karışık kapandı' bilgisi var.",
+    "TCMB politika faizi, AMB ve Fed'in güncel faiz oranları bu sayıda teyit edilemedi. Fed'in aralık toplantı tarihi doğrulanamadığı için ajandaya eklenmedi.",
+    "TCMB'nin 60 tonluk altın swap'ı Reuters'ın bankacılara dayandırdığı bir haberdir; resmî açıklama yoktur.",
+    "Konut, arsa ve otomobil beklentilerinde yeni kurum fiyat tahmini bulunamadı. Otomobil satışlarındaki %29,3 düşüş önceki sayımızdan alınmıştır.",
+    "Altın için HSBC, Saxo Bank ve TD Securities değerlendirmelerinin içeriği doğrulanamadı; hedef fiyat yazılmadı.",
+    "Web arama motoru 3-4 Aralık 2026 verilerini döndürmedi; haberler veri/haberler.json kayıtlarına dayanır. Ekonomim'in 'sıkılaştırma' ifadesi tek kaynaktır."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "TRT Haber – Kasım enflasyonu açıklandı",
+      "url": "https://www.trthaber.com/haber/ekonomi/kasim-enflasyonu-aciklandi-965288.html"
+    },
+    {
+      "baslik": "BBC Türkçe – Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
+      "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Ekonomim – Enflasyon müsaade etse de Merkez'in faiz indirimi zor",
+      "url": "https://www.ekonomim.com/ekonomi/enflasyon-musaade-etse-de-merkezin-faiz-indirimi-zor-haberi-935246"
+    },
+    {
+      "baslik": "TRT Haber – Memur ve memur emeklisinin 5 aylık zam oranı belli oldu",
+      "url": "https://www.trthaber.com/haber/ekonomi/memur-ve-memur-emeklisinin-5-aylik-zam-orani-belli-oldu-965293.html"
+    },
+    {
+      "baslik": "Habertürk – Kirada tavan zam oranı belli oldu",
+      "url": "https://www.haberturk.com/ekonomi/kirada-tavan-zam-orani-belli-oldu-3932005"
+    },
+    {
+      "baslik": "Bloomberg HT – TCMB rezervleri 2,5 yılın en düşük seviyesinde",
+      "url": "https://www.bloomberght.com/tcmb-rezervleri-2-5-yilin-en-dusuk-seviyesinde-3796443"
+    },
+    {
+      "baslik": "Habertürk – Merkez Bankası rezervlerinde gerileme",
+      "url": "https://www.haberturk.com/ekonomi/merkez-bankasi-rezervleri-136-7-milyar-dolar-oldu-3932134"
+    },
+    {
+      "baslik": "Ekonomim – 2,5 ayda 41.2 milyar dolar satıldı",
+      "url": "https://www.ekonomim.com/ekonomi/25-ayda-412-milyar-dolar-satildi-haberi-935248"
+    },
+    {
+      "baslik": "CNBC-e – TCMB'den dikkat çeken altın hamlesi: 60 tonluk swap işlemi",
+      "url": "https://www.cnbce.com/haberler/tcmbden-dikkat-ceken-altin-hamlesi-60-tonluk-swap-islemi-h43236"
+    },
+    {
+      "baslik": "AA – Borsa günü düşüşle tamamladı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4147010"
+    },
+    {
+      "baslik": "Dünya – Borsa İstanbul günü düşüşle tamamladı",
+      "url": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-dususle-tamamladi-haberi-849807"
+    },
+    {
+      "baslik": "Habertürk – Borsa günü düşüşle tamamladı",
+      "url": "https://www.haberturk.com/ekonomi/borsa-gunu-dususle-tamamladi-3932188"
+    },
+    {
+      "baslik": "AA – Bitcoin Ağustos 2024'ten bu yana en düşük seviyeye geriledi",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yapay-zeka-kaynakli-guvenlik-endiseleriyle-agustos-2024ten-bu-yana-en-dusuk-seviyeye-geriledi/4146612"
+    },
+    {
+      "baslik": "AA – Kripto para piyasasında sert düşüş yaşanırken altın ve gümüş yükseldi",
+      "url": "https://www.aa.com.tr/tr/ekonomi/kripto-para-piyasasinda-sert-dusus-yasanirken-altin-ve-gumus-yukseldi/4147016"
+    },
+    {
+      "baslik": "Dünya – Bitcoin çöktü, altın yükselişe geçti",
+      "url": "https://www.dunya.com/foto-galeri/ekonomi/bitcoin-coktu-altin-yukselise-gecti-uc-dev-kurumdan-kritik-degerlendirme-galeri-849837"
+    },
+    {
+      "baslik": "AA – Bolat: Kasımda mal ihracatı %9,1 artarak rekor kırdı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-kasimda-mal-ihracati-gecen-yilin-ayni-donemine-gore-yuzde-9-1-artarak-rekor-kirdi/4146221"
+    },
+    {
+      "baslik": "CNBC-e – ABD'de işsizlik başvuruları 57 yılın en düşük seviyesinde",
+      "url": "https://www.cnbce.com/veriler/abdde-issizlik-basvurularinda-57-yilin-en-dusuk-seviyesi-beklentileri-asti-h43251"
+    },
+    {
+      "baslik": "Bloomberg HT – ING, Türkiye için enflasyon öngörüsünü değiştirmedi",
+      "url": "https://www.bloomberght.com/ing-turkiye-icin-enflasyon-ongorusunu-degistirmedi-3796423"
+    },
+    {
+      "baslik": "Ekonomim – Türkiye vitrine bakıyor, alıcılar fiyat kolluyor",
+      "url": "https://www.ekonomim.com/ekonomi/turkiye-vitrine-bakiyor-alicilar-fiyat-kolluyor-haberi-935251"
+    },
+    {
+      "baslik": "TRT Haber – TOKİ 61 ildeki 725 arsayı açık artırmayla satışa sunacak",
+      "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+    },
+    {
+      "baslik": "BBC Türkçe – Nvidia CEO'su Huang: Yapay zekâ çipleri Çin'e kaçak yollarla sokulmuş olabilir",
+      "url": "https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Bloomberg HT – SEC'ten şirketlere uyarı: Yapay zekâ sorumluluğu devralamaz",
+      "url": "https://www.bloomberght.com/sec-ten-sirketlere-uyari-yapay-zeka-sorumlulugu-devralamaz-3796517"
+    },
+    {
+      "baslik": "AA – Çin'den borca dayalı yapay zekâ yatırımları uyarısı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/cinden-borca-dayali-yapay-zeka-yatirimlarinin-kuresel-finansal-risk-olusturabilecegi-uyarisi/4147107"
+    },
+    {
+      "baslik": "Habertürk – Türk-İş asgari ücret için toplanacak",
+      "url": "https://www.haberturk.com/ekonomi/turk-is-asgari-ucret-icin-toplanacak-3932070"
+    },
+    {
+      "baslik": "CNBC-e – TMSF Sidemir'i satışa çıkardı",
+      "url": "https://www.cnbce.com/sirket-haberleri/turkiyenin-sanayi-devlerinden-sidemir-satisa-cikti-tmsf-14-milyar-tl-istedi-h43269"
+    },
+    {
+      "baslik": "Ekonomim – Yapılandırmada oran düştü ama maliyet hâlâ yüksek",
+      "url": "https://www.ekonomim.com/ekonomi/yapilandirmada-oran-dustu-ama-maliyet-hala-yuksek-haberi-935247"
+    },
+    {
+      "baslik": "Bloomberg HT – Rehn'den bu ay için faiz artışı sinyali",
+      "url": "https://www.bloomberght.com/rehn-den-bu-ay-icin-faiz-artisi-sinyali-3796393"
+    }
+  ]
+}

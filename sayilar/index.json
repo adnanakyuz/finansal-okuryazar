@@ -1,6 +1,12 @@
 {
   "sayilar": [
     {
+      "tarih": "2026-12-04",
+      "tarihMetni": "4 Aralık 2026, Cuma",
+      "sayi": 33,
+      "baslik": "Kasım enflasyonu yıllık %30,08: beklentiye paralel, ama faiz indirimi kolay görünmüyor"
+    },
+    {
       "tarih": "2026-12-03",
       "tarihMetni": "3 Aralık 2026, Perşembe",
       "sayi": 32,
