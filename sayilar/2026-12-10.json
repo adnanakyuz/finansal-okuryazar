@@ -1,0 +1,639 @@
+{
+  "tarih": "2026-12-10",
+  "tarihMetni": "10 Aralık 2026, Perşembe",
+  "sayi": 34,
+  "notlar": "Rakamlar 9 Aralık Çarşamba kapanışı; kur TCMB'nin 9 Aralık bülteni; altın, kripto ve Brent 9 Aralık gün içi değerleri. Merkez Bankası kararı bugün saat 14.00'te açıklanacak, bu sayıda yoktur.",
+  "gununOzeti": "Bugün yılın son faiz kararı günü: Merkez Bankası saat 14.00'te kararını açıklayacak ve ekonomistler politika faizinin %36'da sabit kalmasını bekliyor. Faiz sabit kalırsa kredi ve mevduat faizlerinde ani bir değişiklik beklenmiyor. Asgari ücret masası da çalışmaya başladı; ikinci toplantı 15 Aralık'ta.",
+  "manset": {
+    "ustBaslik": "Merkez Bankası · Faiz Kararı",
+    "baslik": "Yılın son faiz kararı bugün: ekonomistler %36'da sabit bekliyor",
+    "spot": "Merkez Bankası'nın Para Politikası Kurulu bugün toplanıyor ve karar saat 14.00'te açıklanacak. Bloomberg HT'nin anketine katılanlar politika faizinin %36'da korunacağını öngörüyor. Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir; kredi ve mevduat faizlerinin yönünü etkiler.",
+    "ozet": [
+      "Politika faizi şu an %36; ekonomistler Aralık'ta değişiklik beklemiyor (Bloomberg HT, TRT Haber).",
+      "Karar çıkınca bu sayıya ek yapılabilir; şu an sonucu bilmiyoruz.",
+      "Aynı gün Fed'in de faiz artırması bekleniyordu; sonucu bu sayıda teyit edemedik.",
+      "Asgari ücret komisyonu ilk toplantısını yaptı, ikinci toplantı 15 Aralık Salı."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Asgari Ücret",
+      "baslik": "Asgari ücret masası kuruldu: Türk-İş 45.960 TL istiyor",
+      "spot": "Komisyon ilk toplantısını yaptı. Türk-İş net 45.960 TL talep ediyor, Çalışma Bakanı ise \"rakam yok\" dedi. İkinci toplantı 15 Aralık'ta."
+    },
+    {
+      "ustBaslik": "Borsa",
+      "baslik": "BIST 100 dün %1,38 yükselerek 10.812 puanda kapandı",
+      "spot": "Borsa İstanbul dün günü yükselişle tamamladı. Gözler bugün Merkez Bankası'nın faiz kararında ve Fed'in mesajlarında."
+    },
+    {
+      "ustBaslik": "Teknoloji",
+      "baslik": "Yerli yapay zekâ BİLGE yarın kullanıma açılıyor",
+      "spot": "TÜBİTAK BİLGEM'in geliştirdiği model 11 Aralık Cuma günü saat 12.00'de kullanıma sunulacak."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "10.812",
+      "degisim": "%1,38",
+      "yon": "up",
+      "neden": "Borsa dün günü yükselişle bitirdi. Hisse fiyatları faiz kararı beklentisiyle oynuyor; tek günlük harekete bakıp karar vermek riskli. (AA, Dünya)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "51,07",
+      "degisim": "%0,04",
+      "yon": "up",
+      "neden": "Kur yavaş ve kontrollü yükseliyor. Dövizle borcu ya da gideri olanlar için maliyet kademeli artıyor. (TCMB, ECB referansı)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,49",
+      "degisim": "%0,13",
+      "yon": "up",
+      "neden": "Euro dolara karşı da biraz güçlendi; avro geliri ya da gideri olanlar kuru izliyor. (TCMB)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "6.235",
+      "degisim": "%0,9",
+      "yon": "up",
+      "neden": "Ons altın ve dolar kuru birlikte yükseldi. Borsa İstanbul'daki standart altın fiyatı da gün sonunda 6.235 TL'ye çıktı. (TRT Haber)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.797 $",
+      "degisim": "%0,8",
+      "yon": "up",
+      "neden": "Altın, Fed kararı öncesinde dar bir aralıkta hareket ediyor. ABD'de faiz yükselirse altının cazibesi azalabilir. (Bloomberg HT)"
+    },
+    {
+      "ad": "Brent petrol",
+      "deger": "90,61 $",
+      "degisim": "—",
+      "yon": "flat",
+      "neden": "Petrol 90 dolar civarında. Günlük değişim oranı teyit edilemedi. Petrol yüksek kalırsa akaryakıt ve taşıma maliyetleri ağır kalabilir. (TRT Haber, Bloomberg HT)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "50.652 $",
+      "degisim": "%8,51",
+      "yon": "up",
+      "neden": "Bitcoin son 24 saatte toparlandı ama gün içinde 45 bin dolarların altını da gördü. Kripto fiyatları çok oynak; kısa vadede sert iniş çıkış olabilir. (CoinGecko, CNBC-e)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "46,13 $",
+      "degisim": "%2,21",
+      "yon": "up",
+      "neden": "Gümüş, altınla birlikte yükseldi; tek kaynaktan alınan değerdir. (gold-api)"
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "1.530 $",
+      "degisim": "%7,9",
+      "yon": "up",
+      "neden": "Bitcoin ile birlikte son 24 saatte toparlandı; tek kaynaktan alınan değerdir. (CoinGecko)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "Bloomberg HT anketi ve TRT Haber'e göre ekonomistler faizin %36'da sabit kalmasını bekliyor; karar bugün 14.00'te.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. Sabit kalırsa kredi ve mevduat faizlerinde ani değişim beklenmiyor. 22 Ekim'de 100 puan indirimle %37'den %36'ya inmişti (Milli Gazete)."
+    },
+    {
+      "kurum": "Fed (ABD Merkez Bankası)",
+      "mevcut": "Bu sayıda teyit edilemedi",
+      "beklenti": "CME FedWatch'a göre 25 baz puanlık (yüzde çeyrek puan) artış ihtimali %98,5; Reuters anketindeki 93 ekonomistin tamamı artış bekliyordu (Habertürk).",
+      "not": "Karar Türkiye saatiyle gece açıklandığı için sonucu bu sayıda teyit edemedik. ABD'de faiz artışı dolar ve altın fiyatlarını etkileyebilir."
+    },
+    {
+      "kurum": "Avrupa Merkez Bankası (AMB)",
+      "mevcut": "Bu sayıda teyit edilemedi",
+      "beklenti": "ING, AMB'nin gelecek haftaki toplantısında faiz artıracağını, bunun bir süre için son artış olabileceğini öngörüyor (Dünya).",
+      "not": "Euro Bölgesi'nde faiz artışı euroyu etkileyebilir; avro geliri ya da borcu olanlar kur hareketlerini izlemeli."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Politika faizi (TCMB)",
+      "yon": "yatay",
+      "vade": "10 Aralık kararı",
+      "ozet": "Ekonomistler Merkez Bankası'nın faizi %36'da sabit tutmasını bekliyor.",
+      "neden": "Faiz sabit kalırsa kredi kartı, ihtiyaç kredisi ve mevduat faizlerinde kısa vadede büyük bir değişiklik olmayabilir. İndirim gelirse krediler ucuzlayabilir.",
+      "kimDiyor": "Bloomberg HT anketine katılan ekonomistler ve TRT Haber'in aktardığı beklenti anketi sabit tutulacağını söylüyor. Arama sonuçlarında bazı bankaların indirim beklediği yazılıyor ama güncelliği teyit edilemedi.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121"
+      }
+    },
+    {
+      "konu": "Fed faizi",
+      "yon": "yukari",
+      "vade": "9-10 Aralık kararı",
+      "ozet": "Fed'in faizi 25 baz puan artırması bekleniyordu.",
+      "neden": "ABD'de faiz artarsa dolar güçlenebilir ve altın gibi faiz getirmeyen varlıkların cazibesi azalabilir.",
+      "kimDiyor": "CME FedWatch ve Reuters anketindeki 93 ekonomist artış bekliyordu. ABD Başkanı Trump ise indirim istediğini yineledi. Karar sonucu teyit edilemedi.",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/fed-den-bugun-ne-bekleniyor-3933557"
+      }
+    },
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Görüşler ikiye bölünmüş: bir fon yöneticisi yükseliş, bir araştırma yöneticisi uzun süreli yatay seyir bekliyor.",
+      "neden": "Faiz artışı beklentisi altını baskılayabilir; piyasadaki belirsizlik ise talebi destekleyebilir.",
+      "kimDiyor": "Meksa Portföy'den bir fon yöneticisi 4.500-5.000 dolar seviyelerini bekliyor (CNBC-e). Ahlatcı Yatırım'dan bir araştırma müdür yardımcısı ise güçlü ralli yerine uzun süreli yatay seyir olabileceğini söylüyor (CNBC-e).",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/altin/altinda-ralli-donemi-sona-mi-eriyor-gumuste-farkli-senaryo-g43652"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Konut fiyatları ekimde enflasyonun gerisinde kaldı; satışlar yıllık bazda %23,3 düştü.",
+      "neden": "Kredi faizleri yüksek kaldıkça ev almak zorlaşıyor. Faizler düşerse talep canlanabilir ve fiyatlar yükselebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. TCMB'nin ekim verisine göre reel konut fiyatları yıllık %6,6 geriledi; TÜİK'e göre ekimde 131 bin 72 konut satıldı (CNBC-e, Capital).",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da veri bulunamadı.",
+      "neden": "Satışa çıkan arsa sayısı bölgesel fiyatları etkileyebilir; TOKİ kasım ortasında 61 ilde 725 arsayı açık artırmayla satışa çıkarmıştı.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, Kasım ortası).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Kasımda otomobil satışları yıllık %29,48 azaldı; fiyat yönü için kurum tahmini yok.",
+      "neden": "Taşıt kredisi pahalı kaldıkça talep zayıf kalabilir. Satıcıların yıl sonu kampanyaları fiyatları etkileyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. ODMD verisine göre kasımda otomobil satışları 73.905'e, toplam pazar 94.019'a geriledi; ocak-kasımda otomobil satışı %18,26 azaldı (Alo Maliye, Milli Gazete).",
+      "kaynak": {
+        "ad": "Alo Maliye",
+        "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Asgari Ücret",
+    "baslik": "Asgari ücret masası kuruldu: rakamlar neyi gösteriyor?",
+    "spot": "2027 asgari ücretini belirleyecek komisyon dün ilk kez toplandı. Henüz rakam yok ama masadaki sayılar bir fikir veriyor.",
+    "paragraflar": [
+      "Asgari Ücret Tespit Komisyonu, 2027'de uygulanacak asgari ücreti belirlemek için dün ilk toplantısını yaptı. İkinci toplantı 15 Aralık Salı günü yapılacak (Habertürk).",
+      "Türk-İş, net 45.960 TL talep ediyor ve geçen yıl olduğu gibi toplantılara katılmayacağını açıkladı (Habertürk, DW Türkçe). Çalışma ve Sosyal Güvenlik Bakanı ise Türk-İş'in talebi sorulunca \"rakam yok\" yanıtını verdi (Bloomberg HT).",
+      "DW Türkçe'ye göre mevcut ücretin kasımdaki açlık sınırına ulaşması için yaklaşık %40,7 zam gerekiyor. Açlık sınırı, bir ailenin yalnızca yeterli ve dengeli beslenmesi için gereken aylık harcamadır.",
+      "MÜSİAD'ın hesabına göre %21 ile %40 arasındaki zam senaryolarında net asgari ücret 33.971 TL ile 39.305 TL arasında kalıyor (CNBC-e). Ata Yatırım ise %25-30 arasında bir zam bekliyor (CNBC-e).",
+      "ICBC Yatırım, asgari ücret ve emekli maaşlarındaki artışların ocak ve şubatta enflasyonu yüksek tutabileceğini söylüyor (Bloomberg HT). Yani zam alım gücünü korusa da fiyatlara yansıması olabilir. Karar çıkana kadar bunlar tahmin ve taleptir, kesinleşmiş rakam değildir."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Açlık sınırı",
+        "metin": "Bir kişinin ya da ailenin ayda yalnızca yeterli ve dengeli beslenmesi için gereken harcama tutarıdır. Türk-İş her ay hesaplar; asgari ücret görüşmelerinde karşılaştırma ölçüsü olarak kullanılır."
+      },
+      {
+        "baslik": "Bu ne demek? Refah payı",
+        "metin": "Zammın yalnızca enflasyonu karşılamasının ötesinde, ekonomideki büyümeden çalışana verilen ek paydır. Refah payı konuşulan zamları büyütebilir."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Faiz",
+      "baslik": "TCMB bugün faiz kararını açıklıyor, beklenti %36'da sabit",
+      "metin": "Bloomberg HT'nin anketine göre piyasa katılımcıları Merkez Bankası'nın Aralık toplantısında politika faizini %36'da koruyacağını öngörüyor. Karar bugün saat 14.00'te açıklanacak.",
+      "etki": "Faiz sabit kalırsa kredi kartı ve ihtiyaç kredisi faizlerinde ani bir değişiklik beklenmiyor.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121"
+      }
+    },
+    {
+      "etiket": "Türkiye · Ücret",
+      "baslik": "Asgari ücret komisyonunun ikinci toplantısı 15 Aralık'ta",
+      "metin": "Komisyon dün ilk toplantısını yaptı; ikinci toplantı 15 Aralık Salı günü yapılacak. Türk-İş net 45.960 TL talep ediyor.",
+      "etki": "Yeni asgari ücret, milyonlarca çalışanın maaşını ve dolaylı olarak kira, fiyat ve emekli maaşı hesaplarını etkiliyor.",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/son-dakika-asgari-ucrette-2-toplantinin-tarihi-aciklandi-3933567"
+      }
+    },
+    {
+      "etiket": "Türkiye · Borsa",
+      "baslik": "BIST 100 dün %1,38 yükselerek 10.812,17 puandan kapandı",
+      "metin": "Borsa İstanbul'da BIST 100 endeksi günü yükselişle tamamladı. Yatırımcılar Fed ve Merkez Bankası kararlarını bekliyor.",
+      "etki": "Borsada tek günlük hareketler kalıcı eğilim anlamına gelmez; hisse fiyatları kararlar sonrası değişebilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4153370"
+      }
+    },
+    {
+      "etiket": "Dünya · Faiz",
+      "baslik": "Fed'in faiz artırması bekleniyordu, piyasalar mesajlara odaklandı",
+      "metin": "CME FedWatch'a göre 25 baz puanlık artış ihtimali %98,5'ti. Ekonomist Mohamed El-Erian, piyasaların artışı büyük ölçüde fiyatladığını, asıl belirleyici olanın Fed'in vereceği mesajlar olduğunu söyledi.",
+      "etki": "ABD'de faiz yüksek kalırsa dolar güçlenebilir; bu da dövizle borcu olanların ve altın takipçilerinin ilgisini çeker. Karar sonucu bu sayıda teyit edilemedi.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/piyasalar/el-eriandan-fed-toplantisi-uyarisi-piyasalar-faiz-kararindan-cok-mesajlara-odaklandi-h43661"
+      }
+    },
+    {
+      "etiket": "Dünya · Avrupa",
+      "baslik": "ING: AMB gelecek hafta faizi artırabilir, bu son artış olabilir",
+      "metin": "ING, Avrupa Merkez Bankası'nın gelecek haftaki toplantısında faiz artıracağını, 2027'de yeni artış gerekmeyebileceğini öngörüyor.",
+      "etki": "Avrupa'da faiz artarsa euro hareketlenebilir; euro geliri ya da borcu olanlar için kur takibi önem kazanabilir.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/ekonomi/ingden-dikkat-ceken-faiz-tahmini-ecb-son-kez-faiz-artirabilir-haberi-850440"
+      }
+    },
+    {
+      "etiket": "Şirketler · Kredi notu",
+      "baslik": "Fitch, Şişecam'ın kredi notunu B-'ye düşürdü",
+      "metin": "Fitch Ratings, Şişecam'ın notunu B'den B-'ye indirdi. Gerekçe olarak zayıflayan kârlılık ve 2026 boyunca negatif seyreden serbest nakit akışı gösterildi.",
+      "etki": "Kredi notu, bir şirketin borcunu ödeme gücünün notudur; düşük not şirketin borçlanma maliyetini artırabilir.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/finans/haberler/borsa/fitch-borsa-istanbulda-islem-goren-dev-sirketin-kredi-notunu-dusurdu-haberi-936441"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Yapay zekâ · Türkiye",
+      "baslik": "Yerli yapay zekâ BİLGE 11 Aralık'ta kullanıma açılıyor",
+      "metin": "TÜBİTAK BİLGEM'in geliştirdiği BİLGE, cuma günü saat 12.00'de kullanıma sunulacak. ChatGPT ve Claude'dan farklı olarak kullanıcıların kendi bilgisayarlarına ve sunucularına kurulabilecek.",
+      "neden": "Kendi sisteminde çalıştırılabilen bir model, veri güvenliği ve maliyet açısından kurumlara alternatif sunabilir.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/yapay-zeka/turk-yapay-zekasi-bilge-icin-geri-sayim-chatgpt-ve-claudedan-farki-ne-olacak-g43643"
+      }
+    },
+    {
+      "etiket": "Yapay zekâ · Rekabet",
+      "baslik": "Meta, WhatsApp'ta rakip yapay zekâ asistanlarına yeniden izin verdi",
+      "metin": "Rekabet Kurulu'nun geçici tedbir kararı sonuç verdi: Meta, rakip asistanların WhatsApp platformuna erişimini yeniden açtı.",
+      "neden": "Kullanıcılar WhatsApp üzerinden hangi yapay zekâ asistanını kullanacağını seçebilecek.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/whatsapp-ta-yapay-zek-tercihi-artik-kullanicinin-3797145"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Karar günü: rakamdan çok mesaj bekleniyor",
+      "paragraflar": [
+        "Bugün Merkez Bankası yılın son faiz kararını açıklayacak. Ekonomistlerin beklentisi faizin %36'da sabit kalması. Bu doğru çıkarsa kredi faizlerinde ani bir gevşeme beklememek gerekir.",
+        "Fed tarafında da piyasanın gözü rakamdan çok mesajda. El-Erian'ın dediği gibi 25 puanlık artış büyük ölçüde fiyatlanmıştı; belirleyici olan, Fed'in 2027 için ne söyleyeceği.",
+        "Asgari ücret masası da aynı hafta kuruldu. Karar günleri peş peşe gelince cüzdan sahibi için en iyi tavır sakin kalıp resmî açıklamaları beklemek."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Dünkü yükselişin ardında hangi bekleyiş var?",
+      "paragraflar": [
+        "BIST 100 dün %1,38 artıp 10.812 puanda kapandı. Altın ve gümüş de yükseldi; dolar kuru ise %0,04 ile yavaş artışını sürdürdü.",
+        "Bu hareketler iki karara bağlı: bugün Merkez Bankası, dün gece Fed. Kararlar beklentiden farklı çıkarsa fiyatlar hızlı değişebilir.",
+        "Bu yüzden bugün bakılacak yer rakamların kendisi değil, açıklama metinlerindeki ton olacak. Bu sayıda S&P 500, Nasdaq ve ABD 10 yıllık tahvil faizini teyit edemedik; o yüzden yorum yapmıyoruz."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Zam haberleri gelirken bütçe nasıl okunur?",
+      "paragraflar": [
+        "Asgari ücret görüşmeleri sürerken ortada \"yüzde 25-30\" ya da \"yüzde 40\" gibi tahminler dolaşıyor. Bunlar kurum ve sendikaların hesabıdır; kesinleşmiş bir zam değildir.",
+        "Kendi bütçenizi yaparken zamlı maaşı değil, elinize geçen ve bugün bildiğiniz tutarı esas almak daha güvenli. Kira, fatura ve kredi taksiti gibi sabit giderleri bir kâğıda yazıp toplamak iyi bir başlangıçtır.",
+        "\"Garanti getiri\" vaat eden mesajlara karşı temkinli olun; getirinin garantisini veren her teklif dolandırıcılık işareti olabilir."
+      ]
+    }
+  ],
+  "karikatur": {
+    "baslik": "Rakam Yok",
+    "dayanak": "Dayanak: Asgari Ücret Tespit Komisyonu ilk toplantısını yaptı; Türk-İş net 45.960 TL talep etti, Çalışma Bakanı \"rakam yok\" dedi (Habertürk, Bloomberg HT).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Türk-İş net 45 bin 960 lira istemiş, Kemal."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Masadan \"rakam yok\" cevabı gelmiş."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "Etiketlerde rakam hiç eksik olmuyor."
+          }
+        ]
+      },
+      {
+        "sahne": "market",
+        "nesne": "fiyat",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "bagir",
+            "poz": "eller-havada",
+            "efekt": "unlem"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Fiyat etiketi tam rakam, maaş hâlâ bilinmiyor!"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Etiket komisyona katılmıyor."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "ter"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Bugün faiz kararı da var, bir de onu bekliyoruz."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "Bu hafta sabır da kalemde."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cay",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Komisyon 15 Aralık'ta yine toplanacak, çay ise her gün demleniyor."
+          }
+        ]
+      }
+    ]
+  },
+  "senaryolar": {
+    "olumlu": [
+      "Merkez Bankası faizi sabit tutup güçlü bir mesaj verirse piyasalarda belirsizlik azalabilir.",
+      "Asgari ücret görüşmeleri olumlu bir uzlaşıyla sonuçlanırsa çalışanların alım gücü kısmen korunabilir."
+    ],
+    "olumsuz": [
+      "Faiz kararı ya da Fed mesajı beklentiden sert çıkarsa dolar, altın ve borsada ani dalgalanma görülebilir.",
+      "Ücret artışları ocak-şubatta fiyatlara yansırsa enflasyonun yüksek kalması ihtimali artabilir."
+    ],
+    "riskler": "Merkez Bankası kararı bugün açıklanacağı için bu sayıdaki yorumlar beklentiye dayanır. Fed kararının sonucunu teyit edemedik. Petrolün 90 dolar civarında seyretmesi ve kripto piyasasındaki oynaklık da fiyatları etkileyebilir.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Per 10 Aralık",
+      "olay": "TCMB Para Politikası Kurulu faiz kararı saat 14.00'te açıklanacak (Milli Gazete, Bloomberg HT)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Cum 11 Aralık",
+      "olay": "Yerli yapay zekâ BİLGE saat 12.00'de kullanıma açılacak (CNBC-e)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Sal 15 Aralık",
+      "olay": "Asgari Ücret Tespit Komisyonu ikinci toplantısı (Habertürk)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Gelecek hafta",
+      "olay": "AMB'nin faiz toplantısı; ING artış bekliyor (Dünya)",
+      "onem": "orta"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Para Politikası Kurulu",
+      "aciklama": "Merkez Bankası'nda politika faizi kararını veren heyettir. Kurul toplanır ve kararını önceden duyurulan günde açıklar."
+    },
+    {
+      "terim": "Açlık sınırı",
+      "aciklama": "Bir kişinin ya da ailenin ayda yalnızca yeterli ve dengeli beslenmesi için gereken harcama tutarı."
+    },
+    {
+      "terim": "Kredi notu",
+      "aciklama": "Bir şirketin ya da ülkenin borcunu ödeyebilme gücünü gösteren not. Not düştükçe borçlanmak genellikle pahalılaşır."
+    }
+  ],
+  "teyitNotlari": [
+    "BIST 100 (10.812,17; %1,38 artış) AA ve Dünya haberlerinde tutarlı; iki haber aynı akıştan çıkmış olabilir.",
+    "Dolar/TL: TCMB 51,0695, ECB referansı 51,073, Bloomberg HT sabah serbest piyasa 51,0725; uyumlu. Euro/TL: TCMB 55,4861, Bloomberg HT sabah 55,5077; küçük fark gün içi hareketten.",
+    "Ons altın 3.797 $ (gold-api) alındı; Bloomberg HT sabah 3.753 $ yazıyor, fark gün içi hareketten kaynaklanıyor olabilir. Gram altın 6.235 TL, Borsa İstanbul standart altın kilogram fiyatıyla (TRT Haber) uyumlu.",
+    "Gümüş ve Ethereum rakamları tek kaynaktan (gold-api, CoinGecko). Bitcoin 50.652 $ (CoinGecko); CNBC-e aynı gün 45.458 $'a kadar gerilediğini yazıyor, bu yüzden değerler gün içi saate göre çok farklı olabilir.",
+    "Brent petrol 90,61 $ (TRT Haber, sabah değeri); Bloomberg HT \"90 dolar civarı\" diyor. Günlük değişim oranı bulunamadı, bu yüzden \"—\" yazıldı.",
+    "S&P 500, Nasdaq ve ABD 10 yıllık tahvil faizi teyit edilemedi; bu sayıdan çıkarıldı.",
+    "Fed kararının sonucu ve Fed'in mevcut faiz aralığı teyit edilemedi; arama sonuçları birbiriyle çelişiyor (bazı kaynaklar 3,75-4,00, bazıları farklı aralık yazıyor).",
+    "TCMB'nin bugünkü karar sonucu bu sayıda yok; beklenti, Bloomberg HT anketi ve TRT Haber'e dayanıyor. Bazı arama sonuçlarında HSBC ve ING'nin indirim beklediği yazıyor ama tarihi teyit edilemedi.",
+    "Arsa için yeni veri yok; kasım ortasında yayımlanan TOKİ haberi bağlam olarak kullanıldı. Otomobil ve konut fiyat yönü için kurum tahmini bulunamadı.",
+    "Konut verileri (TCMB ekim endeksi, TÜİK 131.072 satış) arama sonuçlarındaki CNBC-e ve Capital haberlerinden alındı; resmî sayfadan ayrıca açılıp doğrulanmadı."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "Bloomberg HT – Piyasa Aralık'ta TCMB'den hamle beklemiyor",
+      "url": "https://www.bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121"
+    },
+    {
+      "baslik": "TRT Haber – Yılın son faiz kararı yarın açıklanacak",
+      "url": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-yarin-aciklanacak-965904.html"
+    },
+    {
+      "baslik": "Milli Gazete – Merkez Bankası faiz kararı ne zaman, Aralık faiz beklentisi",
+      "url": "https://www.milligazete.com.tr/merkez-bankasi-faiz-karari-ne-zaman-aralik-faiz-beklentisi-yuzde-kac-piyasalarda-100-baz-puanlik-indirim-hesabi"
+    },
+    {
+      "baslik": "Habertürk – Asgari ücrette 2. toplantının tarihi açıklandı",
+      "url": "https://www.haberturk.com/ekonomi/son-dakika-asgari-ucrette-2-toplantinin-tarihi-aciklandi-3933567"
+    },
+    {
+      "baslik": "Bloomberg HT – Işıkhan: Asgari ücrette rakam yok",
+      "url": "https://www.bloomberght.com/isikhan-asgari-ucrette-rakam-yok-3797139"
+    },
+    {
+      "baslik": "DW Türkçe – Asgari ücrette açlık sınırını aşmak hangi zamla mümkün?",
+      "url": "https://www.dw.com/tr/asgari-ücrette-açlık-sınırını-aşmak-hangi-zamla-mümkün/a-80179781?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "baslik": "CNBC-e – MÜSİAD'dan asgari ücrette refah payı önerisi",
+      "url": "https://www.cnbce.com/haberler/musiaddan-asgari-ucrette-refah-payi-onerisi-2027-zam-senaryolari-g43626"
+    },
+    {
+      "baslik": "CNBC-e – Uzman isimden asgari ücret ve erken seçim yorumu",
+      "url": "https://www.cnbce.com/haberler/uzman-isimden-asgari-ucret-ve-erken-secim-yorumu-baz-senaryoda-ne-var-g43631"
+    },
+    {
+      "baslik": "Bloomberg HT – ICBC: Ücret artışları Ocak-Şubat enflasyonunu yükseltebilir",
+      "url": "https://www.bloomberght.com/icbc-turkiye-de-ucret-artislari-ocak-subat-enflasyonunu-yukseltebilir-3797135"
+    },
+    {
+      "baslik": "AA – Borsa günü yükselişle tamamladı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4153370"
+    },
+    {
+      "baslik": "Habertürk – Fed'den bugün ne bekleniyor?",
+      "url": "https://www.haberturk.com/ekonomi/fed-den-bugun-ne-bekleniyor-3933557"
+    },
+    {
+      "baslik": "CNBC-e – El-Erian'dan Fed toplantısı uyarısı",
+      "url": "https://www.cnbce.com/piyasalar/el-eriandan-fed-toplantisi-uyarisi-piyasalar-faiz-kararindan-cok-mesajlara-odaklandi-h43661"
+    },
+    {
+      "baslik": "Dünya – ING'den dikkat çeken faiz tahmini: ECB son kez faiz artırabilir",
+      "url": "https://www.dunya.com/ekonomi/ingden-dikkat-ceken-faiz-tahmini-ecb-son-kez-faiz-artirabilir-haberi-850440"
+    },
+    {
+      "baslik": "Ekonomim – Fitch, Şişecam'ın kredi notunu düşürdü",
+      "url": "https://www.ekonomim.com/finans/haberler/borsa/fitch-borsa-istanbulda-islem-goren-dev-sirketin-kredi-notunu-dusurdu-haberi-936441"
+    },
+    {
+      "baslik": "CNBC-e – Türk yapay zekası BİLGE için geri sayım",
+      "url": "https://www.cnbce.com/yapay-zeka/turk-yapay-zekasi-bilge-icin-geri-sayim-chatgpt-ve-claudedan-farki-ne-olacak-g43643"
+    },
+    {
+      "baslik": "Ekonomim – Yerli yapay zeka BİLGE için geri sayım",
+      "url": "https://www.ekonomim.com/sektorler/teknoloji/yerli-yapay-zeka-bilge-icin-geri-sayim-diger-yapay-zekalardan-farki-ne-olacak-nasil-kullanilacak-haberi-936433"
+    },
+    {
+      "baslik": "Bloomberg HT – WhatsApp'ta yapay zekâ tercihi artık kullanıcının",
+      "url": "https://www.bloomberght.com/whatsapp-ta-yapay-zek-tercihi-artik-kullanicinin-3797145"
+    },
+    {
+      "baslik": "TRT Haber – Altın fiyatlarında son durum",
+      "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965996.html"
+    },
+    {
+      "baslik": "CNBC-e – Altın ve borsada iki kritik beklenti",
+      "url": "https://www.cnbce.com/piyasalar/altin-ve-borsada-iki-kritik-beklenti-birinde-yukselis-digerinde-dip-sinyali-g43624"
+    },
+    {
+      "baslik": "CNBC-e – Altında ralli dönemi sona mı eriyor?",
+      "url": "https://www.cnbce.com/altin/altinda-ralli-donemi-sona-mi-eriyor-gumuste-farkli-senaryo-g43652"
+    },
+    {
+      "baslik": "TRT Haber – Brent petrolün varili 90,61 dolardan işlem görüyor",
+      "url": "https://www.trthaber.com/haber/ekonomi/brent-petrolun-varili-9061-dolardan-islem-goruyor-965927.html"
+    },
+    {
+      "baslik": "CNBC-e – Bitcoin'de düşüşün sonuna mı gelindi?",
+      "url": "https://www.cnbce.com/kripto/bitcoinde-dususun-sonuna-mi-gelindi-kritik-gosterge-devrede-g43647"
+    },
+    {
+      "baslik": "CNBC-e – Konut fiyatları ekimde reel bazda %6,6 geriledi",
+      "url": "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
+    },
+    {
+      "baslik": "Capital – Fiyat artışı enflasyonun gerisinde kaldı, satışlar %23,3 düştü",
+      "url": "https://www.capital.com.tr/tum-haberler/fiyat-artisi-enflasyonun-gerisinde-kaldi-satislar-yuzde-233-dustu"
+    },
+    {
+      "baslik": "Alo Maliye – Otomobil ve hafif ticari araç satışları kasımda %29,3 düştü",
+      "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+    },
+    {
+      "baslik": "Milli Gazete – Kasım ayının otomobil satış rakamları açıklandı",
+      "url": "https://www.milligazete.com.tr/kasim-ayinin-otomobil-satis-rakamlari-aciklandi-otomobil-pazarinda-yuzde-29luk-dusus"
+    },
+    {
+      "baslik": "TRT Haber – TOKİ 61 ildeki 725 arsayı açık artırmayla satışa sunacak",
+      "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+    },
+    {
+      "baslik": "TCMB – Gösterge döviz kurları (9 Aralık 2026)",
+      "url": "https://www.tcmb.gov.tr/kurlar/today.xml"
+    }
+  ]
+}
