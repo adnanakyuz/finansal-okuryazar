@@ -1,0 +1,719 @@
+{
+  "tarih": "2026-12-11",
+  "tarihMetni": "11 Aralık 2026, Cuma",
+  "sayi": 35,
+  "notlar": "Rakamlar 10 Aralık Perşembe kapanışı; kur TCMB'nin 10 Aralık bülteni; altın ve kripto 10 Aralık gün sonu değerleri. Fed kararı 9 Aralık gecesi, TCMB kararı 10 Aralık'ta açıklandı.",
+  "gununOzeti": "Merkez Bankası dün faizi %36'da sabit tuttu; ABD Merkez Bankası (Fed) ise faizi artırdı ve Wall Street sert düştü. Altın ve Bitcoin de geriledi, Borsa İstanbul ise %0,25 yükselerek kapandı. Faiz sabit kaldığı için kredi ve mevduat faizlerinde ani değişim beklenmiyor; dış piyasalardaki dalgalanma ise kur ve altın fiyatlarına yansıyabilir.",
+  "manset": {
+    "ustBaslik": "Faiz Kararları",
+    "baslik": "Merkez Bankası faizi %36'da tuttu, Fed artırdı, Wall Street sert düştü",
+    "spot": "TCMB politika faizini %36'da sabit bıraktı. Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir; kredi ve mevduat faizlerinin yönünü etkiler. ABD'de ise Fed faizi %4-4,25 aralığına çıkardı ve S&P 500 endeksi dün %2,91 düştü.",
+    "ozet": [
+      "TCMB politika faizini %36'da sabit tuttu; gecelik borç verme faizi %39, borçlanma faizi %34,5 olarak kaldı (Forbes Türkiye, GZT).",
+      "Fed faizi 25 baz puan (yüzde çeyrek puan) artırdı ve 2027 için yeni artış sinyali verdi (Habertürk, Endeks24).",
+      "ABD'de kasım enflasyonu yıllık %3,7 geldi; S&P 500 %2,91, Nasdaq %3,03 düştü (AP, Bigpara).",
+      "BIST 100 %0,25 yükselişle 10.839 puandan kapandı; gram altın ve Bitcoin geriledi (CNBC-e, Endeks24)."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Wall Street",
+      "baslik": "S&P 500 dün %2,91 düştü, Dow Jones 1.500 puana yakın kaybetti",
+      "spot": "ABD borsalarında hisselerin yaklaşık %95'i düştü. Fed'in faiz artışı ve yüksek seyreden enflasyon satışı tetikledi (AP)."
+    },
+    {
+      "ustBaslik": "Altın ve Kripto",
+      "baslik": "Ons altın %1,83, Bitcoin %5,91 geriledi",
+      "spot": "ABD'de faiz artışı ve enflasyon verisi sonrası altın ve Bitcoin baskı altında kaldı. Gram altın 6.124 TL'ye indi."
+    },
+    {
+      "ustBaslik": "Teknoloji",
+      "baslik": "Yerli yapay zekâ BİLGE bugün saat 12.00'de erişime açılıyor",
+      "spot": "TÜBİTAK BİLGEM'in geliştirdiği model ailesi bilge.gov.tr üzerinden ücretsiz indirilebilecek."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "10.839",
+      "degisim": "%0,25",
+      "yon": "up",
+      "neden": "Borsa dün küçük bir yükselişle kapandı; bankacılık endeksi %0,23 arttı. Dış piyasalardaki sert düşüşe rağmen yurt içinde alıcılar ağır bastı. Tek günlük harekete bakıp karar vermek riskli. (CNBC-e, Endeks24)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "51,10",
+      "degisim": "%0,05",
+      "yon": "up",
+      "neden": "Kur yavaş ve kontrollü yükseliyor. Dövizle borcu ya da gideri olanlar için maliyet kademeli artıyor. (TCMB, ECB referansı)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,53",
+      "degisim": "%0,07",
+      "yon": "up",
+      "neden": "Euro/dolar paritesi 1,0855 civarında; avro geliri ya da gideri olanlar için maliyet yavaş artıyor. (TCMB bülteni; bazı serbest piyasa kaynakları 55,7 civarı veriyor)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "6.124",
+      "degisim": "%1,79",
+      "yon": "down",
+      "neden": "ABD'de Fed'in faiz artışı ve enflasyon verisi sonrası ons altın düştü, gram altın da geriledi. Faiz artınca altının cazibesi azalabilir. (gold-api, Yeni Birlik, Samsun Gazetesi)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.728 $",
+      "degisim": "%1,83",
+      "yon": "down",
+      "neden": "Fed'in faiz artırması ve 2027 için yeni artış sinyali altına baskı yaptı. Faiz getirisi olmayan altın, faiz artışında genellikle cazibe kaybedebilir. (gold-api, Yeni Birlik)"
+    },
+    {
+      "ad": "Brent petrol",
+      "deger": "88,48 $",
+      "degisim": "—",
+      "yon": "flat",
+      "neden": "Petrol 88-90 dolar bandında. Günlük değişim oranı teyit edilemedi; fiyat tek kaynaktan (tek kaynak). Petrol yüksek kalırsa akaryakıt ve taşıma maliyetleri ağır kalabilir. (Hangikredi, AA)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "47.659 $",
+      "degisim": "%5,91",
+      "yon": "down",
+      "neden": "ABD enflasyonu ve Fed sonrası Bitcoin 48 bin doların altına indi. Kripto fiyatları çok oynak; kısa sürede sert iniş çıkış olabilir. (CoinGecko, KuCoin)"
+    },
+    {
+      "ad": "S&P 500",
+      "deger": "7.047",
+      "degisim": "%2,91",
+      "yon": "down",
+      "neden": "ABD'nin en büyük 500 şirketinin endeksi dün sert düştü; hisselerin yaklaşık %94-95'i geriledi. Yüksek enflasyon ve Fed'in faiz artış sinyali satışı tetikledi. (AP, Endeks24)"
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "23.334",
+      "degisim": "%3,03",
+      "yon": "down",
+      "neden": "Teknoloji ağırlıklı Nasdaq da sert düştü. Yapay zekâ ile ilgili hisseler geriledi. (AP, Endeks24)"
+    },
+    {
+      "ad": "ABD 10 yıllık",
+      "deger": "%4,92",
+      "degisim": "—",
+      "yon": "flat",
+      "neden": "ABD'nin 10 yıllık borçlanma faizi gün içinde %4,99'a çıkıp %4,92'ye geriledi. Faiz yüksek kalınca dolar ve gelişmekte olan ülkelerin borçlanması etkilenebilir. (AP)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "44,43 $",
+      "degisim": "%3,69",
+      "yon": "down",
+      "neden": "Gümüş, altınla birlikte geriledi; tek kaynaktan alınan değerdir (tek kaynak). (gold-api)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "Aralık toplantısında sabit tutuldu; karar öncesi ekonomist beklentisi de %36'ydı (AA Finans anketi medyanı).",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. Karar metnine göre ana enflasyon eğilimi geriliyor, iç talepteki zayıflık belirginleşiyor (Forbes Türkiye, Gazete Kritik). 22 Ekim'de %37'den %36'ya inmişti."
+    },
+    {
+      "kurum": "Fed (ABD Merkez Bankası)",
+      "mevcut": "%4,00-4,25",
+      "beklenti": "Fed 9 Aralık'ta faizi 25 baz puan artırdı; 2027 için en az iki artış daha olabileceği sinyali verdi (Habertürk, Endeks24, AP).",
+      "not": "ABD'de faiz artışı doları güçlendirebilir ve altın gibi faiz getirmeyen varlıkların cazibesini azaltabilir."
+    },
+    {
+      "kurum": "Avrupa Merkez Bankası (AMB)",
+      "mevcut": "%2,50 (mevduat faizi)",
+      "beklenti": "17 Aralık'ta 25 baz puan artışla %2,75 bekleniyor; Reuters anketindeki 73 ekonomistin tamamı artış öngörüyor.",
+      "not": "Euro Bölgesi'nde faiz artışı euroyu etkileyebilir; avro geliri ya da borcu olanlar kur hareketlerini izlemeli."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Politika faizi (TCMB)",
+      "yon": "yatay",
+      "vade": "Önümüzdeki toplantı",
+      "ozet": "Merkez Bankası faizi %36'da sabit tuttu; bir sonraki toplantı Ocak'ta bekleniyor.",
+      "neden": "Faiz sabit kaldığı için kredi kartı, ihtiyaç kredisi ve mevduat faizlerinde kısa vadede ani bir değişiklik beklenmiyor. Enflasyon gerilerse ilerleyen aylarda indirim konuşulabilir.",
+      "kimDiyor": "Karar metni, enflasyonun ana eğiliminde gerileme ve iç talepte zayıflık olduğunu söylüyor. Karar öncesi AA Finans anketi medyanı %36, Kasım TCMB anketi ise %35 bekliyordu; görüşler tam birleşmemişti (Forbes Türkiye, GZT).",
+      "kaynak": {
+        "ad": "Forbes Türkiye",
+        "url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"
+      }
+    },
+    {
+      "konu": "Fed faizi",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "Fed faizi 9 Aralık'ta artırdı ve 2027 için en az iki artış daha öngördü.",
+      "neden": "ABD'de faiz yükselirse dolar güçlenebilir; altın ve kripto gibi faiz getirmeyen varlıklar baskı altında kalabilir.",
+      "kimDiyor": "Fed'in kendi projeksiyonları 2027 faiz tahminini %4,1'den %4,6'ya yükseltti (Endeks24). AP de Fed yetkililerinin gelecek yıl iki artışı olası gördüğünü yazdı.",
+      "kaynak": {
+        "ad": "Endeks24",
+        "url": "https://www.endeks24.com/wall-street-fed-in-artirim-sinyali-ve-yapay-zeka-endisesiyle-sert-dustu"
+      }
+    },
+    {
+      "konu": "Avrupa Merkez Bankası faizi",
+      "yon": "yukari",
+      "vade": "17 Aralık kararı",
+      "ozet": "AMB'nin mevduat faizini %2,50'den %2,75'e çıkarması bekleniyor.",
+      "neden": "Avrupa'da faiz artarsa euro hareketlenebilir; euro geliri ya da borcu olanlar için kur takibi önem kazanabilir.",
+      "kimDiyor": "Reuters anketine katılan 73 ekonomistin tamamı artış bekliyor; yaklaşık yarısı bunun son artış olacağını düşünüyor (Reuters anketi, WKZO).",
+      "kaynak": {
+        "ad": "Reuters (WKZO aktarımı)",
+        "url": "https://wkzo.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/"
+      }
+    },
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Görüşler ikiye bölünmüş: bir fon yöneticisi yükseliş, bir araştırma yöneticisi uzun süreli yatay seyir bekliyor.",
+      "neden": "ABD'de faiz artışı altını baskılayabilir; belirsizlik ise talebi destekleyebilir. Dün ons altın %1,83 düştü.",
+      "kimDiyor": "Meksa Portföy'den bir fon yöneticisi 4.500-5.000 dolar seviyelerini bekliyor; Ahlatcı Yatırım'dan bir araştırma müdür yardımcısı ise güçlü ralli yerine uzun süreli yatay seyir olabileceğini söylüyor (CNBC-e).",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/altin/altinda-ralli-donemi-sona-mi-eriyor-gumuste-farkli-senaryo-g43652"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Konut fiyatları ekimde yıllık %21,1 arttı ama enflasyonun gerisinde kalarak reel olarak %6,6 geriledi.",
+      "neden": "Konut kredisi faizi yüksek kaldıkça ev almak zorlaşıyor. Faizler düşerse talep canlanabilir ve fiyatlar yükselebilir; TCMB sabit kaldığı için yakın vadede büyük değişiklik beklenmiyor.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. TCMB'nin ekim endeksine göre fiyatlar aylık %0,7 arttı; yeni kiracı kiraları satış fiyatlarından daha hızlı artıyor (Dünya).",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/ekonomi/ev-fiyatlari-yuzde-211-artti-kiralarda-yukselis-daha-yuksek-haberi-847891"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da veri bulunamadı.",
+      "neden": "Satışa çıkan arsa sayısı bölgesel fiyatları etkileyebilir; TOKİ kasım ortasında 61 ilde 725 arsayı açık artırmayla satışa çıkarmıştı.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, Kasım ortası).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Kasımda otomobil satışları yıllık %29,48 azaldı; markalar aralıkta kampanya yapıyor.",
+      "neden": "Taşıt kredisi pahalı kaldıkça talep zayıf kalabilir. Satıcıların yıl sonu kampanyaları fiyatları etkileyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. ODMD verisine göre kasımda otomobil satışları 73.905'e geriledi, ocak-kasımda %18,26 azaldı (Alo Maliye). Bir marka aralık kampanyasında 918 bin TL'ye varan indirim duyurdu (Haber7).",
+      "kaynak": {
+        "ad": "Alo Maliye",
+        "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Faiz Kararları",
+    "baslik": "İki merkez bankası, iki ayrı yön: Türkiye faizi sabit tuttu, ABD artırdı",
+    "spot": "Dün Türkiye'de faiz sabit kaldı, ABD'de artırıldı. Dünya piyasaları bu farkı nasıl fiyatladı ve cebe etkisi ne olabilir?",
+    "paragraflar": [
+      "Merkez Bankası dün yılın son faiz kararını açıkladı ve politika faizini %36'da sabit tuttu. Gecelik borç verme faizi %39, borçlanma faizi %34,5 olarak kaldı (Forbes Türkiye, GZT). Karar metni, enflasyonun ana eğiliminin gerilediğini ve iç talepteki zayıflığın belirginleştiğini söylüyor.",
+      "Bir gün önce, 9 Aralık gecesi Fed faizi 25 baz puan artırdı. ABD'de politika faizi %4,00-4,25 aralığına çıktı (Habertürk, Endeks24). Fed ayrıca 2027 için en az iki artış daha olabileceğini söyledi; bu da piyasalara 'faizler uzun süre yüksek kalabilir' mesajı verdi.",
+      "Ardından ABD'de kasım enflasyonu açıklandı: yıllık %3,7, çekirdek enflasyon (enerji ve gıda gibi oynak kalemler hariç) %2,9. Veri beklentilerle uyumluydu ama yüksek seviyesi piyasayı ürküttü (Bigpara, Son Dakika). S&P 500 %2,91, Nasdaq %3,03 düştü; ABD'de hisselerin yaklaşık %95'i geriledi (AP).",
+      "Faiz yükseldikçe yatırımcılar hisse gibi riskli varlıklardan çıkıp tahvile ya da nakde yönelebiliyor. Altın da faiz getirmediği için faiz artışında baskı altında kalabiliyor. Dün ons altın %1,83, Bitcoin %5,91 geriledi.",
+      "Türkiye'ye yansıması şimdilik sınırlı: BIST 100 %0,25 artışla kapandı, dolar/TL %0,05 yükseldi. Ancak ABD faizlerinin yüksek kalması, gelişmekte olan ülkelere giren yabancı parayı azaltabilir; bu da ileride kur ve borsa üzerinde baskı yaratabilir. Bunlar olasılıktır, kesin bir sonuç değildir."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Baz puan",
+        "metin": "Yüzde 1'in yüzde biri kadar bir ölçüdür. 25 baz puan, yüzde 0,25 demektir. Faiz kararlarında küçük değişiklikleri anlatmak için kullanılır."
+      },
+      {
+        "baslik": "Bu ne demek? Çekirdek enflasyon",
+        "metin": "Fiyatı sık oynayan enerji ve gıda gibi kalemler çıkarıldıktan sonra kalan enflasyondur. Fiyatların kalıcı eğilimini görmek için merkez bankaları bu göstergeye bakar."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Faiz",
+      "baslik": "TCMB politika faizini %36'da sabit tuttu",
+      "metin": "Para Politikası Kurulu bir hafta vadeli repo ihale faizini %36'da korudu. Gecelik borç verme faizi %39, borçlanma faizi %34,5 oldu. Son indirim 22 Ekim'de yapılmıştı.",
+      "etki": "Faiz sabit kaldığı için kredi kartı, ihtiyaç kredisi ve mevduat faizlerinde ani bir değişiklik beklenmiyor.",
+      "kaynak": {
+        "ad": "Forbes Türkiye",
+        "url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"
+      }
+    },
+    {
+      "etiket": "Dünya · Faiz",
+      "baslik": "Fed faizi 25 baz puan artırdı",
+      "metin": "ABD Merkez Bankası politika faizini %4,00-4,25 aralığına çıkardı. Fed ayrıca 2027 için faiz tahminini yükseltti ve yeni artış sinyali verdi.",
+      "etki": "ABD'de faiz yüksek kalırsa dolar güçlenebilir; dövizle borcu olanlar ve altın takip edenler için dalgalanma olabilir.",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/bilgi/foto/fed-faiz-kararini-acikladi-aralik-2026-fed-faiz-karari-ne-oldu-faizler-dustu-mu-sabit-mi-kaldi-3933702"
+      }
+    },
+    {
+      "etiket": "Dünya · Borsa",
+      "baslik": "Wall Street'te sert düşüş: S&P 500 %2,91 geriledi",
+      "metin": "S&P 500 7.046,57 puana inerek zirvesinin yaklaşık %9,9 altına düştü. Dow Jones yaklaşık %3,1, Nasdaq %3 düştü; endeksteki hisselerin yaklaşık %95'i geriledi.",
+      "etki": "ABD borsasındaki sert düşüş, küresel yatırımcıların riskten kaçmasına yol açabilir; bu da Türkiye'ye giren yabancı parayı etkileyebilir.",
+      "kaynak": {
+        "ad": "AP (Spectrum News)",
+        "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+      }
+    },
+    {
+      "etiket": "Dünya · Enflasyon",
+      "baslik": "ABD'de kasım enflasyonu yıllık %3,7 oldu",
+      "metin": "ABD'de tüketici fiyatları kasımda aylık %0,1 geriledi, yıllık bazda %3,7 arttı. Çekirdek enflasyon yıllık %2,9 oldu. Veri beklentilerle uyumluydu.",
+      "etki": "ABD'de enflasyon yüksek kaldıkça Fed'in faizi uzun süre yüksek tutma ihtimali artar; bu da altın ve kripto fiyatlarını etkiledi.",
+      "kaynak": {
+        "ad": "Bigpara",
+        "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/piyasalarin-merakla-bekledigi-abd-enflasyon-rakamlari-aciklandi_ID102303854/"
+      }
+    },
+    {
+      "etiket": "Türkiye · Ekonomi",
+      "baslik": "Şimşek: 2027'de enflasyonun %20-23'e gerilemesini bekliyoruz",
+      "metin": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında enflasyonun %20-23 aralığına gerilemesini beklediklerini söyledi. Emekli artışında yaş ve prim ödeme gün sayısının da dikkate alınacağını belirtti, ancak somut oran vermedi.",
+      "etki": "Emekli zammı ocakta belli olacak; bugün için kesin bir oran yok, bu yüzden bütçeyi bugünkü gelire göre yapmak daha güvenli.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekli-zammi-aciklamasi-haberi-936768"
+      }
+    },
+    {
+      "etiket": "Türkiye · Borsa",
+      "baslik": "Borsa İstanbul'da 6 şirkette kayyımlık türü değişti",
+      "metin": "KAP'a yapılan açıklamaya göre PAMEL, VERUS, VERTU, INTEK, ACSEL ve INVES için uygulanan yönetim kayyımlığı denetim kayyımlığına dönüştürüldü; yeni yönetim kurulları belirlendi.",
+      "etki": "Bu şirketlerin hisselerini tutanlar için yönetim yapısı ve şirket haberleri yakından izlenmeli; karar şirketlerin KAP duyurularına dayanıyor.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/borsa/borsada-6-sirket-icin-kritik-karar-kayyimlik-tedbirinin-turu-degisti-h43769"
+      }
+    },
+    {
+      "etiket": "Dünya · Ticaret",
+      "baslik": "Trump: Çin ile ticaret ateşkesini uzatacağız",
+      "metin": "ABD Başkanı Donald Trump, Çin ile ocak ayında sona erecek ticari ateşkesin uzatılacağını söyledi. Çin'in ABD'den daha fazla soya fasulyesi ve başka ürün alacağını belirtti.",
+      "etki": "İki büyük ekonomi arasındaki gerginlik azalırsa küresel ticaret ve emtia fiyatlarındaki belirsizlik azalabilir.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/kuresel-ekonomi/trump-cin-ile-ticari-ateskesi-uzatacagiz-haberi-936765"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Yapay zekâ · Türkiye",
+      "baslik": "Yerli yapay zekâ BİLGE bugün erişime açılıyor",
+      "metin": "TÜBİTAK BİLGEM'in geliştirdiği BİLGE, bugün saat 12.00'de beş model olarak bilge.gov.tr'den ücretsiz indirilebilecek. Modeller kullanıcıların kendi bilgisayar ya da sunucularında çalıştırılabilecek.",
+      "neden": "Yerelde çalıştırılan model, belgelerin ve yazışmaların dışarıya gönderilmemesi sayesinde veri güvenliği açısından kurumlara alternatif sunabilir.",
+      "kaynak": {
+        "ad": "DonanımHaber",
+        "url": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674"
+      }
+    },
+    {
+      "etiket": "Yapay zekâ · Şirketler",
+      "baslik": "DeepSeek'in halka arzda 250 milyar dolarlık değerleme hedeflediği bildirildi",
+      "metin": "Haberlere göre Çinli yapay zekâ girişimi DeepSeek, Şanghay borsasında işlem görmek için başvuru belgelerini Şubat başına kadar sunmayı planlıyor.",
+      "neden": "Yapay zekâ şirketlerinin borsaya açılması, bu alanın ne kadar büyüdüğünü ve yatırımcı ilgisini gösteren bir işaret olabilir.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/deepseek-halka-arzda-250-milyar-dolarlik-degerleme-hedefliyor-3797356"
+      }
+    },
+    {
+      "etiket": "Yapay zekâ · Enerji",
+      "baslik": "OpenAI: ChatGPT'nin ortalama bir sorgusu 2,9 watt-saat elektrik tüketiyor",
+      "metin": "OpenAI, ilk ayrıntılı enerji araştırmasını yayımladı. Ortalama bir sorgu 2,9 watt-saat elektrik tüketirken veri merkezlerinde yaklaşık 1 mililitre su kullanıyor.",
+      "neden": "Yapay zekâ kullanımı arttıkça elektrik ve su tüketimi tartışması da önem kazanıyor; şirketlerin açık veri paylaşması bu tartışmaya zemin sağlıyor.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/yapay-zeka/openai-acikladi-chatgptnin-bir-sorgusu-ne-kadar-elektrik-ve-su-tuketiyor-h43766"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Aynı hafta, iki ayrı yön",
+      "paragraflar": [
+        "Türkiye'de Merkez Bankası faizi %36'da sabit tuttu, ABD'de Fed faizi artırdı. Aynı hafta iki ayrı yön: biri bekle-gör, öbürü sıkılaştır diyor.",
+        "Faiz sabit kalınca kredi ve mevduat faizlerinde ani bir değişiklik beklenmiyor. Ama Wall Street'in dün yaşadığı sert düşüş, dünya piyasalarında huzursuzluk olduğunu gösteriyor.",
+        "Bu tür günlerde yapılacak en akıllı şey panik yapmamak. Rakamlar günlük oynar; asıl önemli olan kendi bütçenizdeki sabit giderleri bilmek."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Fed kararının izi hangi rakamlarda görünüyor?",
+      "paragraflar": [
+        "Dün S&P 500 %2,91, Nasdaq %3,03 düştü. ABD 10 yıllık tahvil faizi %4,92 civarında kaldı. Bu üç rakam birlikte okununca resim net: faiz yüksek, hisse zayıf.",
+        "Altın %1,83, Bitcoin %5,91 geriledi. İkisi de faiz getirmeyen varlıklar; faiz artışı beklentisi onları baskılayabiliyor.",
+        "Borsa İstanbul ise %0,25 yükselişle kapandı. Yani dış piyasadaki satış baskısı Türkiye'ye aynı gün tam yansımadı. Bugün izlenecek şey, bu farkın kapanıp kapanmayacağı."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Faiz haberleri karışınca bütçeyi sakin tutmak",
+      "paragraflar": [
+        "Faiz kararları kulağa uzak gelir ama cebe dokunur. Kredi kartı borcunuz varsa, faiz sabit kalsa bile borcun maliyeti yüksek olabilir; önce asgari ödemeyle yetinmeyip mümkünse borcu azaltmak iyi bir alışkanlıktır.",
+        "Altın ya da kripto gibi fiyatı oynak varlıklardaki günlük düşüşler panik kararı vermek için sebep değildir. Bunlar tahmin değil, yaşanmış hareketlerdir; ileride ne olacağını bilen yoktur.",
+        "\"Garanti getiri\" vaat eden mesajlara karşı temkinli olun. Getirinin garantisini veren her teklif dolandırıcılık işareti olabilir."
+      ]
+    }
+  ],
+  "karikatur": {
+    "baslik": "Sabit ve Hareketli",
+    "dayanak": "Dayanak: TCMB faizi %36'da sabit tuttu, Fed faizi artırdı ve S&P 500 dün %2,91 düştü (Forbes Türkiye, Habertürk, AP).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Merkez Bankası faizi yüzde 36'da sabit tutmuş, Kemal."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Amerika'da Fed ise faizi artırmış."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "Orada borsa da yüzde 2,9 düşmüş."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "sasir",
+            "poz": "eller-havada",
+            "efekt": "sok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Yani biri sabit, biri yükselmiş, borsa düşmüş!"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Hepsi hareket etti de bir sen sabit kaldın."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "ter"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Faiz sabit, ama kredi kartı borcum hâlâ yerinde."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "Sabit kalan her şey iyi değildir kızım."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Dünya faizi konuşsun, ben bugünkü çayı demliyorum."
+          }
+        ],
+        "nesne": "cay",
+        "nesneYer": "orta"
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "gazete",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Faiz sabit, borsa düşük, bu gazete bedava."
+          },
+          {
+            "kim": "kemal",
+            "metin": "Faiz bile bu gazete kadar sabit değil."
+          }
+        ]
+      }
+    ]
+  },
+  "senaryolar": {
+    "olumlu": [
+      "Enflasyon gerilemeye devam ederse Merkez Bankası ilerleyen toplantılarda faizi düşürebilir ve krediler ucuzlayabilir.",
+      "ABD ile Çin arasındaki ticaret ateşkesi uzatılırsa küresel ticaretteki belirsizlik azalabilir."
+    ],
+    "olumsuz": [
+      "Fed 2027'de yeni artışlar yaparsa dolar güçlenebilir; altın, kripto ve gelişmekte olan ülke piyasaları baskı altında kalabilir.",
+      "ABD borsasındaki düşüş sürerse küresel yatırımcılar riskten kaçabilir ve bu Borsa İstanbul'a da yansıyabilir."
+    ],
+    "riskler": "Fed'in 2027 için faiz artış sinyali ve ABD'de yüksek enflasyon, küresel piyasalarda dalgalanmayı sürdürebilir. Asgari ücret kararı ve ocak ayı emekli zammı ise fiyatlar üzerinde etkili olabilir. Petrol ve kripto fiyatları da oynak kalabilir.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Cum 11 Aralık",
+      "olay": "Yerli yapay zekâ BİLGE saat 12.00'de erişime açılacak (DonanımHaber, İstiklal)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Sal 15 Aralık",
+      "olay": "Asgari Ücret Tespit Komisyonu ikinci toplantısı (AA)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Per 17 Aralık",
+      "olay": "Avrupa Merkez Bankası faiz kararı; ekonomistler 25 baz puan artış bekliyor (Reuters anketi)",
+      "onem": "yuksek"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Tahvil faizi",
+      "aciklama": "Devletlerin borçlanırken ödediği faizdir. Yükselince borçlanmak pahalılaşır; hisse gibi diğer yatırımlar da bundan etkilenebilir."
+    },
+    {
+      "terim": "Sıkı para politikası",
+      "aciklama": "Merkez bankasının enflasyonu düşürmek için faizi yüksek tutması ya da artırmasıdır. Kredilerin pahalanmasına, harcamaların yavaşlamasına yol açabilir."
+    },
+    {
+      "terim": "Denetim kayyımlığı",
+      "aciklama": "Bir şirketin yönetimini devralan değil, yönetimi denetleyen kayyım atanmasıdır. Yönetim kayyımlığına göre daha hafif bir tedbirdir."
+    }
+  ],
+  "teyitNotlari": [
+    "BIST 100 10.839,46 (+%0,25) CNBC-e ve Endeks24'te tutarlı. Bazı haberler 10.812,17 ve %1,38 yazıyor; bu 9 Aralık kapanışıdır.",
+    "Dolar/TL 51,0954 (TCMB 10 Aralık bülteni), ECB referansı 51,098; serbest piyasa kaynakları 51,09-51,19 arası veriyor. Euro/TL TCMB'de 55,5253; bazı serbest piyasa haberleri 55,72 yazıyor, fark gün içi ve kaynak farkından.",
+    "Gram altın 6.124 (gold-api ile hesaplanan), haberlerde 6.111-6.214 TL arası gün içi değerler var; kesin gün sonu değeri teyit edilemedi. Ons altın 3.728 $ (gold-api) ve haberlerdeki ~3.727 $ ile uyumlu.",
+    "Brent petrol 88,48 $ Hangikredi'nin 10 Aralık tarihli kapanış verisidir (tek kaynak); diğer haberler 89-90 $ yazıyor. Günlük değişim oranı bulunamadı.",
+    "Bitcoin 47.659 $ (CoinGecko, önceki ölçüme göre %5,91 düşüş); haberlerde 47.000-48.100 $ bandı geçiyor, gün içi saat farkı olabilir. Gümüş ve Ethereum tek kaynaktan; Ethereum bu sayıya alınmadı.",
+    "S&P 500 (7.046,57; %2,91), Nasdaq (23.334,34; %3,03) AP kaynaklı birden çok yayında tutarlı. ABD 10 yıllık faiz %4,92 AP'ye dayanıyor; başka bir kaynak aynı seviyeyi önceki günün kapanışı olarak gösteriyor, bu yüzden değişim '—' yazıldı.",
+    "Fed kararı (%4,00-4,25, 25 baz puan artış) Habertürk, Endeks24 ve diğer haberlerde tutarlı; Fed'in 2027 için iki artış sinyali Endeks24 ve AP'de geçiyor.",
+    "TCMB kararı Forbes Türkiye, GZT ve diğer haberlerde tutarlı; karar metni resmî TCMB sayfasından açılıp doğrulanmadı, basın aktarımlarına dayanıyor. 'Bir sonraki toplantı Ocak'ta' bilgisi tek kaynaktan, ajandaya alınmadı.",
+    "Konut verisi (TCMB ekim endeksi) arama sonuçlarındaki Dünya ve Ayancık Gazetesi haberlerinden alındı; kasım verisi ve kurum tahmini bulunamadı. Arsa ve otomobil için yeni kurum tahmini yok.",
+    "Haber sitelerine bu oturumda doğrudan bağlanılamadı (WebFetch engelli); haberler WebSearch sonuçlarında en az iki farklı yayında tutarlı görüldüğü ya da haber havuzunda bulunduğu için alındı."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "Forbes Türkiye – TCMB politika faizini %36'da sabit tuttu",
+      "url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"
+    },
+    {
+      "baslik": "Habertürk – Fed faizi 25 baz puan artırdı",
+      "url": "https://www.haberturk.com/bilgi/foto/fed-faiz-kararini-acikladi-aralik-2026-fed-faiz-karari-ne-oldu-faizler-dustu-mu-sabit-mi-kaldi-3933702"
+    },
+    {
+      "baslik": "AP (Spectrum News) – Wall Street'te sert düşüş: S&P 500 %2,91 geriledi",
+      "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+    },
+    {
+      "baslik": "Bigpara – ABD'de kasım enflasyonu yıllık %3,7 oldu",
+      "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/piyasalarin-merakla-bekledigi-abd-enflasyon-rakamlari-aciklandi_ID102303854/"
+    },
+    {
+      "baslik": "Ekonomim – Şimşek: 2027'de enflasyonun %20-23'e gerilemesini bekliyoruz",
+      "url": "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekli-zammi-aciklamasi-haberi-936768"
+    },
+    {
+      "baslik": "CNBC-e – Borsa İstanbul'da 6 şirkette kayyımlık türü değişti",
+      "url": "https://www.cnbce.com/borsa/borsada-6-sirket-icin-kritik-karar-kayyimlik-tedbirinin-turu-degisti-h43769"
+    },
+    {
+      "baslik": "Ekonomim – Trump: Çin ile ticaret ateşkesini uzatacağız",
+      "url": "https://www.ekonomim.com/kuresel-ekonomi/trump-cin-ile-ticari-ateskesi-uzatacagiz-haberi-936765"
+    },
+    {
+      "baslik": "DonanımHaber – Yerli yapay zekâ BİLGE bugün erişime açılıyor",
+      "url": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674"
+    },
+    {
+      "baslik": "Bloomberg HT – DeepSeek'in halka arzda 250 milyar dolarlık değerleme hedeflediği bildirildi",
+      "url": "https://www.bloomberght.com/deepseek-halka-arzda-250-milyar-dolarlik-degerleme-hedefliyor-3797356"
+    },
+    {
+      "baslik": "CNBC-e – OpenAI: ChatGPT'nin ortalama bir sorgusu 2,9 watt-saat elektrik tüketiyor",
+      "url": "https://www.cnbce.com/yapay-zeka/openai-acikladi-chatgptnin-bir-sorgusu-ne-kadar-elektrik-ve-su-tuketiyor-h43766"
+    },
+    {
+      "baslik": "Endeks24 – Fed faizi",
+      "url": "https://www.endeks24.com/wall-street-fed-in-artirim-sinyali-ve-yapay-zeka-endisesiyle-sert-dustu"
+    },
+    {
+      "baslik": "Reuters (WKZO aktarımı) – Avrupa Merkez Bankası faizi",
+      "url": "https://wkzo.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/"
+    },
+    {
+      "baslik": "CNBC-e – Altın",
+      "url": "https://www.cnbce.com/altin/altinda-ralli-donemi-sona-mi-eriyor-gumuste-farkli-senaryo-g43652"
+    },
+    {
+      "baslik": "Dünya – Konut (ev)",
+      "url": "https://www.dunya.com/ekonomi/ev-fiyatlari-yuzde-211-artti-kiralarda-yukselis-daha-yuksek-haberi-847891"
+    },
+    {
+      "baslik": "TRT Haber – Arsa",
+      "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+    },
+    {
+      "baslik": "Alo Maliye – Otomobil (sıfır ve ikinci el)",
+      "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+    },
+    {
+      "baslik": "Toledo Blade (AP) – S&P 500 sinks, Dow drops in a wipeout",
+      "url": "https://www.toledoblade.com/business/stock-market/2026/12/10/s-p-500-sinks-2-9-dow-drops-wipeout-wall-street/stories/20261210105"
+    },
+    {
+      "baslik": "Son Dakika – ABD'de kasım ayı enflasyon verileri açıklandı",
+      "url": "https://www.sondakika.com/ekonomi/haber-abdde-kasim-ayi-enflasyon-verileri-aciklandi-20512627/"
+    },
+    {
+      "baslik": "CNBC-e – Borsa günü yükselişle kapadı (10 Aralık 2026)",
+      "url": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-10-aralik-2026-h43706"
+    },
+    {
+      "baslik": "Endeks24 – BIST 100 kapanış 10 Aralık 2026",
+      "url": "https://www.endeks24.com/tofas-yuzde-8-yukselirken-bist-100-gunu-yuzde-0-25-artiyla-kapatti"
+    },
+    {
+      "baslik": "GZT – TCMB Aralık 2026 faiz kararı açıklandı",
+      "url": "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108"
+    },
+    {
+      "baslik": "Yeni Birlik – ABD enflasyon verisi sonrası gram altın geriledi",
+      "url": "https://www.gazetebirlik.com/ekonomi/abd-enflasyon-verisi-sonrasi-gram-altin-6-bin-212-liraya-geriledi/1127729"
+    },
+    {
+      "baslik": "Samsun Gazetesi – Fed sonrası altın fiyatları düştü",
+      "url": "https://www.samsungazetesi.com/beklenen-oldu-altin-fiyatlari-bir-kez-daha-tepetaklak"
+    },
+    {
+      "baslik": "Hangikredi – Brent petrol fiyatları 10.12.2026",
+      "url": "https://www.hangikredi.com/yatirim-araclari/emtia/brent-petrol-fiyatlari"
+    },
+    {
+      "baslik": "KuCoin – Bitcoin 47 bin dolara düştü",
+      "url": "https://kucoin.com/tr/news/flash/bitcoin-drops-to-47k-amid-us-inflation-and-fed-outlook"
+    },
+    {
+      "baslik": "Sanayi Gazetesi – Borsa İstanbul gün sonu rakamları",
+      "url": "https://sanayigazetesi.com.tr/borsa/borsa-istanbul-gunu-yukselisle-tamamladi-bist-100-altin-ve-dovizde-gun-sonu-rakamlari-273031"
+    },
+    {
+      "baslik": "Hürriyet – Şimşek: 2027'de enflasyon hedefi yüzde 20-23 aralığı",
+      "url": "https://www.hurriyet.com.tr/gundem/bakan-simsek-acikladi-2027de-enflasyon-hedefi-yuzde-20-23-araligi-43409594"
+    },
+    {
+      "baslik": "İstiklal – Yerli yapay zekâ BİLGE yarın kullanıma açılıyor",
+      "url": "https://www.istiklal.com.tr/teknoloji/yerli-yapay-zeka-bilge-yarin-kullanima-aciliyor-abonelik-ucreti-yok-veri-1112953h"
+    },
+    {
+      "baslik": "AA – Asgari Ücret Tespit Komisyonu ikinci toplantısını 15 Aralık'ta yapacak",
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-15-aralikta-yapacak/4152874"
+    },
+    {
+      "baslik": "Haber7 – Toyota aralık indirimi",
+      "url": "https://www.haber7.com/otomobil/haber/3682110-toyotadan-aralik-ayina-ozel-918-bin-tlye-varan-indirim-iste-guncel-fiyat-listesi"
+    },
+    {
+      "baslik": "TCMB – Gösterge döviz kurları (10 Aralık 2026)",
+      "url": "https://www.tcmb.gov.tr/kurlar/today.xml"
+    }
+  ]
+}
