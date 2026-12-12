@@ -1,0 +1,723 @@
+{
+  "tarih": "2026-12-12",
+  "tarihMetni": "12 Aralık 2026, Cumartesi",
+  "sayi": 36,
+  "notlar": "Hafta sonu baskısı · Rakamlar 11 Aralık Cuma kapanışı. Kur TCMB'nin 11 Aralık bülteni; altın, gümüş ve kripto 11 Aralık akşamı değerleri; ABD borsaları ve Brent petrol 11 Aralık kapanışı.",
+  "gununOzeti": "Brent petrol Cuma günü %6 düşüp varil başına 84,77 dolara indi; piyasalar Orta Doğu'da gerilimin azalabileceği beklentisini fiyatladı. Borsa İstanbul haftayı %1,34 kayıpla kapattı, dolar/TL haftada %0,42 yükseldi. Petrol ucuzlarsa akaryakıt ve taşıma maliyetleri zamanla rahatlayabilir; ancak bu etkinin pompaya ve market raflarına yansıması gecikebilir.",
+  "manset": {
+    "ustBaslik": "Haftanın Özeti",
+    "baslik": "Petrol bir günde %6 düştü, borsa haftayı %1,34 kayıpla kapattı",
+    "spot": "Brent petrol Cuma günü varil başına 84,77 dolara indi; haftalık kayıp %7,49 oldu. Borsa İstanbul'da BIST 100 endeksi haftayı 10.776 puandan bitirdi. Hafta sonu önümüzde: Salı günü Asgari Ücret Tespit Komisyonu, Perşembe günü Avrupa Merkez Bankası faiz kararı.",
+    "ozet": [
+      "Brent petrol Cuma günü %6,0 düşüp 84,77 dolara indi; ağustostan bu yana en düşük seviyelerde (BBC, CNBC verisi aktarımı).",
+      "BIST 100 Cuma günü %0,59 düşüşle 10.775,95 puandan kapandı; haftalık kayıp %1,34 (AA).",
+      "Haftada dolar/TL %0,42 yükseldi, euro/TL %0,04 ve gram altın %0,16 geriledi (AA).",
+      "ABD'de Nasdaq Cuma günü %1,09 yükselirken haftalık kaybı %2,48; S&P 500 haftada %3,16 düştü."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Enerji",
+      "baslik": "Brent petrol haftada %7,49 değer kaybetti",
+      "spot": "ABD ve İsrail'deki gelişmeler Orta Doğu'da gerilimin azalabileceği beklentisini güçlendirdi; petrol Cuma günü sert düştü (BBC)."
+    },
+    {
+      "ustBaslik": "Wall Street",
+      "baslik": "Nasdaq %1,09 yükseldi, Dow Jones %0,31 düştü",
+      "spot": "Çip hisseleri toparlandı, enerji hisseleri petrol düşüşüyle geriledi. Üç endeks de haftayı kayıpla kapattı."
+    },
+    {
+      "ustBaslik": "Dünya",
+      "baslik": "Trump: Putin yılbaşı ve Noel için geçici ateşkesi kabul etti",
+      "spot": "ABD Başkanı Trump'ın açıklamasına göre ateşkes 31 Aralık-2 Ocak ve 6-8 Ocak tarihlerinde olacak (Bloomberg HT)."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "10.776",
+      "degisim": "%0,59",
+      "yon": "down",
+      "neden": "Borsa Cuma günü düşüşle kapandı ve haftayı %1,34 kayıpla bitirdi. Haftalık bakınca borsada alıcıların temkinli kaldığı görülüyor; tek bir günün hareketi karar için yeterli bir işaret değildir. (AA, Dünya, Ekonomim)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "51,11",
+      "degisim": "%0,03",
+      "yon": "up",
+      "neden": "TCMB'nin 11 Aralık göstergesi 51,11 TL; haftalık artış %0,42. Kur kontrollü ve yavaş artıyor; dövizle borcu ya da gideri olanlar için maliyet kademeli yükseliyor. (TCMB, AA; ECB referansı 51,21)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,30",
+      "degisim": "%0,41",
+      "yon": "down",
+      "neden": "Euro, TCMB bülteninde dünkü değerinin altında; haftalık değişim %0,04 düşüş. Avro geliri ya da gideri olanlar için fark küçük. (TCMB, AA)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "6.133",
+      "degisim": "%0,14",
+      "yon": "up",
+      "neden": "Gram altın günlük küçük yükselişle 6.133 TL civarında (ons altın ve kurdan hesaplanan değer); haftalık değişim %0,16 düşüş. Borsa İstanbul'da standart altın kilogramı 6,16 milyon TL'ye gerileyerek günü tamamladı. (gold-api, AA, TRT Haber)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.725 $",
+      "degisim": "%0,07",
+      "yon": "down",
+      "neden": "Altın haftaya yakın seviyede kapandı. Faiz getirisi olmayan altın, ABD'de faiz artışı beklentisi güçlenince baskı altında kalabilir. (gold-api, AA)"
+    },
+    {
+      "ad": "Brent petrol",
+      "deger": "84,77 $",
+      "degisim": "%6,0",
+      "yon": "down",
+      "neden": "Orta Doğu'da gerilimin azalabileceği beklentisi petrolü sert düşürdü; haftalık kayıp %7,49. Petrol ucuzlarsa akaryakıt ve taşıma maliyetleri zamanla rahatlayabilir, ama pompa fiyatına yansıması gecikebilir. (CNBC verisi aktarımı, EnergyNow, BBC)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "46.762 $",
+      "degisim": "%1,88",
+      "yon": "down",
+      "neden": "Kripto para çok oynak; dün bu saatte 47.659 dolardı. Kısa sürede sert iniş çıkış olabilir. (CoinGecko, tek kaynak)"
+    },
+    {
+      "ad": "S&P 500",
+      "deger": "7.066",
+      "degisim": "%0,28",
+      "yon": "up",
+      "neden": "ABD'nin en büyük 500 şirketinin endeksi Cuma günü küçük yükseldi ama haftayı %3,16 kayıpla kapattı. Fed'in faiz artışı sonrası dalgalı haftanın ardından toparlanma sınırlı. (Motley Fool, CEO Economy)"
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "23.588",
+      "degisim": "%1,09",
+      "yon": "up",
+      "neden": "Teknoloji ağırlıklı endeks çip hisselerinin toparlanmasıyla yükseldi; haftalık kayıp %2,48. (Motley Fool, CEO Economy)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "43,69 $",
+      "degisim": "%1,67",
+      "yon": "down",
+      "neden": "Gümüş altınla birlikte geriledi; tek kaynaktan alınan değerdir. (gold-api, tek kaynak)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "10 Aralık'ta sabit tutuldu; karar öncesi AA Finans anketi medyanı da %36'ydı.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. Kredi ve mevduat faizlerinin yönünü etkiler. Son indirim 22 Ekim'de yapılmıştı."
+    },
+    {
+      "kurum": "Fed (ABD Merkez Bankası)",
+      "mevcut": "%4,00-4,25",
+      "beklenti": "9 Aralık'ta 25 baz puan artırdı; 2027 için en az iki artış daha olabileceği sinyali verdi. Chicago Fed Başkanı Goolsbee ise 11 Aralık'ta artışlarda geç kalma riski olduğunu söyledi.",
+      "not": "ABD'de faiz yüksek kalırsa dolar güçlenebilir ve altın gibi faiz getirmeyen varlıklar baskı altında kalabilir."
+    },
+    {
+      "kurum": "Avrupa Merkez Bankası (AMB)",
+      "mevcut": "%2,50 (mevduat faizi)",
+      "beklenti": "17 Aralık'ta 25 baz puan artışla %2,75 bekleniyor; Reuters anketindeki 73 ekonomistin tamamı artış öngörüyor.",
+      "not": "Euro Bölgesi'nde faiz artışı euroyu etkileyebilir; avro geliri ya da borcu olanlar kur hareketlerini izleyebilir."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "2027",
+      "ozet": "Kısa vadede baskı, sonrasında yükseliş beklentisi dile getiriliyor; görüşler tam birleşmiş değil.",
+      "neden": "ABD'de faiz artışı altını baskılayabilir; belirsizlik ve merkez bankası alımları ise talebi destekleyebilir. Bu hafta gram altın %0,16 geriledi.",
+      "kimDiyor": "Marbaş Menkul Değerler'den bir genel müdür yardımcısı 2027 için önce baskı, sonra yükseliş senaryosunu anlattı (Ekonomim). Bir gün önce Meksa Portföy'den bir fon yöneticisi 4.500-5.000 dolar seviyelerini, Ahlatcı Yatırım'dan bir araştırma müdür yardımcısı ise uzun süreli yatay seyri öne çıkarmıştı (CNBC-e).",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/finans/haberler/altin/2027-senaryosu-uzmanlardan-altin-icin-yeni-tahmin-once-baski-sonra-yukselis-beklentisi-haberi-936971"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar / 2027",
+      "ozet": "Konut fiyatları ekimde yıllık %21,1 arttı ama enflasyonun gerisinde kalarak reel olarak geriledi; 2027 için uzmanların görüşü ikiye bölünmüş.",
+      "neden": "Konut kredisi faizi yüksek kaldıkça ev almak zorlaşıyor. Faizler düşerse talep canlanabilir ve fiyatlar yükselebilir; TCMB faizi sabit tuttuğu için yakın vadede büyük değişiklik beklenmiyor.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. TCMB'nin ekim endeksine göre fiyatlar aylık %0,7 arttı (Dünya). CNBC-e 2027 için uzmanların reel artış ile reel düşüş beklentisi arasında ayrıştığını yazıyor.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/ekonomi/ev-fiyatlari-yuzde-211-artti-kiralarda-yukselis-daha-yuksek-haberi-847891"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da güncel fiyat verisi bulunamadı.",
+      "neden": "Satışa çıkan arsa sayısı ve bölgesel talep fiyatları etkileyebilir; TOKİ kasım ortasında 61 ilde 725 arsayı açık artırmayla satışa çıkarmıştı.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, Kasım ortası).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Kasımda otomobil satışları yıllık %29,48 azaldı; markalar aralıkta kampanya yapıyor.",
+      "neden": "Taşıt kredisi pahalı kaldıkça talep zayıf kalabilir. Yıl sonu kampanyaları fiyatları etkileyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor. ODMD verisine göre kasımda otomobil satışları 73.905'e geriledi, ocak-kasımda %18,26 azaldı (Alo Maliye).",
+      "kaynak": {
+        "ad": "Alo Maliye",
+        "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+      }
+    },
+    {
+      "konu": "Akaryakıt ve petrol",
+      "yon": "asagi",
+      "vade": "Önümüzdeki haftalar",
+      "ozet": "Brent petrol haftada %7,49 düştü; barış beklentisi sürerse petrolün düşük kalması bekleniyor.",
+      "neden": "Petrol ucuzlarsa akaryakıt, taşıma ve elektrik üretimi gibi maliyetler zamanla rahatlayabilir. Ancak beklenti bozulursa fiyat yeniden yükselebilir.",
+      "kimDiyor": "Fiyat hareketi piyasa beklentisine dayanıyor; açıklanmış bir kurum fiyat tahmini bulunamadı. BBC, düşüşü ABD ve İsrail'deki gelişmelerin gerilimi azaltabileceği beklentisine bağladı.",
+      "kaynak": {
+        "ad": "EnergyNow",
+        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+      }
+    },
+    {
+      "konu": "Mevduat faizi ve stopaj",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Bir akademisyen, faiz indiriminden önce stopaj oranının %17,5'ten %15'e indirilebileceği senaryosunu değerlendirdi.",
+      "neden": "Stopaj, mevduat faizinden kesilen vergidir. Oran inerse bankada faizle para tutanın eline geçen net getiri artabilir.",
+      "kimDiyor": "Boğaziçi Üniversitesi'nden bir öğretim üyesi bu senaryoyu dile getirdi; resmî bir karar ya da açıklama yok (CNBC-e).",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/haberler/faiz-indiriminden-once-stopaj-indirimi-gelebilir-yuzde-15-senaryosu-h43853"
+      }
+    },
+    {
+      "konu": "Avrupa Merkez Bankası faizi",
+      "yon": "yukari",
+      "vade": "17 Aralık kararı",
+      "ozet": "AMB'nin mevduat faizini %2,50'den %2,75'e çıkarması bekleniyor.",
+      "neden": "Avrupa'da faiz artarsa euro hareketlenebilir; euro geliri ya da borcu olanlar için kur takibi önem kazanabilir.",
+      "kimDiyor": "Reuters anketine katılan 73 ekonomistin tamamı artış bekliyor (Reuters anketi, WKZO aktarımı; 9 Aralık).",
+      "kaynak": {
+        "ad": "Reuters (WKZO aktarımı)",
+        "url": "https://wkzo.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Haftanın Özeti",
+    "baslik": "Petrol sert düştü, borsa ve altın zayıf kaldı, dolar haftayı artıda kapattı",
+    "spot": "Bu hafta Fed'in faiz artışı, ABD borsalarındaki satış ve Orta Doğu haberleri piyasaları yönlendirdi. Cuma günü petrolün sert düşüşü haftanın en dikkat çeken hareketi oldu.",
+    "paragraflar": [
+      "Borsa İstanbul'da BIST 100 endeksi Cuma günü %0,59 düşüşle 10.775,95 puandan kapandı. Haftalık kayıp %1,34 oldu (AA, Dünya). Aynı hafta dolar/TL %0,42 yükselirken euro/TL %0,04, gram altın %0,16 değer kaybetti (AA).",
+      "Haftanın en sert hareketi petrolde yaşandı. Brent petrol Cuma günü yaklaşık %6 düşüp varil başına 84,77 dolara indi; haftalık kayıp %7,49 oldu (CNBC verisi aktarımı, EnergyNow). BBC, düşüşü ABD ve İsrail'deki gelişmelerin Orta Doğu'da gerilimin azalabileceği beklentisini güçlendirmesine bağladı.",
+      "Bu beklenti kesin bir gelişme değil. Hürmüz Boğazı'ndan 3-9 Aralık'ta en az 161 gemi geçişi doğrulandı; bu, deniz trafiğinin yaklaşık %80 azaldığı anlamına geliyor (UKMTO verisi, Dünya). Yani petrol fiyatı barış ihtimalini fiyatlıyor; ihtimal zayıflarsa fiyat yeniden yükselebilir.",
+      "ABD'de Nasdaq Cuma günü %1,09, S&P 500 %0,28 yükseldi; Dow Jones ise enerji hisseleri nedeniyle %0,31 düştü. Üç endeks de haftayı kayıpla kapattı: S&P 500 %3,16, Nasdaq %2,48 düştü (Motley Fool, CEO Economy).",
+      "Cebe etkisine gelirsek: petrol ucuzlarsa akaryakıt ve taşıma maliyetleri zamanla rahatlayabilir. Ancak pompa fiyatı vergiye ve kura da bağlı olduğu için etkinin gecikmesi mümkün. Bunlar olasılıktır, kesin sonuç değildir."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Brent petrol",
+        "metin": "Avrupa'da kullanılan, dünya petrol fiyatlarının ana ölçütüdür. Fiyat varil (yaklaşık 159 litre) başına dolarla yazılır. Brent düşünce akaryakıt maliyetleri zamanla etkilenebilir."
+      },
+      {
+        "baslik": "Bu ne demek? Haftalık değişim",
+        "metin": "Bir haftanın son günü kapanışının, bir önceki haftanın son günü kapanışıyla farkıdır. Günlük oynamaları değil, daha geniş resmi gösterir."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Borsa",
+      "baslik": "BIST 100 haftayı %1,34 kayıpla kapattı",
+      "metin": "BIST 100 endeksi Cuma günü %0,59 düşüşle 10.775,95 puana indi. İşlem hacmi 105,9 milyar lira oldu; ulaştırma en çok kazandıran, kimya-petrol-plastik en çok kaybettiren sektör oldu.",
+      "etki": "Borsada tek bir günün ya da haftanın hareketi kesin yön göstermez; yatırımlarını uzun vadeli düşünenler için günlük dalgalanma tek başına karar nedeni olmamalı.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4156052"
+      }
+    },
+    {
+      "etiket": "Türkiye · Haftalık",
+      "baslik": "Haftanın kazandıranı dolar oldu",
+      "metin": "7-11 Aralık haftasında dolar/TL %0,42 yükseldi; euro/TL %0,04, gram altın %0,16 ve BIST 100 %1,34 geriledi. Emeklilik fonları %0,26 artarken yatırım fonlarının genelinde kayıp görüldü.",
+      "etki": "Bir haftalık sonuçlar kısa süreli tablodur; geçmiş haftanın getirisi gelecek haftayı garanti etmez.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4156065"
+      }
+    },
+    {
+      "etiket": "Dünya · Petrol",
+      "baslik": "Brent petrol ağustostan bu yana en düşük seviyede",
+      "metin": "BBC'ye göre ABD ve İsrail'deki gelişmeler Orta Doğu'da çatışmanın azalabileceği beklentisini güçlendirdi; Brent petrol sert düştü. CNBC verisine göre Cuma kapanışı 84,77 dolar oldu.",
+      "etki": "Petrol düşerse akaryakıt ve taşıma maliyetleri zamanla rahatlayabilir; ancak bu rahatlama pompaya ve raflara gecikmeli yansıyabilir.",
+      "kaynak": {
+        "ad": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "etiket": "Dünya · Borsa",
+      "baslik": "Wall Street karışık kapandı, haftalık kayıp sürdü",
+      "metin": "Nasdaq %1,09, S&P 500 %0,28 yükseldi; Dow Jones %0,31 düştü. S&P 500 haftada %3,16, Nasdaq %2,48, Dow %3,48 değer kaybetti.",
+      "etki": "ABD borsasındaki dalgalanma küresel yatırımcıların risk iştahını etkiler; bu da gelişen ülke piyasalarına giren yabancı parayı etkileyebilir.",
+      "kaynak": {
+        "ad": "Motley Fool",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+      }
+    },
+    {
+      "etiket": "Dünya · Faiz",
+      "baslik": "Fed'den Goolsbee: Faiz artırımlarında geç kalma riski var",
+      "metin": "Chicago Fed Başkanı Austan Goolsbee, enflasyonu dizginlemek için gereken faiz artırımlarında geç kalma riski olduğunu söyledi. Enflasyon kötüleşirse daha güçlü adımların gerekebileceğini belirtti.",
+      "etki": "ABD'de faiz yüksek kalırsa dolar güçlenebilir; altın ve kripto gibi faiz getirmeyen varlıklar baskı altında kalabilir.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/kuresel-ekonomi/fedgoolsbee-faiz-artirimlarinda-gec-kalma-riski-var-haberi-937027"
+      }
+    },
+    {
+      "etiket": "Dünya · Savaş",
+      "baslik": "Trump: Putin yılbaşı için geçici ateşkesi kabul etti",
+      "metin": "Trump'ın açıklamasına göre Rusya ve Ukrayna 31 Aralık-2 Ocak ve 6-8 Ocak tarihlerinde ateşkese uyacak; ayrıca 3.404 esirin takası konusunda mutabakat sağlandı. Açıklama ABD Başkanı'ndan geldi; taraflardan ayrıntılı onay bu sayıda yer almıyor.",
+      "etki": "Savaşta gerginlik azalırsa enerji ve tahıl fiyatlarındaki belirsizlik de azalabilir.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/trump-putin-yilbasi-icin-gecici-ateskesi-kabul-etti-3797512"
+      }
+    },
+    {
+      "etiket": "Türkiye · Tarım",
+      "baslik": "922 milyon liralık tarımsal destek ödemesi yapılıyor",
+      "metin": "Tarım ve Orman Bakanı İbrahim Yumaklı, 922 milyon liralık tarımsal destek ödemesinin Cuma günü yapılacağını bildirdi.",
+      "etki": "Üreticiler için ödeme zamanında gelirse tohum ve gübre gibi maliyetlerin finansmanı kolaylaşabilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-922-milyon-lira-tarimsal-destek-odemesinin-bugun-yapilacagini-bildirdi/4156050"
+      }
+    },
+    {
+      "etiket": "Türkiye · Borsa",
+      "baslik": "3 şirketin borçlanma aracı ödemesi yapılamadı",
+      "metin": "MKK'nın KAP bildirimine göre Tarfin Tarım, Dünya Varlık Yönetimi ve Fair Finansman ile bağlantılı üç borçlanma aracının itfa ya da kupon ödemeleri, ödeme tutarları aktarılmadığı için gerçekleştirilemedi.",
+      "etki": "Borçlanma araçlarına yatırım yapanlar için ihraççının ödeme gücü önemli bir risk; bu yüzden yatırım öncesi KAP duyuruları okunmalı.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/borsa/mkk-duyurdu-3-sirket-borclanma-araci-odemelerini-gerceklestiremedi-ve-temerrude-dustu-h43857"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Yapay zekâ · Türkiye",
+      "baslik": "TÜBİTAK'ın Bilge modeli kamuoyunun erişimine açıldı",
+      "metin": "BBC Türkçe'ye göre TÜBİTAK'ın geliştirdiği Bilge büyük dil modeli 11 Aralık'ta erişime açıldı. Kurumlar ve kişiler ilk etapta beş temel modeli ücretsiz indirip kullanabilecek.",
+      "neden": "Yerli bir modelin kurumların kendi sistemlerinde çalıştırılabilmesi, veri güvenliği tartışmalarında bir seçenek sunabilir.",
+      "kaynak": {
+        "ad": "BBC Türkçe",
+        "url": "https://www.bbc.com/turkce/articles/cmjwjgxwy3j6o?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "etiket": "Güvenlik",
+      "baslik": "Bill Gates: 2027'de yapay zekâ kullanan korsanlar neredeyse her hafta saldırı yapabilir",
+      "metin": "Bloomberg HT'ye göre Gates, gelişmiş yapay zekâ modellerini kullanan bilgisayar korsanlarının 2027'de neredeyse her hafta siber saldırıya yol açacağını öngördü. Güçlü modellerde güvenlik önlemlerinin ve izleme mekanizmalarının önemini vurguladı.",
+      "neden": "Dolandırıcılık ve siber saldırılar gündelik bankacılığı da ilgilendiriyor; güçlü şifre ve iki adımlı doğrulama ilk savunma hattı.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/bill-gates-ten-2027-icin-siber-guvenlik-uyarisi-3797513"
+      }
+    },
+    {
+      "etiket": "Yapay zekâ · Şirketler",
+      "baslik": "OpenAI 2027 halka arzı için yatırımcı ilişkileri ekibini büyütüyor",
+      "metin": "Dünya gazetesine göre OpenAI, 2027'de planladığı halka arz öncesinde yatırımcı ilişkileri için iki yeni iş ilanı yayımladı; pozisyonlar için yıllık 325 bin dolara kadar temel maaş ve hisse bazlı ödeme sunuluyor.",
+      "neden": "Yapay zekâ şirketlerinin borsaya açılması, sektörün büyüklüğünü ve yatırımcı ilgisini gösteren bir işaret olabilir.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/ekonomi/openaidan-halka-arz-hazirligi-yillik-325-bin-dolar-maasla-personel-ariyor-haberi-850690"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Haber iyi görünürse fiyat hemen düşmez",
+      "paragraflar": [
+        "Petrol Cuma günü %6 düştü. İlk bakışta güzel haber gibi duruyor. Ama fiyatın düşmesi için gerekçenin kalıcı olması gerekir.",
+        "Piyasalar barış ihtimalini fiyatladı; ihtimal ile gerçek farklıdır. Hürmüz Boğazı'ndaki deniz trafiği hâlâ yaklaşık %80 azalmış durumda.",
+        "Okur için pratik sonuç şu: akaryakıtın ya da marketin fiyatı bir günde değişmez. Bütçeyi güncel rakamlarla yapmak, haberin yönüne göre değil, gerçek faturalara göre yapmak daha güvenli."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Haftanın tablosu: kim kazandı, kim kaybetti?",
+      "paragraflar": [
+        "Haftalık sonuçlar tek bakışta şöyle: dolar/TL +%0,42, euro/TL -%0,04, gram altın -%0,16, BIST 100 -%1,34. Yani hafta büyük sıçramalar olmadan, borsanın zayıf kaldığı bir hafta oldu.",
+        "ABD'de S&P 500 %3,16, Nasdaq %2,48 düştü. Cuma günü çip hisselerinin toparlanması Nasdaq'ı %1,09 yükseltti ama haftalık kaybı silmedi.",
+        "Önümüzdeki hafta izlenecekler: salı günü Asgari Ücret Tespit Komisyonu'nun ikinci toplantısı ve perşembe günü AMB faiz kararı."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Haftalık tabloya bakıp panik yapmamak",
+      "paragraflar": [
+        "Haftalık kazanç-kayıp tabloları ilgi çeker ama tek haftalık sonuç gelecek haftanın sonucunu garanti etmez. Fon ya da altın gibi bir yatırımın bir haftada %1 düşmesi bütçeyi bozacak bir sonuç değildir.",
+        "Önemli olan, ay sonunda ödenecek sabit giderlerin ayrı tutulması. Birikim yapmak istiyorsanız bunu gelirin düzenli bir payı olarak yapmak, hareketli rakamları kovalamaktan daha sakin bir yoldur.",
+        "Getirinin garantisini vaat eden mesajlara karşı dikkatli olun. Böyle vaatler dolandırıcılık işareti olabilir."
+      ]
+    }
+  ],
+  "karikatur": {
+    "baslik": "Varilden Çaya",
+    "dayanak": "Dayanak: Brent petrol Cuma günü yaklaşık %6 düşüp 84,77 dolara indi; BIST 100 haftayı %1,34 kayıpla kapattı (BBC, AA, CNBC verisi).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Petrol bir günde yüzde 6 düşmüş, Kemal. Bu iş iyi bu iş!"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Varil 84,77 dolara inmiş, barış umudu varmış."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "Borsa ise haftayı yüzde 1,34 düşüşle kapattı."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "sasir",
+            "poz": "eller-havada",
+            "efekt": "sok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Petrol düşmüş, borsa düşmüş, ben neye güleyim?"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Sen yine çayına gül Ahmet Amca."
+          }
+        ]
+      },
+      {
+        "sahne": "market",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "ter"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Petrol düştü ama market etiketi haberi hâlâ almamış."
+          }
+        ],
+        "nesne": "fiyat",
+        "nesneYer": "sag"
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Varilde düşen fiyat, bize gelene kadar yolda yoruluyor."
+          }
+        ],
+        "nesne": "cay",
+        "nesneYer": "orta"
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "gazete",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Petrol yüzde 6 indi, bizim çayın fiyatı yerinde."
+          },
+          {
+            "kim": "kemal",
+            "metin": "Yerinde durur, o varilin peşinden gelmez."
+          }
+        ]
+      }
+    ]
+  },
+  "senaryolar": {
+    "olumlu": [
+      "Orta Doğu'da gerilim gerçekten azalırsa petrol düşük kalabilir; bu akaryakıt, taşıma ve enerji maliyetlerini zamanla rahatlatabilir.",
+      "Rusya-Ukrayna'da geçici ateşkes uygulanırsa enerji ve tahıl piyasalarındaki belirsizlik azalabilir."
+    ],
+    "olumsuz": [
+      "Barış beklentisi bozulursa petrol yeniden yükselebilir; Hürmüz Boğazı'ndaki trafik hâlâ yaklaşık %80 düşük.",
+      "Fed 2027'de yeni faiz artışları yaparsa dolar güçlenebilir; altın, kripto ve gelişen ülke piyasaları baskı altında kalabilir."
+    ],
+    "riskler": "Petrol fiyatı barış beklentisine çok duyarlı olduğu için tek bir haberle yön değiştirebilir. Fed'in faiz sinyalleri ve ABD borsasındaki dalgalanma önümüzdeki hafta da küresel piyasaları etkileyebilir.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Sal 15 Aralık",
+      "olay": "Asgari Ücret Tespit Komisyonu ikinci toplantısı (AA)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Sal 15 Aralık",
+      "olay": "Takasbank'ın güncellediği işlem teminatı risk parametreleri yürürlüğe giriyor; VİOP yatırımcılarının teminat yükümlülüğü değişebilir (CNBC-e)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Per 17 Aralık",
+      "olay": "Avrupa Merkez Bankası faiz kararı; ekonomistler 25 baz puan artış bekliyor (Reuters anketi)",
+      "onem": "yuksek"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Temerrüt",
+      "aciklama": "Borcunu ya da faiz ödemesini zamanında yapamamak demektir. Borçlanma aracı alanlar için paranın geri gelmeme riskini gösterir."
+    },
+    {
+      "terim": "Teminat",
+      "aciklama": "Bir işlem yapılırken olası zararı karşılamak için kenara konan güvence paradır. Takasbank gibi kurumlar bunun hesaplanma kurallarını belirler."
+    },
+    {
+      "terim": "Jeopolitik risk primi",
+      "aciklama": "Savaş ya da gerginlik yüzünden fiyata eklenen fazladan paydır. Gerginlik azalınca bu pay silinir ve fiyat düşebilir."
+    }
+  ],
+  "teyitNotlari": [
+    "BIST 100 10.775,95 (%0,59 düşüş) AA, Dünya ve Ekonomim'de tutarlı; haftalık %1,34 kayıp AA'ya dayanıyor.",
+    "Dolar/TL 51,1107 ve Euro/TL 55,2962 TCMB 11 Aralık bülteninden; ECB referansı dolar için 51,207. Haftalık değişimler AA'dan.",
+    "Gram altın 6.133 TL ons altın ve kurdan hesaplanmış değer; Borsa İstanbul'da standart altın kilogramı 6,16 milyon TL (TRT Haber), yani gramı yaklaşık 6.160 TL. Fark gün içi saat ve saflık farkından gelebilir; kesin gün sonu değeri teyit edilemedi.",
+    "Ons altın, gümüş ve Bitcoin 11 Aralık akşamı (yaklaşık 21.44 TSİ) otomatik çekilen değerler; ons altın ve gümüş tek kaynaktan, Bitcoin CoinGecko'dan (tek kaynak). Ethereum bu sayıya alınmadı.",
+    "Brent petrol 84,77 $ (%6,0 düşüş; haftalık %7,49) CNBC verisine dayanan iki yayında tutarlı; BBC düşüşü ağustostan bu yana en düşük seviye olarak aktarıyor. Gün içi daha yüksek değerler (88-89 $) kapanış değildir.",
+    "S&P 500 7.066,17 (%0,28), Nasdaq 23.587,96 (%1,09), Dow 48.993,88 (%0,31 düşüş) arama sonuçlarındaki en az iki yayında tutarlı. Bu siteler bu oturumda doğrudan açılamadı.",
+    "ABD 10 yıllık tahvil faizi için 11 Aralık kapanışı bulunamadı; bu yüzden piyasalar tablosuna alınmadı.",
+    "Dolar/TL, euro/TL ve S&P 500 satırlarındaki günlük değişim bir önceki gün sayısına göre hesaplandı; Dow'un %0,31 düşüşü yalnızca arama sonucu özetinden alındı.",
+    "Rusya-Ukrayna ateşkesi yalnızca Trump'ın açıklamasına dayanıyor; Kremlin sözcüsünün açıklaması ateşkesin ayrıntısını doğrulamıyor (Peskov üçlü müzakerelerin sürmesini umduğunu söyledi).",
+    "Petrol düşüşünün gerekçesi BBC'de 'ABD ve İsrail'deki gelişmeler' olarak genel geçiyor; ayrıntılı gerekçe doğrudan kaynaktan okunamadı.",
+    "Konut için 2027 uzman görüşü CNBC-e'nin başlığına ve arama özetine dayanıyor; makale doğrudan açılamadı ve yayın tarihi doğrulanamadı. Arsa ve otomobil için yeni kurum tahmini yok; konut verisi ekim, otomobil verisi kasım ayına ait.",
+    "Altın beklentisi Ekonomim'in 11 Aralık haber başlığı ve havuz özetine dayanıyor; kişinin sözleri doğrudan okunamadı, bu yüzden tırnak içinde alıntılanmadı. Haber sitelerine bu oturumda doğrudan bağlanılamadı."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "AA – Borsa günü düşüşle tamamladı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4156052"
+    },
+    {
+      "baslik": "AA – Bu hafta yatırım araçlarının performansı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4156065"
+    },
+    {
+      "baslik": "Dünya – Borsa İstanbul günü düşüşle kapattı",
+      "url": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-dususle-kapatti-haberi-850704"
+    },
+    {
+      "baslik": "Ekonomim – Borsa günü düşüşle tamamladı",
+      "url": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-936866"
+    },
+    {
+      "baslik": "Dünya – Borsa geriledi, dolar yükseldi",
+      "url": "https://www.dunya.com/ekonomi/borsa-geriledi-dolar-yukseldi-haftanin-kazandiran-yatirimlari-belli-oldu-haberi-850709"
+    },
+    {
+      "baslik": "CNBC-e – Haftanın kazandıran ve kaybettiren yatırımları",
+      "url": "https://www.cnbce.com/altin/haftanin-kazandiran-ve-kaybettiren-yatirimlari-belli-oldu-bir-fon-bir-de-dolar-kazandirdi-g43872"
+    },
+    {
+      "baslik": "BBC – Oil price falls to lowest since August",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "EnergyNow – Oil prices plunge on Iran peace hopes",
+      "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+    },
+    {
+      "baslik": "GlobalEye24 – Oil settles about 6% lower on Friday",
+      "url": "https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845"
+    },
+    {
+      "baslik": "Motley Fool – Stock Market Today, Dec. 11",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+    },
+    {
+      "baslik": "CEO Economy – S&P 500 rises 0.28% to 7,066.17",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    },
+    {
+      "baslik": "Ekonomim – Fed/Goolsbee: Faiz artırımlarında geç kalma riski var",
+      "url": "https://www.ekonomim.com/kuresel-ekonomi/fedgoolsbee-faiz-artirimlarinda-gec-kalma-riski-var-haberi-937027"
+    },
+    {
+      "baslik": "Bloomberg HT – Trump: Putin, yılbaşı için geçici ateşkesi kabul etti",
+      "url": "https://www.bloomberght.com/trump-putin-yilbasi-icin-gecici-ateskesi-kabul-etti-3797512"
+    },
+    {
+      "baslik": "CNBC-e – Rusya ve Ukrayna arasında yılbaşı ve Noel ateşkesi",
+      "url": "https://www.cnbce.com/haberler/rusya-ve-ukrayna-arasinda-yilbasi-ve-noel-ateskesi-trump-tarihleri-acikladi-h43867"
+    },
+    {
+      "baslik": "AA – Bakan Yumaklı tarımsal destek ödemesi",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-922-milyon-lira-tarimsal-destek-odemesinin-bugun-yapilacagini-bildirdi/4156050"
+    },
+    {
+      "baslik": "CNBC-e – MKK: 3 şirket borçlanma aracı ödemelerini gerçekleştiremedi",
+      "url": "https://www.cnbce.com/borsa/mkk-duyurdu-3-sirket-borclanma-araci-odemelerini-gerceklestiremedi-ve-temerrude-dustu-h43857"
+    },
+    {
+      "baslik": "Bloomberg HT – Bill Gates'ten 2027 için siber güvenlik uyarısı",
+      "url": "https://www.bloomberght.com/bill-gates-ten-2027-icin-siber-guvenlik-uyarisi-3797513"
+    },
+    {
+      "baslik": "Dünya – OpenAI'dan halka arz hazırlığı",
+      "url": "https://www.dunya.com/ekonomi/openaidan-halka-arz-hazirligi-yillik-325-bin-dolar-maasla-personel-ariyor-haberi-850690"
+    },
+    {
+      "baslik": "BBC Türkçe – TÜBİTAK'ın Bilge modeli",
+      "url": "https://www.bbc.com/turkce/articles/cmjwjgxwy3j6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Ekonomim – 2027 senaryosu: altın için yeni tahmin",
+      "url": "https://www.ekonomim.com/finans/haberler/altin/2027-senaryosu-uzmanlardan-altin-icin-yeni-tahmin-once-baski-sonra-yukselis-beklentisi-haberi-936971"
+    },
+    {
+      "baslik": "CNBC-e – Altın",
+      "url": "https://www.cnbce.com/altin/altinda-ralli-donemi-sona-mi-eriyor-gumuste-farkli-senaryo-g43652"
+    },
+    {
+      "baslik": "Dünya – Konut (ev)",
+      "url": "https://www.dunya.com/ekonomi/ev-fiyatlari-yuzde-211-artti-kiralarda-yukselis-daha-yuksek-haberi-847891"
+    },
+    {
+      "baslik": "CNBC-e – Konut fiyatlarında 2027",
+      "url": "https://www.cnbce.com/gundem/konut-fiyatlarinda-2027-surprizi-uzmanlar-ikiye-ayrildi-g42101"
+    },
+    {
+      "baslik": "TRT Haber – Arsa",
+      "url": "https://www.trthaber.com/haber/ekonomi/toki-61-ildeki-725-arsayi-acik-artirmayla-satisa-sunacak-962220.html"
+    },
+    {
+      "baslik": "Alo Maliye – Otomobil",
+      "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+    },
+    {
+      "baslik": "CNBC-e – Stopaj indirimi senaryosu",
+      "url": "https://www.cnbce.com/haberler/faiz-indiriminden-once-stopaj-indirimi-gelebilir-yuzde-15-senaryosu-h43853"
+    },
+    {
+      "baslik": "Reuters (WKZO aktarımı) – AMB faizi",
+      "url": "https://wkzo.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/"
+    },
+    {
+      "baslik": "Forbes Türkiye – TCMB faizi",
+      "url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"
+    },
+    {
+      "baslik": "Habertürk – Fed faizi",
+      "url": "https://www.haberturk.com/bilgi/foto/fed-faiz-kararini-acikladi-aralik-2026-fed-faiz-karari-ne-oldu-faizler-dustu-mu-sabit-mi-kaldi-3933702"
+    },
+    {
+      "baslik": "TCMB – Gösterge döviz kurları",
+      "url": "https://www.tcmb.gov.tr/kurlar/today.xml"
+    },
+    {
+      "baslik": "CNBC-e – Takasbank teminat kararı",
+      "url": "https://www.cnbce.com/borsa/takasbanktan-kritik-teminat-karari-15-aralikta-devreye-girecek-h43870"
+    },
+    {
+      "baslik": "AA – Asgari Ücret Tespit Komisyonu",
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-15-aralikta-yapacak/4152874"
+    },
+    {
+      "baslik": "Dünya – Hürmüz Boğazı'nda deniz trafiği",
+      "url": "https://www.dunya.com/dunya/hurmuz-bogazinda-deniz-trafigi-yuzde-80-azaldi-haberi-850706"
+    }
+  ]
+}

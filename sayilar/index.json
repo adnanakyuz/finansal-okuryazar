@@ -1,6 +1,12 @@
 {
   "sayilar": [
     {
+      "tarih": "2026-12-12",
+      "tarihMetni": "12 Aralık 2026, Cumartesi",
+      "sayi": 36,
+      "baslik": "Petrol bir günde %6 düştü, borsa haftayı %1,34 kayıpla kapattı"
+    },
+    {
       "tarih": "2026-12-11",
       "tarihMetni": "11 Aralık 2026, Cuma",
       "sayi": 35,
