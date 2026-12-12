@@ -1,5 +1,5 @@
 {
-  "olusturma": "2026-12-11T18:44:55.331Z",
+  "olusturma": "2026-12-12T17:27:45.636Z",
   "not": "Otomatik çekildi. Değişimler bir önceki çalıştırmaya göredir.",
   "kalemler": {
     "tcmb_usd": {
@@ -8,8 +8,8 @@
       "birim": "TL",
       "kaynak": "TCMB gösterge kuru",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": 0.03,
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0,
       "alis": 51.0188,
       "bultenTarihi": "11.12.2026"
     },
@@ -19,8 +19,8 @@
       "birim": "TL",
       "kaynak": "TCMB gösterge kuru",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": -0.41,
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0,
       "alis": 55.1968,
       "bultenTarihi": "11.12.2026"
     },
@@ -30,8 +30,8 @@
       "birim": "TL",
       "kaynak": "TCMB gösterge kuru",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": -0.57,
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0,
       "alis": 65.9611,
       "bultenTarihi": "11.12.2026"
     },
@@ -41,8 +41,8 @@
       "birim": "TL",
       "kaynak": "Avrupa Merkez Bankası (Frankfurter)",
       "url": "https://www.frankfurter.app",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": 0.21,
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0,
       "gun": "2026-12-11"
     },
     "ecb_eurusd": {
@@ -51,60 +51,60 @@
       "birim": "$",
       "kaynak": "Avrupa Merkez Bankası (Frankfurter)",
       "url": "https://www.frankfurter.app",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": -0.32,
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0,
       "gun": "2026-12-11"
     },
     "btc_usd": {
       "ad": "Bitcoin",
-      "deger": 46762,
+      "deger": 47869,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/tr/coins/bitcoin",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": -1.88,
-      "degisim24sYuzde": -1.43,
-      "tl": 2394204
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 2.37,
+      "degisim24sYuzde": 2.57,
+      "tl": 2448624
     },
     "eth_usd": {
       "ad": "Ethereum",
-      "deger": 1445.29,
+      "deger": 1463.87,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/tr/coins/ethereum",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": -1.86,
-      "degisim24sYuzde": -1.27,
-      "tl": 73998
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 1.29,
+      "degisim24sYuzde": 1.78,
+      "tl": 74881
     },
     "ons_altin": {
       "ad": "Ons altın",
-      "deger": 3724.9299,
+      "deger": 3731.4199,
       "birim": "$",
       "kaynak": "gold-api.com",
       "url": "https://gold-api.com",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": -0.07,
-      "kaynakZamani": "2026-12-11T18:44:55Z"
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0.17,
+      "kaynakZamani": "2026-12-12T17:27:27Z"
     },
     "ons_gumus": {
       "ad": "Ons gümüş",
-      "deger": 43.6865,
+      "deger": 43.8455,
       "birim": "$",
       "kaynak": "gold-api.com",
       "url": "https://gold-api.com",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": -1.67,
-      "kaynakZamani": "2026-12-11T18:44:54Z"
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0.36,
+      "kaynakZamani": "2026-12-12T17:27:26Z"
     },
     "gram_altin": {
       "ad": "Gram altın (hesaplanan)",
-      "deger": 6132.5133,
+      "deger": 6143.1981,
       "birim": "TL",
       "kaynak": "Hesap: ons altın × USD/TRY ÷ 31,10",
       "url": "https://gold-api.com",
-      "zaman": "2026-12-11T18:44:55.331Z",
-      "degisimYuzde": 0.14,
+      "zaman": "2026-12-12T17:27:45.636Z",
+      "degisimYuzde": 0.17,
       "hesap": true
     }
   },
