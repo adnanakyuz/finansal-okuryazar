@@ -1,0 +1,662 @@
+{
+  "tarih": "2026-12-15",
+  "tarihMetni": "15 Aralık 2026, Salı",
+  "sayi": 39,
+  "notlar": "Salı sabahı baskısı · BIST 100, kurlar ve ABD endeksleri 14 Aralık Pazartesi kapanışı; altın, gümüş ve Bitcoin 14 Aralık Pazartesi akşamı ölçümü.",
+  "gununOzeti": "Bugün sabah 09.00'da Asgari Ücret Tespit Komisyonu ikinci kez toplanıyor; yeni ücret 31 Aralık'a kadar açıklanmak isteniyor. Dün Wall Street bankaların öncülüğünde yaklaşık %1,2 düştü, altın ve gümüş de geriledi. Perşembe günü Avrupa Merkez Bankası faiz kararını verecek.",
+  "manset": {
+    "ustBaslik": "Asgari ücret",
+    "baslik": "Asgari ücret komisyonu bugün ikinci kez toplanıyor",
+    "spot": "Çalışma ve Sosyal Güvenlik Bakanlığı'ndaki toplantı sabah saat 09.00'da başlayacak. Komisyon 2027'de geçerli olacak yeni ücreti belirleyecek; 2026'da asgari ücret brüt 33.030, net 28.075,50 lira. Karar için hedef tarih 31 Aralık.",
+    "ozet": [
+      "Komisyon bugün ikinci toplantısını yapıyor; kararın 31 Aralık'a kadar açıklanması hedefleniyor (TRT Haber, AA).",
+      "Mevcut asgari ücret brüt 33.030, net 28.075,50 lira; yeni rakam henüz belli değil ve ortada resmî bir teklif yok.",
+      "Dün BIST 100 %1,04 yükselip 10.888 puandan kapandı; ABD borsası ise bankalar yüzünden %1,15 düştü.",
+      "Perşembe günü Avrupa Merkez Bankası faiz kararını açıklayacak; yeni başkan Şubat'ta göreve başlayacak (CNBC-e)."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Dünya borsaları",
+      "baslik": "Wall Street bankaların ağırlığıyla düştü",
+      "spot": "S&P 500 endeksi dün %1,15 düşüp 6.985 puana indi. Sabah gelen yükseliş kayboldu; yüksek faizin ekonomiyi yavaşlatacağı endişesi bankaları aşağı çekti (AP)."
+    },
+    {
+      "ustBaslik": "Altın",
+      "baslik": "Altın 2027'ye zayıf bir yıldan giriyor",
+      "spot": "Dünya Altın Konseyi, olumsuz senaryoda 2027'de ons altında %10-15 ek düşüş olabileceğini, merkez bankası alımlarının ise fiyatı destekleyebileceğini belirtti (CNBC-e, Ekonomim)."
+    },
+    {
+      "ustBaslik": "Şirketler",
+      "baslik": "Üç şirket borç ödemesini yapamadı",
+      "spot": "MKK'nın bildirimine göre BFL Filo Kiralama, Kayatur Filo Kiralama ve Türk Finansman borçlanma araçlarına ilişkin ödemeleri gerekli tutarı aktarmadığı için yapılamadı (CNBC-e)."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "10.888",
+      "degisim": "%1,04",
+      "yon": "up",
+      "neden": "Dün yükselişle kapandı; 4 Aralık'tan bu yana en yüksek kapanış. Sanayi endeksi yükselirken bankacılık endeksi geriledi. (AA, Dünya)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "51,23",
+      "degisim": "%0,23",
+      "yon": "up",
+      "neden": "TCMB'nin 14 Aralık gösterge kuru. Kur yavaş yavaş artıyor; dövizle borcu olanların maliyeti buna göre yükseliyor. (TCMB, ECB referansı 51,23)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,15",
+      "degisim": "%0,27",
+      "yon": "down",
+      "neden": "TCMB'nin 14 Aralık gösterge kuru; perşembe günkü Avrupa Merkez Bankası kararı euroyu etkileyebilir. (TCMB)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "6.030",
+      "degisim": "%1,85",
+      "yon": "down",
+      "neden": "Ons altın ve dolar kurundan hesaplanan akşam değeri; kapalıçarşı ve internet sitelerinde gün sonu 6.069-6.088 lira aralığında görüldü. (gold-api, Mynet, Aposto)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.661 $",
+      "degisim": "%1,89",
+      "yon": "down",
+      "neden": "Pazartesi akşamı geriledi; altın yıl başından beri yaklaşık %14 değer kaybetti ve 2013'ten bu yana en zayıf yılına gidiyor. (gold-api, CNBC-e)"
+    },
+    {
+      "ad": "Brent petrol",
+      "deger": "85,37 $",
+      "degisim": "%0,71",
+      "yon": "up",
+      "neden": "Dün hafif yükselişle kapandı; cuma günü %6 düşüp 84,77 dolara inmişti. Petrol fiyatı akaryakıt maliyetini etkiler. (Aposto, Investing.com)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "46.546 $",
+      "degisim": "%1,96",
+      "yon": "down",
+      "neden": "Pazartesi akşamı geriledi; gece boyunca 45-46 bin dolar bandına kadar indiği aktarıldı. Kripto çok oynak bir piyasadır. (CoinGecko, Finans Gündem)"
+    },
+    {
+      "ad": "S&P 500",
+      "deger": "6.985",
+      "degisim": "%1,15",
+      "yon": "down",
+      "neden": "Dün sabahki yükselişi kaybedip günü düşüşle bitirdi; bankalar ve teknoloji hisseleri etkili oldu. (AP, Yahoo Finance)"
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "23.309",
+      "degisim": "%1,18",
+      "yon": "down",
+      "neden": "Teknoloji ağırlıklı endeks dün %1,18 düştü; ABD'de faizlerin uzun süre yüksek kalacağı endişesi var. (AP, Yahoo Finance)"
+    },
+    {
+      "ad": "ABD 10 yıllık",
+      "deger": "%4,85",
+      "degisim": "0,03 puan",
+      "yon": "down",
+      "neden": "Bu, ABD hükümetinin 10 yıl için borçlanma faizidir. Dün %4,88'den %4,85'e indi, ayın başındaki %5,08'in altında. (AP, Investing.com)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "41,97 $",
+      "degisim": "%4,29",
+      "yon": "down",
+      "neden": "Pazartesi akşamı sert geriledi; gümüş altından da oynaktır. (gold-api, tek kaynak)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "10 Aralık'ta sabit tutuldu; bir sonraki toplantı yeni yılda.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. Kredi ve mevduat faizlerinin yönünü etkiler."
+    },
+    {
+      "kurum": "Fed (ABD Merkez Bankası)",
+      "mevcut": "%4,00-4,25",
+      "beklenti": "Yabancı kurumların çoğu 2027'de yeni faiz artırımı bekliyor; yüksek faiz endişesi dün bankaları aşağı çekti.",
+      "not": "ABD'de faiz yükselirse dolar güçlenebilir; altın ve kripto gibi faiz getirmeyen varlıklar baskı altında kalabilir."
+    },
+    {
+      "kurum": "Avrupa Merkez Bankası (AMB)",
+      "mevcut": "%2,50 (mevduat faizi)",
+      "beklenti": "17 Aralık Perşembe günü 25 baz puan artışla %2,75 bekleniyor (Reuters anketi).",
+      "not": "AMB'nin yeni başkanı Pablo Hernández de Cos, 8 Şubat 2027'de Christine Lagarde'dan görevi devralacak."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Altın",
+      "yon": "belirsiz",
+      "vade": "2027",
+      "ozet": "Dünya Altın Konseyi'ne göre merkez bankası alımları ve yatırım fonu girişleri fiyatı destekleyebilir; ama olumsuz senaryoda ons altın %10-15 daha düşebilir.",
+      "neden": "ABD'de faiz artar ve dolar güçlenirse altın üzerindeki satış baskısı artabilir. Orta Doğu'daki çatışmalar enerji fiyatlarını ve enflasyonu yükseltirse faiz daha uzun süre yüksek kalabilir. Altın bu yıl %14 değer kaybetti.",
+      "kimDiyor": "Dünya Altın Konseyi (CNBC-e, Ekonomim). Görüşler tek yönde değil: bazı uzmanlar düşüşü uzun vade için fırsat olarak görürken, kurum olumsuz senaryo riskine dikkat çekiyor.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/altin/altinda-2027-senaryolari-dunya-altin-konseyinden-yatirimciya-yuzde-15-uyarisi-g44011"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar / 2027",
+      "ozet": "Konut fiyatları ekimde yıllık %21,1 arttı, enflasyonun gerisinde kaldı; yeni bir kurum tahmini yok.",
+      "neden": "Konut kredisi faizi yüksek kaldıkça ev almak zorlaşıyor. Faizler düşerse talep canlanabilir ve fiyatlar yükselebilir; TCMB faizi %36'da sabit tuttu.",
+      "kimDiyor": "Açıklanmış bir kurum fiyat tahmini yok; yön son verilere dayanıyor (TCMB Konut Fiyat Endeksi, ekim verisi, Dünya).",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/ekonomi/ev-fiyatlari-yuzde-211-artti-kiralarda-yukselis-daha-yuksek-haberi-847891"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için yeni bir kurum tahmini ya da güncel fiyat verisi bulunamadı.",
+      "neden": "Bakanlık imar affı geleceği iddialarının gerçeği yansıtmadığını açıkladı; imar düzenlemesi beklentisi arsa piyasasında karar verenleri etkileyebilir.",
+      "kimDiyor": "Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor (TRT Haber, 12 Aralık).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/bakanliktan-imar-affi-iddialarina-yalanlama-966365.html"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Aralık ve 2027",
+      "ozet": "Kasımda otomobil satışları yıllık yaklaşık %29 azaldı; bir marka yöneticisi mevcut lansman fiyatlarının uzun süre korunamayabileceğini söyledi.",
+      "neden": "Taşıt kredisi pahalı kaldıkça talep zayıf kalabilir. Yıl sonu kampanyaları ve yeni model fiyatları, tabloyu değiştirebilir.",
+      "kimDiyor": "Açıklanmış genel bir kurum fiyat tahmini yok. ODMD verisine göre kasımda satışlar 73.905'e geriledi (Alo Maliye); bir marka direktörü bazı modellerde fiyatların değişebileceğini söyledi (Ekonomim).",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/sektorler/otomotiv/otomobilde-mevcut-fiyatlar-degisebilir-daha-uygun-modeller-yolda-haberi-937497"
+      }
+    },
+    {
+      "konu": "Asgari ücret",
+      "yon": "yukari",
+      "vade": "1 Ocak 2027",
+      "ozet": "Komisyon bugün ikinci kez toplanıyor; resmî bir rakam henüz yok. 2026 asgari ücreti %27 artışla brüt 33.030 lira olmuştu.",
+      "neden": "Yeni asgari ücret kira, maaş pazarlığı ve vergi dilimlerini de etkiler. Karar komisyonda belli olacak.",
+      "kimDiyor": "Açıklanmış resmî bir tahmin yok; ücretin bir önceki yıla göre artması bekleniyor, oran konusunda farklı görüşler dolaşıyor (TRT Haber, AA).",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-yarin-966532.html"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Asgari ücret",
+    "baslik": "Asgari ücret masası bugün yeniden kuruluyor: ne bekleniyor, cebinize ne olur?",
+    "spot": "Komisyonun ikinci toplantısı bugün. Rakam henüz belli değil; ama sürecin nasıl işlediğini bilmek, haberleri doğru okumanıza yardım eder.",
+    "paragraflar": [
+      "Asgari Ücret Tespit Komisyonu, 2027'de geçerli olacak ücreti belirlemek için bugün sabah 09.00'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda ikinci kez toplanıyor (TRT Haber, CNBC-e, AA). Hedef, yeni ücretin en geç 31 Aralık'a kadar açıklanması.",
+      "Şu anda geçerli olan 2026 asgari ücreti brüt 33.030, net 28.075,50 lira. Brüt, vergi ve kesintiler düşülmeden önceki rakamdır; net ise işçinin eline geçen paradır. Ücret geçen yıl %27 artmıştı (AA).",
+      "Komisyonda hükümet, işçi ve işveren temsilcileri bulunuyor. Geçen yıl ücret hükümet ve işveren temsilcilerinin oylarıyla belirlenmişti. Bu yıl da toplantıların birkaç tur sürmesi bekleniyor.",
+      "Rakam açıklanmadan dolaşan yüzdeler yalnızca tahmindir. Bir örnek vermek gerekirse, net ücrette her %10'luk artış yaklaşık 2.808 lira ek gelir demek. Bu bir hesap örneğidir, tahmin ya da açıklama değildir.",
+      "Asgari ücret yalnızca asgari ücretlileri ilgilendirmez. Kira artışı pazarlıklarını, bazı maaş görüşmelerini ve fiyat beklentilerini de etkiler. Bu yüzden her yıl kararın etkisi, işletmelerin maliyetinden market fiyatlarına kadar geniş bir alanda konuşulur."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Brüt ve net ücret",
+        "metin": "Brüt ücret, işverenin hesapladığı toplam ücrettir. Net ücret ise sigorta primi ve vergi gibi kesintilerden sonra çalışanın eline geçen paradır."
+      },
+      {
+        "baslik": "Bu ne demek? Tespit komisyonu",
+        "metin": "Asgari ücreti her yıl belirleyen kuruldur. Hükümet, işçi ve işveren tarafları masaya oturur. Karar çoğunlukla oylamayla verilir."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Ücret",
+      "baslik": "Asgari ücret komisyonu bugün 09.00'da ikinci kez toplanıyor",
+      "metin": "Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapılacak toplantı, 2027 yılı asgari ücretini belirleme sürecinin ikinci adımı. Yeni ücretin 31 Aralık'a kadar açıklanması hedefleniyor.",
+      "etki": "Yeni ücret kira, maaş pazarlığı ve vergi dilimlerini etkiler; rakam çıkana kadar dolaşan yüzdeler tahmin sayılmalı.",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-yarin-966532.html"
+      }
+    },
+    {
+      "etiket": "Dünya · Borsa",
+      "baslik": "Wall Street bankalar yüzünden sabah yükselişini kaybedip düştü",
+      "metin": "S&P 500 dün %1,15, Nasdaq %1,18, Dow Jones %1,01 geriledi. Bankacılık hisseleri yüksek faizin ekonomiyi yavaşlatabileceği endişesiyle satıldı; ABD 10 yıllık tahvil faizi %4,85'e indi.",
+      "etki": "ABD'de faiz endişesi sürerse dolar ve küresel borsalar dalgalanabilir; Türkiye'de borsa ve kur da bundan etkilenebilir.",
+      "kaynak": {
+        "ad": "AP (Local10)",
+        "url": "https://www.local10.com/business/2026/12/14/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/"
+      }
+    },
+    {
+      "etiket": "Dünya · Faiz",
+      "baslik": "Avrupa Merkez Bankası'nın yeni başkanı belli oldu",
+      "metin": "AMB Yönetim Konseyi, BIS Genel Müdürü Pablo Hernández de Cos'un başkanlığa atanmasına itiraz etmedi. De Cos'un 8 Şubat 2027'de Christine Lagarde'dan görevi devralması bekleniyor.",
+      "etki": "Euro bölgesinin faiz politikasını belirleyen kurumun yönetimi değişiyor; euro geliri ya da borcu olanlar için karar takvimi önemli.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/haberler/ecbde-yeni-baskan-belli-oldu-8-subatta-goreve-baslayacak-h44012"
+      }
+    },
+    {
+      "etiket": "Türkiye · Şirketler",
+      "baslik": "MKK: Üç şirket borçlanma araçlarının ödemesini yapamadı",
+      "metin": "MKK'nın KAP'a bildirimine göre BFL Filo Kiralama, Kayatur Filo Kiralama ve Türk Finansman'ın borçlanma araçlarına ilişkin ödeme işlemleri, şirketler gerekli tutarı aktarmadığı için gerçekleştirilemedi.",
+      "etki": "Şirket borcu satın alan yatırımcılar için ödeme takvimi ve şirket haberleri önem taşır; ayrıntılar KAP açıklamalarından izlenebilir.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/borsa/mkk-duyurdu-uc-sirket-borc-odemelerini-gerceklestiremedi-ve-temerrude-dustu-h44009"
+      }
+    },
+    {
+      "etiket": "Türkiye · Fiyatlar",
+      "baslik": "JTI sigaralarına zam geldi: en ucuz sigara 120 TL",
+      "metin": "Philip Morris'in ardından JTI grubuna ait sigaralara da 15 Aralık'tan geçerli zam geldi. Yeni fiyat aralığı 120 ile 135 lira arasında.",
+      "etki": "Sigara kullananlar için aylık gider artıyor; bütçesini yapanlar yeni fiyat listesini kontrol edebilir.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/ekonomi/jti-sigara-grubuna-yeni-zam-en-dusuk-fiyat-120-tl-en-yuksek-fiyat-135-tl-oldu-haberi-850980"
+      }
+    },
+    {
+      "etiket": "Dünya · Petrol",
+      "baslik": "G20'de Trump: ABD petrolü Çin'de rafine edilebilir",
+      "metin": "ABD'nin Miami'de ev sahipliği yaptığı G20 Liderler Zirvesi'nde konuşan Trump, ABD petrolünün rafine edilmek üzere Çin'e gönderilmesi konusunda Pekin'le anlaşma yapmayı hedeflediklerini söyledi. Ekonomim'e göre konuşmasının büyük bölümünü İran'la süren çatışmalara ayırdı.",
+      "etki": "Petrol ticaretindeki anlaşmalar ve gerilim haberleri Brent fiyatını, dolayısıyla akaryakıt fiyatlarını etkileyebilir.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/dunya/trump-g20de-duyurdu-abd-petrolu-cinde-rafine-edilebilir-haberi-850982"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Kripto · Güvenlik",
+      "baslik": "Kripto saldırılarında 2026'da rekor: yaklaşık 9 milyar dolar çalındı",
+      "metin": "TRM Labs raporuna göre kripto piyasasına yönelik saldırılarda çalınan varlıkların değeri yıllık %210 artışla yaklaşık 9 milyar dolara ulaştı. Ekim'deki 6,36 milyar dolarlık Binance saldırısı toplamın yaklaşık %70'ini oluşturdu.",
+      "neden": "Kriptoda parayı kaybederseniz geri almak çoğu zaman mümkün değil; hesap güvenliği ve iki adımlı doğrulama önem kazanıyor.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/kripto-saldirilarinda-9-milyar-dolarlik-rekor-kayip-3797670"
+      }
+    },
+    {
+      "etiket": "Teknoloji · Kesinti",
+      "baslik": "Meta'daki erişim sorunu siber saldırı değil, teknik arıza çıktı",
+      "metin": "Meta, Instagram, Facebook, WhatsApp ve Muse'da yaşanan erişim sorunlarının dahili bir sistemdeki teknik aksaklıktan kaynaklandığını ve giderildiğini açıkladı.",
+      "neden": "Sosyal medya ve mesajlaşma uygulamaları esnafın müşteriyle iletişiminde de kullanılıyor; kesintiler küçük işletmeleri de etkileyebilir.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/meta-hizmetlerindeki-kesintinin-nedeni-belli-oldu-haberi-850962"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Rakam çıkmadan önce yüzdelerle plan yapmak",
+      "paragraflar": [
+        "Asgari ücret komisyonu bugün ikinci kez toplanıyor. Rakam belli olana kadar ortada dolaşan her yüzde bir tahmindir.",
+        "Böyle günlerde en sağlıklı alışkanlık, sabit giderlerinizi bilmek ve yeni yıl bütçesini rakam açıklanınca yapmaktır. Tahmine göre kurulan plan, rakam çıkınca bozulabilir.",
+        "Haberi izlerken de kaynağa bakın: komisyonun açıkladığı karar resmîdir, gerisi yorumdur."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Dünkü düşüşün ortak noktası: faiz",
+      "paragraflar": [
+        "Wall Street dün bankaların ağırlığıyla %1,2 civarında düştü. Neden olarak yüksek faizin ekonomiyi yavaşlatabileceği endişesi gösterildi.",
+        "Aynı gün ons altın ve gümüş de geriledi. Altın yıl başından beri %14 değer kaybetti; faiz yükseldikçe faiz getirisi olmayan altın baskı görebiliyor.",
+        "Bu haftanın ana takvimi: bugün asgari ücret toplantısı, perşembe AMB faiz kararı. Bunlar olasılıklardır, kesin sonuç değildir."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Zam haberi geldiğinde bütçeyi nasıl okumalı?",
+      "paragraflar": [
+        "Sigara gibi ürünlerde zam haberi çıkınca insanlar ilk önce fiyat listesine bakar. Ama asıl soru, aylık harcamanın ne kadarının bu kalemde gittiğidir.",
+        "Bir ay boyunca harcamalarınızı yazın; zamdan sonra o satırın ne kadar büyüdüğünü görürsünüz. Bu, tahminden daha güvenilir bir ölçüdür.",
+        "Kimsenin 'garanti getiri' ya da 'son gün' vaadine para göndermeyin; bu çoğu zaman dolandırıcılık işaretidir."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "Komisyon net bir takvim açıklarsa yılbaşı bütçe planı yapmak kolaylaşabilir.",
+      "ABD'de faiz endişesi yatışırsa borsalar toparlanabilir ve altın üzerindeki baskı azalabilir."
+    ],
+    "olumsuz": [
+      "Faiz artırımı beklentisi güçlenirse dolar güçlenebilir; gelişen ülke piyasaları baskı görebilir.",
+      "Fiyat artışları asgari ücret kararından önce sürerse okurun alım gücü baskı altında kalabilir."
+    ],
+    "riskler": "Karar haftasında piyasalar haber başlıklarına çok duyarlıdır; Orta Doğu'daki gerilim ve ABD faiz beklentileri hızla değişebilir.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Sal 15 Aralık",
+      "olay": "Asgari Ücret Tespit Komisyonu ikinci toplantısı, saat 09.00 (TRT Haber, AA)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Per 17 Aralık",
+      "olay": "Avrupa Merkez Bankası faiz kararı; 25 baz puan artış bekleniyor (Reuters anketi)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Çar 31 Aralık",
+      "olay": "Yeni asgari ücretin bu tarihe kadar açıklanması hedefleniyor (TRT Haber)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Pzt 8 Şubat 2027",
+      "olay": "Pablo Hernández de Cos'un AMB başkanlığına başlaması bekleniyor (CNBC-e)",
+      "onem": "orta"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Brüt ve net ücret",
+      "aciklama": "Brüt ücret kesintiler düşülmeden önceki toplam ücrettir. Net ücret ise vergi ve sigorta primi gibi kesintilerden sonra çalışanın eline geçen paradır."
+    },
+    {
+      "terim": "Ons altın",
+      "aciklama": "Dünya piyasasında altının fiyatı 'ons' denen ağırlık birimi (yaklaşık 31 gram) üzerinden dolarla belirlenir. Türkiye'deki gram altın bu fiyata ve dolar kuruna bakılarak hesaplanır."
+    },
+    {
+      "terim": "Kripto borsası",
+      "aciklama": "Bitcoin gibi dijital paraların alınıp satıldığı internet platformudur. Borsa saldırıya uğrarsa orada tutulan paralar çalınabilir."
+    }
+  ],
+  "karikatur": {
+    "baslik": "Komisyon Bekliyor",
+    "dayanak": "Dayanak: Asgari ücret komisyonu bugün ikinci kez toplanırken JTI grubu sigaralara 15 Aralık'tan geçerli zam yaptı (TRT Haber, Dünya).",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Asgari ücret komisyonu bugün ikinci kez toplanıyormuş, Kemal."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Hayırlı olsun. Bu arada sigaraya yine zam gelmiş."
+          },
+          {
+            "kim": "zeynep",
+            "metin": "En ucuzu 120 lira olmuş. Resmen bilet fiyatı."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "sasir",
+            "poz": "eller-havada",
+            "efekt": "sok"
+          }
+        ],
+        "nesne": "fiyat",
+        "nesneYer": "sag",
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Zam bir günde çıktı, komisyon ikinci toplantıda mı?"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "normal",
+            "efekt": "ter"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Fiyat etiketi çabuk karar verir, komisyon oy sayar."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "Haklısın. Etikete itiraz bile edemiyoruz."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "normal",
+            "poz": "telefon",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "nesne": "cay",
+        "nesneYer": "orta",
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Rakam 31 Aralık'a kadar belli olacakmış."
+          },
+          {
+            "kim": "kemal",
+            "metin": "Güzel, çayı o zamana kadar sabit tutarım."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "gazete",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Zam hızlı, komisyon yavaş. Ne tuhaf denge."
+          },
+          {
+            "kim": "kemal",
+            "metin": "Denge dediğin buysa terazi bozulmuş Ahmet Amca."
+          }
+        ]
+      }
+    ]
+  },
+  "teyitNotlari": [
+    "Bu sayı salı sabahı (İstanbul 07.00) hazırlandı; veri/rakamlar.json 14 Aralık 18.02 UTC'de çekilmişti, TCMB bu çekimde alınamadı (fetch failed) ve bugünün otomatik çekimi henüz yoktu.",
+    "BIST 100 10.888,30 (%1,04 artış) AA ve Dünya haberleriyle, ayrıca arama sonuçlarında CNBC-e ve Paraborsa ile teyit edildi.",
+    "Dolar/TL 51,23 ve Euro/TL 55,15: TCMB'nin 14 Aralık 15.30 gösterge kuru (51,2305 ve 55,1522); ikinci kaynak olarak ECB referansı (51,23) ve basın haberleri. Bazı sitelerde farklı (51,11-51,24) değerler var. Değişim, 11 Aralık TCMB değerine göre hesaplandı.",
+    "Ons altın 3.661 $, gümüş 41,97 $ ve gram altın 6.030 TL pazartesi akşamı (18.02 UTC) gold-api ölçümüdür; gümüş tek kaynak. Aposto gün sonu için ons 3.697 $, gram 6.088 TL, Mynet 6.069 TL gösterdi; fark ölçüm saatinden kaynaklanıyor. Gram altın hesaplanmış değerdir.",
+    "Brent 85,37 $ (%0,71 artış) Aposto ve Investing.com sayfalarına dayanıyor; AA gün içi 85,64 $ verdi. Resmî kapanış bu oturumda bir üçüncü kaynakla doğrulanamadı.",
+    "S&P 500 6.984,58, Nasdaq 23.308,75 ve Dow 48.499,55 Yahoo Finance tablosu ve AP haberiyle teyit edildi; AP'ye göre düşüşler %1,2, %1,2 ve %1,0.",
+    "ABD 10 yıllık faiz: AP %4,85 verdi; Investing.com 4,894 ve Doviz.com 4,843 gösterdi. Haber değerinde AP kullanıldı, 5 baz puana kadar fark var.",
+    "Bitcoin 46.546 $ (CoinGecko, pazartesi akşamı); Finans Gündem 46.428, KuCoin raporu ise gece 45.281 $ gösterdi. Piyasa 24 saat açık olduğu için rakam bu sabah daha düşük olabilir.",
+    "Fed faizi (%4,00-4,25) ve TCMB'nin %36 politika faizi 14 Aralık sayısındaki teyitten alındı; bu oturumda yeniden doğrulanmadı. Tek bir kaynak Fed'in faizi 25 baz puan artırdığını yazıyor, bu teyit edilemedi.",
+    "Asgari ücret 2026 rakamı (brüt 33.030, net 28.075,50, artış %27) arama özetlerine dayanıyor; AA, Habertürk ve TRT haber sayfaları doğrudan açılamadı. %10'luk artış örneği bir hesap örneğidir.",
+    "Komisyonun toplam toplantı sayısı ve saati: bakanlık duyurusuna göre 09.00; bir yerel haberde 10.30 yazıyordu, doğrulanamadı.",
+    "Dünya Altın Konseyi haberi CNBC-e ve Ekonomim özetlerine dayanıyor; sayfalar doğrudan okunamadı. 'Yılın en kötü yılı' ve %14 kayıp CNBC-e özetindendir.",
+    "Konut, arsa ve otomobil için yeni kurum tahmini bulunamadı; konut verisi ekim, otomobil verisi kasım ayına ait.",
+    "Kaynak sayfalarına (CNBC-e, Ekonomim, Dünya vb.) bu ortamdan doğrudan bağlanılamadı; haber içerikleri veri/haberler.json başlık ve özetlerine dayanıyor."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "AA – Asgari Ücret Tespit Komisyonu ikinci toplantısını 15 Aralık'ta yapacak",
+      "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-15-aralikta-yapacak/4152874"
+    },
+    {
+      "baslik": "TRT Haber – Asgari ücret maratonunda ikinci toplantı yarın",
+      "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-yarin-966532.html"
+    },
+    {
+      "baslik": "CNBC-e – Asgari ücret maratonunda kritik toplantı yarın yapılacak",
+      "url": "https://www.cnbce.com/haberler/bakanlik-duyurdu-asgari-ucret-maratonunda-kritik-toplanti-yarin-yapilacak-h44016"
+    },
+    {
+      "baslik": "AA – Borsa günü yükselişle tamamladı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4158562"
+    },
+    {
+      "baslik": "Dünya – Borsa İstanbul günü yükselişle tamamladı",
+      "url": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-850967"
+    },
+    {
+      "baslik": "AP (Local10) – Wall Street wobbles as bank stocks fall and tech stocks swing",
+      "url": "https://www.local10.com/business/2026/12/14/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/"
+    },
+    {
+      "baslik": "Ekonomim – AMB'de yeni başkan belli oldu",
+      "url": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-merkez-bankasinda-yeni-baskan-belli-oldu-lagerde-yerine-hernandez-de-cos-haberi-937500"
+    },
+    {
+      "baslik": "CNBC-e – ECB'de yeni başkan belli oldu: 8 Şubat'ta göreve başlayacak",
+      "url": "https://www.cnbce.com/haberler/ecbde-yeni-baskan-belli-oldu-8-subatta-goreve-baslayacak-h44012"
+    },
+    {
+      "baslik": "CNBC-e – MKK duyurdu: Üç şirket borç ödemelerini gerçekleştiremedi",
+      "url": "https://www.cnbce.com/borsa/mkk-duyurdu-uc-sirket-borc-odemelerini-gerceklestiremedi-ve-temerrude-dustu-h44009"
+    },
+    {
+      "baslik": "Dünya – JTI sigara grubuna yeni zam",
+      "url": "https://www.dunya.com/ekonomi/jti-sigara-grubuna-yeni-zam-en-dusuk-fiyat-120-tl-en-yuksek-fiyat-135-tl-oldu-haberi-850980"
+    },
+    {
+      "baslik": "Ekonomim – Bir sigara grubuna daha zam geldi",
+      "url": "https://www.ekonomim.com/gundem/bir-sigara-grubuna-daha-zam-geldi-en-ucuz-sigara-120-tl-oldu-haberi-937508"
+    },
+    {
+      "baslik": "CNBC-e – Altında 2027 senaryoları: Dünya Altın Konseyi",
+      "url": "https://www.cnbce.com/altin/altinda-2027-senaryolari-dunya-altin-konseyinden-yatirimciya-yuzde-15-uyarisi-g44011"
+    },
+    {
+      "baslik": "Ekonomim – Dünya Altın Konseyi'nden 2027 altın tahmini",
+      "url": "https://www.ekonomim.com/ekonomi/dunya-altin-konseyinden-2027-altin-tahmini-yeni-dusus-kapida-mi-haberi-937489"
+    },
+    {
+      "baslik": "CNBC-e – Altın 13 yılın en kötü yılına hazırlanıyor",
+      "url": "https://www.cnbce.com/altin/altin-13-yilin-en-kotu-yilina-hazirlaniyor-dusus-alim-firsati-mi-g44006"
+    },
+    {
+      "baslik": "Dünya – Trump G20'de duyurdu: ABD petrolü Çin'de rafine edilebilir",
+      "url": "https://www.dunya.com/dunya/trump-g20de-duyurdu-abd-petrolu-cinde-rafine-edilebilir-haberi-850982"
+    },
+    {
+      "baslik": "Ekonomim – Trump G20'nin açılışını yaptı",
+      "url": "https://www.ekonomim.com/dunya/trump-g20nin-acilisini-yapti-iranin-nukleer-silaha-sahip-olmasi-mumkun-degil-haberi-937502"
+    },
+    {
+      "baslik": "AA – Kripto piyasasına yönelik saldırılarda rekor",
+      "url": "https://www.aa.com.tr/tr/ekonomi/kripto-piyasasina-yonelik-saldirilarda-2026da-yaklasik-9-milyar-dolar-kayipla-rekor-kirildi/4158612"
+    },
+    {
+      "baslik": "Bloomberg HT – Kripto saldırılarında 9 milyar dolarlık rekor kayıp",
+      "url": "https://www.bloomberght.com/kripto-saldirilarinda-9-milyar-dolarlik-rekor-kayip-3797670"
+    },
+    {
+      "baslik": "Bloomberg HT – Meta'dan kesinti açıklaması: Siber saldırı değil",
+      "url": "https://www.bloomberght.com/meta-dan-kesinti-aciklamasi-siber-saldiri-degil-3797641"
+    },
+    {
+      "baslik": "Dünya – Meta hizmetlerindeki kesintinin nedeni belli oldu",
+      "url": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/meta-hizmetlerindeki-kesintinin-nedeni-belli-oldu-haberi-850962"
+    },
+    {
+      "baslik": "Dünya – Ev fiyatları yüzde 21,1 arttı",
+      "url": "https://www.dunya.com/ekonomi/ev-fiyatlari-yuzde-211-artti-kiralarda-yukselis-daha-yuksek-haberi-847891"
+    },
+    {
+      "baslik": "TRT Haber – Bakanlıktan imar affı iddialarına yalanlama",
+      "url": "https://www.trthaber.com/haber/ekonomi/bakanliktan-imar-affi-iddialarina-yalanlama-966365.html"
+    },
+    {
+      "baslik": "Ekonomim – Otomobilde mevcut fiyatlar değişebilir",
+      "url": "https://www.ekonomim.com/sektorler/otomotiv/otomobilde-mevcut-fiyatlar-degisebilir-daha-uygun-modeller-yolda-haberi-937497"
+    },
+    {
+      "baslik": "Alo Maliye – Otomobil satışları kasımda yüzde 29,3 düştü",
+      "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+    },
+    {
+      "baslik": "Forbes Türkiye – Brent petrol 14 Aralık 2026",
+      "url": "https://www.forbes.com.tr/ekonomi/brent-petrol-4-ayin-dibinden-tepki-vererek-85-64-dolara-yukseldi-14-aralik-2026-brent-petrol-varil-fiyati"
+    }
+  ]
+}
