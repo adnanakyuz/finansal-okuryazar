@@ -1,0 +1,684 @@
+{
+  "tarih": "2026-12-16",
+  "tarihMetni": "16 Aralık 2026, Çarşamba",
+  "sayi": 40,
+  "notlar": "Çarşamba sabahı baskısı · BIST 100 ve ABD endeksleri 15 Aralık Salı kapanışı; kurlar TCMB'nin 15 Aralık gösterge kuru; altın, gümüş ve Bitcoin 15 Aralık gece ölçümü (22.16 UTC).",
+  "gununOzeti": "Merkez Bankası, kredi büyümesine bağlı zorunlu karşılık uygulamasını 28 Ocak 2028'e kadar uzattı. Benzin ve motorinde ÖTV tutarları yeniden belirlendi; haberlere göre pompa fiyatı artmayacak. Wall Street dün sert düştü, Dow endeksi yılbaşından bu yana kazancını sildi; perşembe günü Avrupa Merkez Bankası'nın faiz kararı var.",
+  "manset": {
+    "ustBaslik": "Merkez Bankası",
+    "baslik": "Merkez Bankası kredi sınırlamasını 2028'e kadar uzattı",
+    "spot": "TCMB, kredi büyümesi ve kredili mevduat hesabı (KMH) limitlerindeki artışa bağlı zorunlu karşılık uygulamasının süresini 31 Aralık 2026'dan 28 Ocak 2028'e uzattı. Yani bankaların kredi musluğunu fazla açmasını sınırlayan kural en az bir yıl daha sürecek.",
+    "ozet": [
+      "Süre 31 Aralık 2026'dan 28 Ocak 2028'e uzatıldı (Bloomberg HT).",
+      "Dünya'ya göre kredi büyümesinde yüzde 0,5, KMH limitlerinde yüzde 1'i aşan artışlar için zorunlu karşılık bloke edilmesi sürecek.",
+      "Cebine etkisi: kredi kullanmak ya da kart limitini yükseltmek kolaylaşmayabilir."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Dünya",
+      "baslik": "Wall Street sert düştü, Dow yılbaşından bu yana kazancını sildi",
+      "spot": "S&P 500 dün yaklaşık %1,3, Dow Jones yaklaşık %1,6, Nasdaq yaklaşık %0,9 geriledi. Teknoloji hisseleri, yapay zekâ kârlarına dair kaygı ve faiz endişesi baskı yarattı."
+    },
+    {
+      "ustBaslik": "Akaryakıt",
+      "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi",
+      "spot": "Resmî Gazete'deki karara göre motorinde ÖTV 16,0166, 95 oktan benzinde 16,2777 lira oldu. AA ve TRT Haber'e göre pompa fiyatı artmayacak şekilde ayarlandı."
+    },
+    {
+      "ustBaslik": "Asgari ücret",
+      "baslik": "Komisyonun ikinci toplantısı sona erdi, rakam henüz yok",
+      "spot": "Asgari Ücret Tespit Komisyonu'nun ikinci toplantısı dün bitti. Yeni ücret açıklanmadı; hedef 31 Aralık'a kadar karar verilmesi."
+    }
+  ],
+  "piyasalar": [
+    {
+      "ad": "BIST 100",
+      "deger": "10.896",
+      "degisim": "%0,08",
+      "yon": "up",
+      "neden": "Dün hafif yükselişle kapandı; gün içinde 11.000'i denedi ama kapanışta geçemedi. Bankacılık endeksi %0,97 düştü. (AA, Dünya)"
+    },
+    {
+      "ad": "Dolar/TL",
+      "deger": "51,26",
+      "degisim": "%0,05",
+      "yon": "up",
+      "neden": "TCMB'nin 15 Aralık gösterge kuru 51,2554. Kur yavaş yavaş artıyor; dövizle borcu olanların maliyeti buna göre yükselir. (TCMB, ECB referansı 51,25)"
+    },
+    {
+      "ad": "Euro/TL",
+      "deger": "55,03",
+      "degisim": "%0,22",
+      "yon": "down",
+      "neden": "TCMB'nin 15 Aralık gösterge kuru 55,029; bir önceki güne göre hafif geriledi. Perşembe günkü Avrupa Merkez Bankası kararı euroyu etkileyebilir. (TCMB)"
+    },
+    {
+      "ad": "Gram altın",
+      "deger": "6.102",
+      "degisim": "%1,20",
+      "yon": "up",
+      "neden": "Ons altın ve dolar kurundan hesaplanan değer; internet sitelerinde dün gün sonu 6.118 lira görüldü. Gram altın, kuyumcudaki fiyatın ham halidir. (gold-api, Aposto)"
+    },
+    {
+      "ad": "Ons altın",
+      "deger": "3.703 $",
+      "degisim": "%1,17",
+      "yon": "up",
+      "neden": "Salı gecesi yükseldi; petroldeki gerilemenin enflasyon baskısını azaltabileceği beklentisi etkili oldu (Bloomberg HT). Aralık gün sonu ons 3.695 $ civarında da görüldü. (gold-api, Eurasia Business News)"
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "45.151 $",
+      "degisim": "%2,46",
+      "yon": "down",
+      "neden": "Son 24 saatte geriledi; AA, yeni faiz artışı beklentisi ve kripto güvenliği endişelerini neden gösterdi. Kripto çok oynak bir piyasadır. (CoinGecko, AA)"
+    },
+    {
+      "ad": "S&P 500",
+      "deger": "6.893",
+      "degisim": "%1,30",
+      "yon": "down",
+      "neden": "ABD'nin geniş borsa endeksi dün sabah yükselişle açıldı, günü düşüşle kapattı; teknoloji hisseleri ve faiz kaygısı etkili. (AP/CT Post, Eurasia Business News)"
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "23.106",
+      "degisim": "%0,87",
+      "yon": "down",
+      "neden": "Teknoloji ağırlıklı endeks dün geriledi; yapay zekâ yatırımlarının kâra dönüşüp dönüşmeyeceği sorusu hisseleri yoruyor. (AP/CT Post, Eurasia Business News)"
+    },
+    {
+      "ad": "Gümüş",
+      "deger": "42,90 $",
+      "degisim": "%2,24",
+      "yon": "up",
+      "neden": "Salı gecesi yükseldi; gümüş altından da oynaktır. (gold-api, tek kaynak)"
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "TCMB politika faizi",
+      "mevcut": "%36",
+      "beklenti": "10 Aralık'ta sabit tutuldu; bir sonraki toplantı yeni yılda.",
+      "not": "Politika faizi, bankaların Merkez Bankası'ndan borç aldığı faizdir. Kredi ve mevduat faizlerinin yönünü etkiler."
+    },
+    {
+      "kurum": "Avrupa Merkez Bankası (AMB)",
+      "mevcut": "%2,50 (mevduat faizi)",
+      "beklenti": "17 Aralık Perşembe günü faiz artırımı bekleniyor; AA'ya göre artış döngüsü sona yaklaşmış olabilir.",
+      "not": "AMB faiz artırırsa euro değer kazanabilir; euro geliri olanlar için TL karşılığı değişebilir."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Altın",
+      "yon": "yukari",
+      "vade": "2027 geneli",
+      "ozet": "Kurumların çoğu 2027 için ons altının bugünkü 3.700 dolar civarının üzerinde ortalama bekliyor; ama tahminler çok dağınık.",
+      "neden": "Faiz getirisi olmayan altın, faizler düşünce ya da dünyada belirsizlik artınca değer kazanabilir. Bu yıl ise yüksek faiz endişesi altını yıl başından bu yana aşağı çekti.",
+      "kimDiyor": "Haberlere göre UBS 2027 ortalamasını 4.600 dolara indirdi ama yıl sonu 5.000 dolar hedefini korudu; Bank of America ortalama 4.438, ING 4.375, Dünya Bankası 4.250 dolar bekliyor; Reuters anketinin ortancası 4.650 dolar. Aşağı yönlü senaryolar da konuşuluyor. Kurumların dönemleri farklı olduğundan sayılar birebir kıyaslanamaz.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/altin/8-kurumdan-2027-altin-tahmini-ons-altinda-5-bin-dolar-yeniden-masada-g43876"
+      }
+    },
+    {
+      "konu": "Konut (ev)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Konut fiyatları ekimde yıllık yaklaşık %21 arttı ama enflasyon düşülünce reel olarak %6,6 geriledi; satışlar da zayıf.",
+      "neden": "Kredi faizi yüksek ve kredi sınırlamaları sürdüğü için ev almak zor; talep düşünce fiyat artışı enflasyonun gerisinde kalıyor. Faizler düşerse talep canlanabilir.",
+      "kimDiyor": "TCMB Konut Fiyat Endeksi'ne göre ekimde aylık %0,7, yıllık %21,1 nominal artış, reel %6,6 düşüş. TÜİK'e göre ekimde konut satışları yıllık %23,3 azalarak 131.072 oldu. Açıklanmış yeni bir kurum tahmini bulunamadı; yön son verilere dayanıyor.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
+      }
+    },
+    {
+      "konu": "Arsa",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Arsa için güncel bir kurum tahmini yok; bulunan son veri haziran 2026'ya ait.",
+      "neden": "Arsa fiyatı faize, kredi koşullarına ve bölgedeki yatırımlara bağlıdır. Konutta talep zayıfken arsada net bir yön söylemek zor.",
+      "kimDiyor": "Emlakjet verisine göre haziran 2026'da arsa ilan fiyatları 12 ayda %14,8 artmıştı (tek kaynak, güncel değil). Açıklanmış bir kurum tahmini yok; yön son verilere dayanıyor.",
+      "kaynak": {
+        "ad": "Emlakjet",
+        "url": "https://www.emlakjet.com/emlak-piyasasi/satilik-arsa"
+      }
+    },
+    {
+      "konu": "Otomobil (sıfır ve ikinci el)",
+      "yon": "belirsiz",
+      "vade": "Önümüzdeki aylar",
+      "ozet": "Otomobil satışları kasımda yıllık %29,30 daralarak 94.019 adede indi; fiyat yönü için kurum tahmini yok.",
+      "neden": "Krediye erişim zorlaştığında araç satışı düşer. Satıcılar satış yapabilmek için kampanya yapabilir; ama bu garanti değildir.",
+      "kimDiyor": "ODMD verisine göre kasımda otomobil ve hafif ticari araç pazarı %29,30 küçüldü; ocak-kasımda pazar %16,91 daralarak 977.818 oldu. Açıklanmış bir fiyat tahmini bulunamadı; yön son verilere dayanıyor.",
+      "kaynak": {
+        "ad": "Alo Maliye (ODMD verisi)",
+        "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+      }
+    },
+    {
+      "konu": "Dolar/TL",
+      "yon": "belirsiz",
+      "vade": "2027",
+      "ozet": "Bir büyük banka 2027'ye Türk lirasında daha temkinli başlayacağını söyledi; faiz indirimini yılın ikinci yarısında görüyor.",
+      "neden": "Faiz indirimi gelirse TL'nin getirisi azalır; bu da kuru etkileyebilir. Kur şu an yavaş yavaş artıyor.",
+      "kimDiyor": "Citi'nin gelişen ülkeler stratejisi başkanı, CNBC-e'ye göre TL'de temkinli duruşa geçtiklerini ve faiz indirimlerinin 2027'nin ikinci yarısında gelebileceğini söyledi. Başka kurumların aykırı görüşü bu oturumda teyit edilemedi.",
+      "kaynak": {
+        "ad": "CNBC-e",
+        "url": "https://www.cnbce.com/haberler/citinin-2027-turkiye-stratejisi-degisti-turk-lirasi-ve-faiz-icin-yeni-senaryo-h44098"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Günün Dosyası · Kredi",
+    "baslik": "Merkez Bankası kredi sınırını neden 2028'e uzattı?",
+    "spot": "Kredi kartı limitiniz ya da ihtiyaç kredisi başvurunuz bu kuraldan dolaylı olarak etkilenebilir. Kural ne, nasıl işliyor, neye yarıyor?",
+    "paragraflar": [
+      "Merkez Bankası dün gece, bankaların kredi büyümesine ve kredili mevduat hesabı (KMH) limitlerine bağlı zorunlu karşılık uygulamasının süresini uzattı. Eski bitiş tarihi 31 Aralık 2026'ydı; yeni tarih 28 Ocak 2028 (Bloomberg HT).",
+      "Zorunlu karşılık, bankaların topladığı paranın ya da verdiği kredinin bir kısmını Merkez Bankası'nda bekletmesi demektir. Banka bu parayı kullanamaz. Böylece çok hızlı kredi vermek bankaya pahalıya gelir.",
+      "Dünya gazetesinin aktardığına göre kural, kredi büyümesinde yüzde 0,5'i, KMH limitlerinde ise yüzde 1'i aşan artışlar için geçerli. Bu oranların hangi süre için hesaplandığı haberde ayrıca yazmıyor; ayrıntı için TCMB duyurusuna bakmak gerekir.",
+      "Merkez Bankası bu tür sınırlamalarla fiyatların çok hızlı artmasını yavaşlatmaya çalışıyor. Çünkü herkes aynı anda kredi çekerse harcama artar, bu da enflasyonu besleyebilir.",
+      "Okur için anlamı şu: Kredi kuralları yakın zamanda gevşemeyebilir. Ev, araba ya da büyük alışverişi krediyle planlayanlar için faiz kadar bu sınırlar da önemli. Bu haber bir al-sat önerisi değil, bir düzenleme bilgisidir."
+    ],
+    "kutular": [
+      {
+        "baslik": "Bu ne demek? Zorunlu karşılık",
+        "metin": "Bankanın topladığı para ya da verdiği kredinin bir bölümünü Merkez Bankası'nda tutma zorunluluğudur. Banka o parayı kredi olarak veremez."
+      },
+      {
+        "baslik": "Bu ne demek? KMH",
+        "metin": "Kredili mevduat hesabı (KMH), hesapta para yokken belli bir limite kadar eksiye düşebilmenizi sağlayan hesaptır. Eksi tutar için faiz ödenir."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "etiket": "Türkiye · Kredi",
+      "baslik": "TCMB kredi büyümesine bağlı zorunlu karşılığı uzattı",
+      "metin": "Merkez Bankası, kredi büyümesi ve KMH limitlerindeki artışa bağlı zorunlu karşılık uygulamalarının süresini 31 Aralık 2026'dan 28 Ocak 2028'e uzattı.",
+      "etki": "Kredi çekmek ya da kart limitini yükseltmek yakın zamanda kolaylaşmayabilir.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/tcmb-kredi-buyumesine-bagli-zorunlu-karsilik-uygulamalarini-uzatti-3797823"
+      }
+    },
+    {
+      "etiket": "Türkiye · Akaryakıt",
+      "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi",
+      "metin": "Cumhurbaşkanı Kararı ile motorinde ÖTV 16,0166, 95 oktan benzinde 16,2777, 98 oktan benzinde 16,9937 lira oldu. Yeni tutarlar 16 Aralık 2026'dan itibaren geçerli. AA ve TRT Haber'e göre pompa fiyatlarında artış oluşturmayacak şekilde ayarlandı; Ekonomim ise indirim beklenirken ÖTV'nin artırıldığını yazdı.",
+      "etki": "Pompada bugün için artış beklenmiyor; ama petrol fiyatı düşse bile indirim yansımayabilir.",
+      "kaynak": {
+        "ad": "AA",
+        "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561"
+      }
+    },
+    {
+      "etiket": "Türkiye · Bütçe",
+      "baslik": "Bütçe kasımda 143,6 milyar lira fazla verdi",
+      "metin": "Merkezî yönetim bütçesinde kasımda 1 trilyon 768,2 milyar lira gelir, 1 trilyon 624,5 milyar lira gider oldu. 11 aylık açık 2 trilyon 177 milyar lira; bu, yıl sonu için öngörülen açığın yüzde 80,3'ü.",
+      "etki": "Bütçe açığı büyürse devlet daha çok borçlanır; bu da faizleri etkileyebilir.",
+      "kaynak": {
+        "ad": "Ekonomim",
+        "url": "https://www.ekonomim.com/ekonomi/butce-kasimda-1436-milyar-lira-fazla-verdi-haberi-937755"
+      }
+    },
+    {
+      "etiket": "Dünya · ABD borsası",
+      "baslik": "Wall Street sert düştü, Dow yılbaşından bu yana kazancını sildi",
+      "metin": "S&P 500 dün yaklaşık %1,3 düşüp 6.893'e, Nasdaq yaklaşık %0,9 düşüp 23.106'ya, Dow Jones yaklaşık %1,6 düşüp 47.714'e indi. Teknoloji hisselerindeki zayıflık, yapay zekâ kârlarına dair kaygılar ve faiz endişesi etkili oldu.",
+      "etki": "ABD borsasındaki düşüş küresel fonların riskli varlıklara bakışını sertleştirebilir; Borsa İstanbul da bundan etkilenebilir.",
+      "kaynak": {
+        "ad": "CT Post (AP)",
+        "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-tuesday-22582799.php"
+      }
+    },
+    {
+      "etiket": "Dünya · Fed",
+      "baslik": "New York Fed Başkanı: 2027'de ilave sıkılaşma gerekebilir",
+      "metin": "New York Fed Başkanı, yüksek enflasyonu dizginlemek için gelecek yıl para politikasının biraz daha sıkılaştırılmasının uygun olabileceğini söyledi.",
+      "etki": "ABD'de faiz yüksek kalırsa dolar güçlenebilir; altın ve kripto gibi faiz getirmeyen varlıklar baskı görebilir.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/fedwilliams-2027-de-ilave-sikilasma-gerekebilir-3797817"
+      }
+    },
+    {
+      "etiket": "Türkiye · Asgari ücret",
+      "baslik": "Asgari Ücret Tespit Komisyonu'nun ikinci toplantısı sona erdi",
+      "metin": "Komisyon 2027'de geçerli olacak ücret için dün ikinci kez toplandı. Rakam açıklanmadı; üçüncü toplantı tarihi bulunan kaynaklarda yer almıyor.",
+      "etki": "Yeni ücret belli olana kadar maaş hesabı yapanlar için net bir rakam yok.",
+      "kaynak": {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisi-sona-erdi-966609.html"
+      }
+    },
+    {
+      "etiket": "Türkiye · Fon soruşturması",
+      "baslik": "Fon soruşturmasında 679 şüpheli, 140'ı tutuklu",
+      "metin": "Adalet Bakanı, fon soruşturmasında 679 şüpheli bulunduğunu, bunların 140'ının tutuklu olduğunu ve iddianamelerin yakında düzenleneceğini açıkladı.",
+      "etki": "Yatırım fonlarında güven konusu gündemde kalmayı sürdürüyor; fon alanlar için içerik ve risk bilgisi önemli.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/bakan-gurlek-fon-sorusturmasinda-679-supheli-var-140-i-tutuklu-3797810"
+      }
+    },
+    {
+      "etiket": "Avrupa · Piyasa",
+      "baslik": "Avrupa borsaları düşüşle kapandı",
+      "metin": "Almanya'da ekonomik güvenin beklenenden sert gerilemesi ve küresel piyasalarda süren faiz artışı endişeleri Avrupa borsalarını aşağı çekti.",
+      "etki": "Avrupa'ya ihracat yapan Türk firmaları için talep zayıflığı riski var.",
+      "kaynak": {
+        "ad": "Dünya",
+        "url": "https://www.dunya.com/finans/haberler/avrupa-borsalari-dususle-kapandi-haberi-851113"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "etiket": "Kripto · Güvenlik",
+      "baslik": "2026'da kripto piyasasından yaklaşık 9 milyar dolar çalındı",
+      "metin": "TRM Labs'a göre bu yıl kripto para piyasasına yönelik saldırılarda yaklaşık 9 milyar dolar çalındı. Bitcoin de güvenlik endişeleri ve faiz beklentisiyle geriledi.",
+      "neden": "Kripto hesabında tutulan paranın güvenliği, borsanın ya da cüzdanın güvenliğine bağlıdır; çalınan para geri gelmeyebilir.",
+      "kaynak": {
+        "ad": "Habertürk",
+        "url": "https://www.haberturk.com/ekonomi/9-milyar-dolarlik-kripto-para-calindi-3935046"
+      }
+    },
+    {
+      "etiket": "Yapay zekâ · Medya",
+      "baslik": "New York Times, Google ile yapay zekâ lisans anlaşmasını genişletti",
+      "metin": "Gazete, Google ile lisans anlaşmasını genişlettiğini açıkladı. Anlaşma kapsamında gazetenin içeriklerinin Google'ın yapay zekâ ürün ve hizmetlerinde kullanılması öngörülüyor.",
+      "neden": "Yapay zekâ şirketleri haber içeriğine ödeme yapmaya başlıyor; bu, medya şirketleri için yeni bir gelir kaynağı olabilir.",
+      "kaynak": {
+        "ad": "Bloomberg HT",
+        "url": "https://www.bloomberght.com/nyt-ile-google-arasinda-yapay-zeka-anlasmasi-3797790"
+      }
+    }
+  ],
+  "koseYazilari": [
+    {
+      "kose": "Sabah Kahvesi",
+      "imza": "Başyazı · Yazı İşleri",
+      "baslik": "Sınır uzayınca ne değişir?",
+      "paragraflar": [
+        "Merkez Bankası kredi sınırlamasının süresini 2028'e uzattı. Haber kısa ama etkisi uzun. Kredi musluğunun açıklığı yıllarca aynı kalabilir.",
+        "Bu kuralın iki yüzü var. Bir yanda fiyat artışlarını yavaşlatmak isteniyor. Öbür yanda, kredi çekmek isteyen aile ya da küçük işletme için seçenekler daralıyor.",
+        "Okur için pratik not: büyük bir harcama planlıyorsanız faizin yanında kredi sınırlarını da hesaba katın. Bugünkü kuralın yarın aynı kalacağını düşünerek plan yapmak daha sağlam olabilir."
+      ]
+    },
+    {
+      "kose": "Piyasa Pusulası",
+      "imza": "Piyasalar Masası",
+      "baslik": "Dünkü düşüşün ortak noktası: faiz endişesi",
+      "paragraflar": [
+        "Dün ABD borsası sabah yükselişle açıldı, günü düşüşle bitirdi. Dow endeksi yılbaşından bu yana kazancını sildi. Nedenler arasında teknoloji hisselerindeki zayıflık ve faiz kaygısı var.",
+        "Aynı gün Fed'den bir yetkili, gelecek yıl ilave sıkılaşmanın gerekebileceğini söyledi. Faiz yüksek kalırsa hisse senedi gibi riskli varlıklar baskı altında kalabilir.",
+        "İzlenecek tarih perşembe: Avrupa Merkez Bankası faiz kararını açıklayacak. Karar euro ve Avrupa borsaları için önemli olabilir."
+      ]
+    },
+    {
+      "kose": "Cüzdan Sohbetleri",
+      "imza": "Kişisel Finans Masası",
+      "baslik": "Kredi kartı limiti artınca bütçe de artmaz",
+      "paragraflar": [
+        "Kart limitiniz yükseldi diye geliriniz artmış olmaz. Limit, bankanın size tanıdığı borçlanma hakkıdır; harcadığınız her lira ay sonunda ödemeniz gereken bir borca dönüşür.",
+        "Basit bir kural: kart borcunuzu her ay tamamen ödeyemiyorsanız harcamayı azaltmak, asgari ödeme yapmaktan daha az maliyetlidir. Gecikme ve asgari ödeme faizi hızlı büyür.",
+        "Dolandırıcılara karşı: bankanız sizi arayıp şifre, SMS kodu ya da kart bilgisi istemez. Böyle bir arama gelirse kapatın ve bankanın resmî numarasını kendiniz arayın."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "ABD'de enflasyon beklentilerin altında kalırsa faiz endişesi azalabilir; borsalar toparlayabilir.",
+      "Petrol fiyatlarındaki gerileme sürerse akaryakıt ve enflasyon üzerindeki baskı azalabilir.",
+      "Avrupa Merkez Bankası faiz artışına ara verirse euro tarafındaki belirsizlik azalabilir."
+    ],
+    "olumsuz": [
+      "Faiz endişesi büyürse ABD'deki düşüş diğer borsalara da yayılabilir.",
+      "Kredi sınırlamaları uzadığı için konut ve araç talebi zayıf kalabilir.",
+      "Akaryakıtta vergi artışı, düşen petrol fiyatının pompaya yansımasını engelleyebilir."
+    ],
+    "riskler": "Önümüzdeki günlerin ana riskleri ABD'de faiz beklentisi, perşembe günkü AMB kararı ve asgari ücret sürecinin sonucudur. Kripto gibi oynak varlıklarda kısa sürede sert hareket görülebilir.",
+    "uyari": "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir."
+  },
+  "ajanda": [
+    {
+      "gun": "Çar 16 Aralık",
+      "olay": "Yeni benzin ve motorin ÖTV tutarları yürürlükte (CNBC-e)",
+      "onem": "orta"
+    },
+    {
+      "gun": "Per 17 Aralık",
+      "olay": "Avrupa Merkez Bankası faiz kararı; artış bekleniyor (AA)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Çar 31 Aralık",
+      "olay": "Yeni asgari ücretin bu tarihe kadar açıklanması hedefleniyor (TRT Haber)",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Pzt 8 Şubat 2027",
+      "olay": "AMB'nin yeni başkanının göreve başlaması bekleniyor (Bloomberg HT)",
+      "onem": "orta"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Üretici fiyat endeksi (ÜFE)",
+      "aciklama": "Fabrikaların ve üreticilerin sattığı malın fiyat değişimini ölçer. Üretici fiyatı artarsa market ve mağaza fiyatları da ilerleyen aylarda artabilir."
+    },
+    {
+      "terim": "Kredili mevduat hesabı (KMH)",
+      "aciklama": "Hesapta para yokken belli limite kadar eksiye düşebildiğiniz hesaptır. Eksi tutar için faiz ödersiniz."
+    },
+    {
+      "terim": "Maktu vergi",
+      "aciklama": "Fiyata göre değil, litre ya da adet başına sabit tutar olarak alınan vergidir. Akaryakıttaki ÖTV buna örnektir."
+    },
+    {
+      "terim": "Bütçe fazlası",
+      "aciklama": "Devletin bir ayda harcadığından fazla gelir elde etmesidir. Tersi bütçe açığıdır ve borçlanmayla kapatılır."
+    }
+  ],
+  "teyitNotlari": [
+    "Brent petrol ve ABD 10 yıllık tahvil faizinin 15 Aralık kapanışı iki kaynakla teyit edilemedi; bu yüzden piyasalar tablosuna alınmadı.",
+    "BIST 100 10.896,56 (%0,08 artış): AA, Dünya, TRT Haber ve CNBC-e ile teyit edildi.",
+    "Dolar/TL 51,2554 ve Euro/TL 55,029: TCMB 15 Aralık gösterge kuru (veri/rakamlar.json); ECB referansı USD/TRY 51,25, Aposto kapanışı 51,2530. Değişimler 14 Aralık TCMB değerine (51,2305 ve 55,1522) göre hesaplandı.",
+    "Ons altın 3.703 $, gümüş 42,90 $ ve gram altın 6.102 TL gece ölçümüdür (gold-api, 22.16 UTC); ons için Eurasia Business News 3.695 $, gram için Aposto 6.118 TL verdi. Gümüş tek kaynak; gram altın hesaplanmış değerdir.",
+    "Bitcoin 45.151 $ (CoinGecko, 24 saatlik düşüş %2,46); AA sabah saatlerinde 44 bin dolar seviyesini yazmıştı. Piyasa 24 saat açık olduğu için rakam bu sabah farklı olabilir.",
+    "S&P 500 6.893,46, Nasdaq 23.106,43 ve Dow 47.713,51-47.718,78: CT Post (AP), Eurasia Business News ve investingLive ile örtüşüyor; Dow'da kaynaklar arasında 5 puanlık fark var. Yüzdeler dünkü sayıdaki kapanışlara göre hesaplandı.",
+    "ÖTV haberinde AA/TRT 'pompa fiyatı artmayacak' derken Ekonomim 'indirim beklenirken ÖTV artırıldı' yazıyor; pompa fiyatları bu oturumda doğrulanamadı.",
+    "TCMB zorunlu karşılık kararı Bloomberg HT ve Dünya'ya dayanıyor; yüzde 0,5 ve yüzde 1 eşiklerinin hangi süre için hesaplandığı haberde yok, TCMB duyurusu açılamadı.",
+    "ABD üretici fiyatları (kasımda aylık -%0,1, yıllık %5,7, beklentinin altında) yalnızca AA'dan; bu sayıda ana habere alınmadı.",
+    "Altın tahminlerinin yayın tarihi CNBC-e sayfasında bu oturumda doğrulanamadı; kurumların dönemleri (ortalama/yıl sonu) farklı. Dünya Altın Konseyi tahmini bulunamadı.",
+    "Konut verileri ekim, otomobil verisi kasım ayına ait; arsa için güncel kurum tahmini yok, haziran 2026 Emlakjet verisi tek kaynak. Konut için başka bir kaynak %21,5 nominal / %6,4 reel verdi (Endeksa).",
+    "Fed politika faizinin güncel düzeyi bu oturumda teyit edilemediği için faiz tablosuna alınmadı; AMB mevduat faizi (%2,50) önceki sayıdan alındı, yeniden doğrulanmadı.",
+    "TCMB'nin %36 politika faizi önceki sayıdan alındı; 10 Aralık'ta sabit tutulduğu bu oturumda arama sonuçlarıyla desteklendi.",
+    "Bu ortamdan haber sitelerine doğrudan bağlanılamadı (WebFetch çalışmadı); haber içerikleri veri/haberler.json özetleri ve arama sonuçlarına dayanıyor."
+  ],
+  "karikatur": {
+    "baslik": "Pompa Sabit",
+    "dayanak": "Dayanak: Akaryakıtta ÖTV yeniden belirlendi; AA'ya göre pompa fiyatı değişmeyecek, Merkez Bankası kredi sınırlamasını 2028'e uzattı.",
+    "kareler": [
+      {
+        "sahne": "kahve",
+        "nesne": "cay",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "gazete",
+            "efekt": "yok"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "normal",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Benzinin vergisi artmış, Kemal!"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "fiyat",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "konus",
+            "poz": "isaret",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "endise",
+            "poz": "normal",
+            "efekt": "soru"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Pompa fiyatı aynı kalacakmış."
+          },
+          {
+            "kim": "ahmet",
+            "metin": "İndirim bekliyordum ama..."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "yok",
+        "karakterler": [
+          {
+            "kim": "zeynep",
+            "yer": "sol",
+            "ifade": "endise",
+            "poz": "telefon",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "sasir",
+            "poz": "normal",
+            "efekt": "unlem"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "zeynep",
+            "metin": "Kredi sınırları da 2028'e uzamış."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cuzdan",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "bagir",
+            "poz": "eller-havada",
+            "efekt": "ter"
+          },
+          {
+            "kim": "zeynep",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "telefon",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Vergi arttı, fiyat sabit, kredi dar!"
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cay",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "kemal",
+            "yer": "sol",
+            "ifade": "gul",
+            "poz": "normal",
+            "efekt": "yok"
+          },
+          {
+            "kim": "ahmet",
+            "yer": "sag",
+            "ifade": "normal",
+            "poz": "gazete",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "kemal",
+            "metin": "Ahmet Amca, sana çay ikram."
+          }
+        ]
+      },
+      {
+        "sahne": "kahve",
+        "nesne": "cay",
+        "nesneYer": "orta",
+        "karakterler": [
+          {
+            "kim": "ahmet",
+            "yer": "sol",
+            "ifade": "sasir",
+            "poz": "kafa-kasi",
+            "efekt": "soru"
+          },
+          {
+            "kim": "kemal",
+            "yer": "sag",
+            "ifade": "gul",
+            "poz": "isaret",
+            "efekt": "yok"
+          }
+        ],
+        "balonlar": [
+          {
+            "kim": "ahmet",
+            "metin": "Çay fiyatı sabit ama bardak küçülmüş!"
+          },
+          {
+            "kim": "kemal",
+            "metin": "Fiyat sabit, Ahmet Amca. Bardak değil."
+          }
+        ]
+      }
+    ]
+  },
+  "kaynaklar": [
+    {
+      "baslik": "Bloomberg HT – TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarını uzattı",
+      "url": "https://www.bloomberght.com/tcmb-kredi-buyumesine-bagli-zorunlu-karsilik-uygulamalarini-uzatti-3797823"
+    },
+    {
+      "baslik": "Dünya – TCMB'den kredi ve KMH düzenlemesi: Zorunlu karşılık süresi uzatıldı",
+      "url": "https://www.dunya.com/ekonomi/tcmbden-kredi-ve-kmh-duzenlemesi-zorunlu-karsilik-suresi-uzatildi-haberi-851125"
+    },
+    {
+      "baslik": "AA – Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561"
+    },
+    {
+      "baslik": "Dünya – Benzin ve motorinde ÖTV tutarları yeniden belirlendi",
+      "url": "https://www.dunya.com/ekonomi/benzin-ve-motorinde-otv-tutarlari-yeniden-belirlendi-haberi-851122"
+    },
+    {
+      "baslik": "Ekonomim – Akaryakıtta indirim beklenirken ÖTV artırıldı",
+      "url": "https://www.ekonomim.com/ekonomi/benzin-ve-motorinin-otv-tutarlari-artirildi-haberi-937777"
+    },
+    {
+      "baslik": "CNBC-e – Akaryakıtta ÖTV tutarları yeniden belirlendi",
+      "url": "https://www.cnbce.com/haberler/akaryakitta-otv-tutarlari-yeniden-belirlendi-benzin-ve-motorinde-yeni-donem-h44122"
+    },
+    {
+      "baslik": "Ekonomim – Bütçe kasımda 143,6 milyar lira fazla verdi",
+      "url": "https://www.ekonomim.com/ekonomi/butce-kasimda-1436-milyar-lira-fazla-verdi-haberi-937755"
+    },
+    {
+      "baslik": "TRT Haber – Bütçe uygulama sonuçları açıklandı",
+      "url": "https://www.trthaber.com/haber/ekonomi/butce-uygulama-sonuclari-aciklandi-966621.html"
+    },
+    {
+      "baslik": "CT Post (AP) – How major US stock indexes fared Tuesday 12/15/2026",
+      "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-tuesday-22582799.php"
+    },
+    {
+      "baslik": "Eurasia Business News – Stock Market today, December 15, 2026",
+      "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+    },
+    {
+      "baslik": "Bloomberg HT – Fed/Williams: 2027'de ilave sıkılaşma gerekebilir",
+      "url": "https://www.bloomberght.com/fedwilliams-2027-de-ilave-sikilasma-gerekebilir-3797817"
+    },
+    {
+      "baslik": "TRT Haber – Asgari Ücret Tespit Komisyonu ikinci toplantısı sona erdi",
+      "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisi-sona-erdi-966609.html"
+    },
+    {
+      "baslik": "Bloomberg HT – Bakan Gürlek: Fon soruşturmasında 679 şüpheli var, 140'ı tutuklu",
+      "url": "https://www.bloomberght.com/bakan-gurlek-fon-sorusturmasinda-679-supheli-var-140-i-tutuklu-3797810"
+    },
+    {
+      "baslik": "Habertürk – 9 milyar dolarlık kripto para çalındı",
+      "url": "https://www.haberturk.com/ekonomi/9-milyar-dolarlik-kripto-para-calindi-3935046"
+    },
+    {
+      "baslik": "Bloomberg HT – NYT ile Google arasında yapay zeka anlaşması",
+      "url": "https://www.bloomberght.com/nyt-ile-google-arasinda-yapay-zeka-anlasmasi-3797790"
+    },
+    {
+      "baslik": "AA – ECB'nin faiz artırım döngüsünde sona yaklaşmış olabileceği tahmin ediliyor",
+      "url": "https://www.aa.com.tr/tr/ekonomi/ecbnin-faiz-artirim-dongusunde-sona-yaklasmis-olabilecegi-tahmin-ediliyor/4159426"
+    },
+    {
+      "baslik": "AA – Borsa günü yükselişle tamamladı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4160144"
+    },
+    {
+      "baslik": "Dünya – Borsa İstanbul günü yükselişle tamamladı",
+      "url": "https://www.dunya.com/finans/haberler/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-851092"
+    },
+    {
+      "baslik": "CNBC-e – 8 kurumdan 2027 altın tahmini",
+      "url": "https://www.cnbce.com/altin/8-kurumdan-2027-altin-tahmini-ons-altinda-5-bin-dolar-yeniden-masada-g43876"
+    },
+    {
+      "baslik": "CNBC-e – Konut fiyatları ekimde reel bazda yüzde 6,6 geriledi",
+      "url": "https://www.cnbce.com/veriler/konut-fiyatlari-ekimde-reel-bazda-yuzde-66-geriledi-h41983"
+    },
+    {
+      "baslik": "Foreks – Endeksa Ekim 2026 Konut Değer Raporu",
+      "url": "https://www.foreks.com/haber/detay/6afeb718daf9147eb9104b94/FRKS/tr/endeksa-ekim-2026-konut-deger-raporu-na-gore-reel-fiyatlar-geriledi-satislarda-dusus-devam-etti-19-11-26/"
+    },
+    {
+      "baslik": "Alo Maliye – Otomobil ve hafif ticari araç satışları kasımda yüzde 29,3 düştü",
+      "url": "https://www.alomaliye.com/2026/12/02/otomobil-ve-hafif-ticari-arac-satislari-kasimda-yuzde-29-3-dustu/"
+    },
+    {
+      "baslik": "CNBC-e – Citi'nin 2027 Türkiye stratejisi değişti",
+      "url": "https://www.cnbce.com/haberler/citinin-2027-turkiye-stratejisi-degisti-turk-lirasi-ve-faiz-icin-yeni-senaryo-h44098"
+    },
+    {
+      "baslik": "Emlakjet – Türkiye satılık arsa emlak piyasası",
+      "url": "https://www.emlakjet.com/emlak-piyasasi/satilik-arsa"
+    },
+    {
+      "baslik": "Dünya – Avrupa borsaları düşüşle kapandı",
+      "url": "https://www.dunya.com/finans/haberler/avrupa-borsalari-dususle-kapandi-haberi-851113"
+    },
+    {
+      "baslik": "AA – ABD'de üretici fiyatları kasımda yıllık bazda beklentilerin altında arttı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/abdde-uretici-fiyatlari-kasimda-yillik-bazda-beklentilerin-altinda-artti/4159935"
+    }
+  ]
+}
