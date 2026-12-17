@@ -22,11 +22,11 @@
   },
   {
    "konu": "Shares bounce back",
-   "metin": "Japan gained 3%, Europe 1.2%. The S&P 500 rose 1.2% on Wednesday and was climbing again on Thursday. A day earlier it had nearly lost all of its gains for 2026.",
+   "metin": "Japan gained 3% and Europe 1.2%. The S&P 500 rose 1.2% on Wednesday and was climbing again on Thursday. A day earlier it had nearly lost all of its gains for 2026.",
    "git": "markets"
   },
   {
-   "konu": "India opens two big doors",
+   "konu": "India signs major trade agreements",
    "metin": "India signed a free trade deal with the European Union this week and reached an interim one with the United States. The European Parliament still has to agree.",
    "git": "world"
   },
@@ -273,8 +273,8 @@
    "Think of a tanker in the Strait of Hormuz. You will never see it. But if it cannot pass safely, oil costs more that same evening. On Thursday Brent crude, the world's reference price, rose 4% to $89.66.",
    "Dearer oil does not stay at the petrol station. Trucks use it, farms use it, factories use it. In the euro area, energy cost 17.9% more in November than a year before. Overall prices rose 3.7%. The year had started at 1.7%.",
    "This is where central banks come in. They cannot produce oil. What they can do is make borrowing dearer, so that people and companies spend a little less and price rises do not spread to everything else. That is the reason the European Central Bank gave on Thursday.",
-   "The Bank of England faced the same oil price and waited. Its committee saw only limited signs that energy was pushing up other prices. Four of the nine members disagreed and wanted to act now. So nobody has the one right answer here, not even the people in the room.",
-   "And your loan? If your rate is fixed, not much changes until it ends. If it moves with the market, it could rise over the coming months. Savers may see the other side of this, because deposit rates often go up too. The thing to know tonight is which kind of loan you have."
+   "The Bank of England faced the same oil price and waited. Its committee saw only limited signs that energy was pushing up other prices. Four of the nine members disagreed and wanted to act now. Experienced people looked at the same figures and reached different conclusions. That is worth remembering when a forecast sounds certain.",
+   "What does this mean for your loan? If your rate is fixed, not much changes until it ends. If it moves with the market, it could rise over the coming months. Savers may see the other side of this, because deposit rates often go up too. The thing to know tonight is which kind of loan you have."
   ],
   "kutular": [
    {
@@ -283,7 +283,7 @@
    },
    {
     "baslik": "Why 2%?",
-    "metin": "Most large central banks aim for prices to rise about 2% a year. It is low enough that you hardly notice, and it leaves some distance from falling prices."
+    "metin": "Most large central banks aim for prices to rise about 2% a year. It is low enough to plan around, and it leaves some distance from falling prices."
    }
   ]
  },
@@ -351,7 +351,7 @@
   {
    "bolge": "Africa",
    "etiket": "Energy",
-   "baslik": "Nigeria goes dark twice in two days",
+   "baslik": "Two nationwide power failures in Nigeria in two days",
    "metin": "The national power grid failed on Wednesday and again on Thursday. The operator is looking for the cause and does not rule out sabotage. Power had returned to parts of Lagos and Abuja.",
    "etki": "Families and shops there run generators on petrol and diesel. Each blackout is an extra bill for them.",
    "kaynak": {
@@ -409,7 +409,7 @@
   {
    "bolge": "Global",
    "etiket": "Chips",
-   "baslik": "Who let the Nvidia chips through?",
+   "baslik": "US senators question how Nvidia chips reached China",
    "metin": "US senators questioned Commerce Secretary Howard Lutnick about advanced Nvidia chips that reached China despite export rules. US prosecutors say servers worth more than $2.5 billion were sent there.",
    "neden": "Chip shares lead the stock market in both directions. New rules on who may buy them could move savings and pension funds too.",
    "kaynak": {
@@ -492,14 +492,14 @@
   "ozet": "Before you change anything, watch. One month of honest notes will teach you more than any budget.",
   "paragraflar": [
    "Ask someone what they earn and you get an exact number. Ask what they spend and you get a guess. The guess is nearly always too low, because we remember the rent and forget the small things.",
-   "So for one month, write down everything. A notebook is fine, your bank app is fine. Do not try to save yet. If you change your habits while you are measuring them, you measure somebody else.",
+   "So for one month, write down everything. A notebook is fine, your bank app is fine. Do not try to save yet. If you change your habits while you measure them, the result will not show how you really live.",
    "At the end, put every payment into one of three groups: things you must pay, things you chose, and things you cannot explain. The third group is usually where the surprise is."
   ],
   "ornek": {
    "baslik": "An example",
    "metin": "Say $4,200 comes in each month. Rent is $1,450, food $620, transport $380, bills $410 and a loan $300. That makes $3,160, so $1,040 should be left. But only $250 was saved. Where did the other $790 go? Over a year that is $9,480."
   },
-  "bugun": "Open your bank app and read the last ten payments. Say out loud what each one was for. Count how many you had forgotten.",
+  "bugun": "Open your bank app and read the last ten payments. Note what each one was for, and how many you had forgotten.",
   "kaynak": {
    "ad": "US Consumer Financial Protection Bureau",
    "url": "https://www.consumerfinance.gov/about-us/blog/budgeting-how-to-create-a-budget-and-stick-with-it/"
@@ -531,7 +531,7 @@
    },
    "paragraflar": [
     "Warren Buffett once described the stock market as a business partner called Mr. Market. Every day he knocks and names a price. Some days he is cheerful and the price is high. Other days he sees only trouble, and he would sell you everything for very little.",
-    "This week he knocked in both moods. On Tuesday the year's gains were nearly gone. By Thursday he was cheerful again. Did the companies change that much in two days? Probably not. He did.",
+    "This week he knocked in both moods. On Tuesday the year's gains were nearly gone. By Thursday he was cheerful again. Did the companies themselves change that much in two days? Probably not. His mood did.",
     "Buffett's line is worth keeping: “Mr. Market is there to serve you, not to guide you.” You can listen to the price and do nothing. He will be back tomorrow."
    ]
   },
