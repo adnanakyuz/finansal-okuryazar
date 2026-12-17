@@ -1,0 +1,782 @@
+{
+ "tarih": "2026-12-17",
+ "tarihMetni": "Thursday, 17 December 2026",
+ "sayi": 1,
+ "notlar": "US shares: Wednesday's close. Europe, Asia and oil: Thursday's close.",
+ "gununOzeti": "Europe made borrowing dearer on Thursday. Britain was expected to do the same and did not. Oil jumped after attacks on tankers in the Gulf, and shares rose anyway.",
+ "ikiDakika": [
+  {
+   "konu": "Europe raises rates again",
+   "metin": "The European Central Bank lifted its key rate to 2.75%, its third rise this year. It now expects prices to rise 3.1% in 2027, well above its 2% goal. Loans tied to euro rates may cost more.",
+   "git": "file"
+  },
+  {
+   "konu": "Britain holds at 4%",
+   "metin": "The vote was five to four. Most traders had expected a rise. The Bank of England says one is possible as soon as February.",
+   "git": "world"
+  },
+  {
+   "konu": "Oil up 4%",
+   "metin": "Brent closed at $89.66 a barrel. At least eight tankers were reported hit in the Gulf region in one day. Petrol prices may follow.",
+   "git": "markets"
+  },
+  {
+   "konu": "Shares bounce back",
+   "metin": "Japan gained 3%, Europe 1.2%. The S&P 500 rose 1.2% on Wednesday and was climbing again on Thursday. A day earlier it had nearly lost all of its gains for 2026.",
+   "git": "markets"
+  },
+  {
+   "konu": "India opens two big doors",
+   "metin": "India signed a free trade deal with the European Union this week and reached an interim one with the United States. The European Parliament still has to agree.",
+   "git": "world"
+  },
+  {
+   "konu": "TikTok fined €1.91 billion",
+   "metin": "The European Union says the app's endless scroll harms its users, above all children. TikTok says it will appeal. It has until the end of May to present a plan.",
+   "git": "tech"
+  },
+  {
+   "konu": "Next: Tokyo",
+   "metin": "The Bank of Japan decides on Friday. Analysts expect a rise to 1.5% from 1.25%. A surprise could move the yen and shares around the world.",
+   "git": "cal"
+  }
+ ],
+ "manset": {
+  "ustBaslik": "Central banks",
+  "baslik": "Europe raises rates again. Britain decides to wait.",
+  "spot": "Two central banks looked at the same oil shock on the same day and gave different answers. Your loan sits somewhere between them.",
+  "ozet": [
+   "The European Central Bank raised its key rate by a quarter point to 2.75%. The new rate starts on 23 December.",
+   "The Bank of England stayed at 4% by five votes to four, and surprised the markets.",
+   "The US Federal Reserve had already raised its range to 4.00–4.25% on 9 December."
+  ]
+ },
+ "ikinciMansetler": [
+  {
+   "ustBaslik": "Energy",
+   "baslik": "Eight tankers hit in one day",
+   "spot": "Oil rose 4% to $89.66. Energy is the reason interest rates are going up in the first place, so this matters to people who never buy a barrel."
+  },
+  {
+   "ustBaslik": "Markets",
+   "baslik": "A month of losses, then two good days",
+   "spot": "The S&P 500 almost gave back its whole year. Then buyers returned. It was still about 8% below its record on Thursday."
+  },
+  {
+   "ustBaslik": "Trade",
+   "baslik": "India signs with Europe",
+   "spot": "After years of talks, the two sides signed in Brussels. It still needs a yes from the European Parliament."
+  }
+ ],
+ "piyasalar": [
+  {
+   "ad": "S&P 500",
+   "deger": "6,974.08",
+   "degisim": "1.2%",
+   "yon": "up",
+   "neden": "Wednesday's close. Buyers came back after a month of losses, and chip makers led. On Thursday the index was rising sharply again.",
+   "kaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+   },
+   "ikinciKaynak": {
+    "ad": "AP via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+   }
+  },
+  {
+   "ad": "Nasdaq",
+   "deger": "23,448.50",
+   "degisim": "1.5%",
+   "yon": "up",
+   "neden": "Wednesday's close. Chip shares had been hit hard this month, so they also bounced hardest.",
+   "kaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+   },
+   "ikinciKaynak": {
+    "ad": "AP via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+   }
+  },
+  {
+   "ad": "Europe, STOXX 600",
+   "deger": "636.55",
+   "degisim": "1.2%",
+   "yon": "up",
+   "neden": "Technology shares pulled Europe up from a three-week low, even on a day when borrowing became dearer.",
+   "kaynak": {
+    "ad": "The Irish Times",
+    "url": "https://www.irishtimes.com/business/2026/12/17/european-shares-rally-as-tech-stocks-gain-and-investors-digest-ecb-hike/"
+   },
+   "ikinciKaynak": {
+    "ad": "CNBC quotes",
+    "url": "https://www.cnbc.com/quotes/.STOXX"
+   }
+  },
+  {
+   "ad": "Japan, Nikkei 225",
+   "deger": "59,765.96",
+   "degisim": "3.0%",
+   "yon": "up",
+   "neden": "Tokyo followed the American chip rally. Japan's own rate decision comes on Friday.",
+   "kaynak": {
+    "ad": "CNBC quotes",
+    "url": "https://www.cnbc.com/quotes/.N225"
+   },
+   "ikinciKaynak": {
+    "ad": "Squawk News",
+    "url": "https://squawknews.com/news/1082476-asian-markets-close-nikkei-3-0-hang-seng-0-4-shanghai-0-2-kospi-2-3"
+   }
+  },
+  {
+   "ad": "China, Shanghai Composite",
+   "deger": "3,616.04",
+   "degisim": "0.2%",
+   "yon": "down",
+   "neden": "The rally skipped mainland China, where share prices slipped a little.",
+   "kaynak": {
+    "ad": "CNBC quotes",
+    "url": "https://www.cnbc.com/quotes/.SSEC"
+   },
+   "ikinciKaynak": {
+    "ad": "Squawk News",
+    "url": "https://squawknews.com/news/1082476-asian-markets-close-nikkei-3-0-hang-seng-0-4-shanghai-0-2-kospi-2-3"
+   }
+  },
+  {
+   "ad": "Brent crude, per barrel",
+   "deger": "$89.66",
+   "degisim": "4.0%",
+   "yon": "up",
+   "neden": "At least eight tankers were reported hit in the Gulf region in a day. Dearer oil reaches petrol and heating bills within weeks.",
+   "kaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+   },
+   "ikinciKaynak": {
+    "ad": "Al Jazeera, citing Reuters",
+    "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+   }
+  },
+  {
+   "ad": "Gold, per ounce",
+   "deger": "$3,709",
+   "degisim": "2.5%",
+   "yon": "up",
+   "neden": "A good day in a hard year: gold fell about 35% from its January record to last month's low. The change shown is for gold futures on Thursday afternoon in New York.",
+   "kaynak": {
+    "ad": "gold-api.com",
+    "url": "https://gold-api.com"
+   },
+   "ikinciKaynak": {
+    "ad": "CoinGecko, PAX Gold",
+    "url": "https://www.coingecko.com/en/coins/pax-gold"
+   },
+   "anahtar": "gold"
+  },
+  {
+   "ad": "Bitcoin",
+   "deger": "$46,036",
+   "degisim": "5.1%",
+   "yon": "up",
+   "neden": "It moved with technology shares, over the last 24 hours. Bitcoin trades all day and all night, so this figure ages quickly.",
+   "kaynak": {
+    "ad": "CoinGecko",
+    "url": "https://www.coingecko.com/en/coins/bitcoin"
+   },
+   "ikinciKaynak": {
+    "ad": "Coinbase",
+    "url": "https://www.coinbase.com/price/bitcoin"
+   },
+   "anahtar": "btc"
+  },
+  {
+   "ad": "Ethereum",
+   "deger": "$1,489",
+   "degisim": "10.1%",
+   "yon": "up",
+   "neden": "A jump this size in one day shows how fast crypto can move. It falls just as fast.",
+   "kaynak": {
+    "ad": "CoinGecko",
+    "url": "https://www.coingecko.com/en/coins/ethereum"
+   },
+   "ikinciKaynak": {
+    "ad": "Coinbase",
+    "url": "https://www.coinbase.com/price/ethereum"
+   },
+   "anahtar": "eth"
+  },
+  {
+   "ad": "US 10-year yield",
+   "deger": "4.90%",
+   "degisim": "0.06 pt",
+   "yon": "up",
+   "neden": "Wednesday's official figure. This rate guides mortgages and company loans far beyond America.",
+   "kaynak": {
+    "ad": "US Treasury",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+   },
+   "anahtar": "us10y"
+  },
+  {
+   "ad": "Euro in dollars",
+   "deger": "1.0711",
+   "degisim": "0.1%",
+   "yon": "up",
+   "neden": "Barely moved, because the European rate rise was widely expected.",
+   "kaynak": {
+    "ad": "European Central Bank reference rates",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+   },
+   "anahtar": "eurusd"
+  },
+  {
+   "ad": "Dollar in yen",
+   "deger": "161.19",
+   "degisim": "0.5%",
+   "yon": "down",
+   "neden": "The yen gained a little before Friday's decision in Tokyo. A higher Japanese rate usually supports the yen.",
+   "kaynak": {
+    "ad": "European Central Bank reference rates",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+   },
+   "anahtar": "usdjpy"
+  }
+ ],
+ "faiz": [
+  {
+   "kurum": "US Federal Reserve",
+   "mevcut": "4.00–4.25%",
+   "beklenti": "Raised by a quarter point on 9 December, by 12 votes to 0. It signalled that two more rises are possible in 2027."
+  },
+  {
+   "kurum": "European Central Bank",
+   "mevcut": "2.75%",
+   "beklenti": "Raised on Thursday, in force from 23 December. The bank says it will decide meeting by meeting."
+  },
+  {
+   "kurum": "Bank of England",
+   "mevcut": "4.00%",
+   "beklenti": "Unchanged. The bank says a rise as soon as February is possible."
+  },
+  {
+   "kurum": "Bank of Japan",
+   "mevcut": "1.25%",
+   "beklenti": "Decision on Friday, 18 December. Analysts expect 1.50%."
+  }
+ ],
+ "dosya": {
+  "ustBaslik": "One story, start to finish",
+  "baslik": "How a ship in the Gulf reaches your loan",
+  "paragraflar": [
+   "Think of a tanker in the Strait of Hormuz. You will never see it. But if it cannot pass safely, oil costs more that same evening. On Thursday Brent crude, the world's reference price, rose 4% to $89.66.",
+   "Dearer oil does not stay at the petrol station. Trucks use it, farms use it, factories use it. In the euro area, energy cost 17.9% more in November than a year before. Overall prices rose 3.7%. The year had started at 1.7%.",
+   "This is where central banks come in. They cannot produce oil. What they can do is make borrowing dearer, so that people and companies spend a little less and price rises do not spread to everything else. That is the reason the European Central Bank gave on Thursday.",
+   "The Bank of England faced the same oil price and waited. Its committee saw only limited signs that energy was pushing up other prices. Four of the nine members disagreed and wanted to act now. So nobody has the one right answer here, not even the people in the room.",
+   "And your loan? If your rate is fixed, not much changes until it ends. If it moves with the market, it could rise over the coming months. Savers may see the other side of this, because deposit rates often go up too. The thing to know tonight is which kind of loan you have."
+  ],
+  "kutular": [
+   {
+    "baslik": "What is a key interest rate?",
+    "metin": "The rate a central bank sets for commercial banks. Banks use it as a starting point for your mortgage, your loan and your savings account."
+   },
+   {
+    "baslik": "Why 2%?",
+    "metin": "Most large central banks aim for prices to rise about 2% a year. It is low enough that you hardly notice, and it leaves some distance from falling prices."
+   }
+  ]
+ },
+ "gundem": [
+  {
+   "bolge": "Middle East",
+   "etiket": "Energy",
+   "baslik": "Attacks on tankers push oil up 4%",
+   "metin": "At least eight tankers were hit in 24 hours, the most in one day since the Iran war began, according to a Reuters report based on maritime security sources. Brent closed at $89.66 and US crude at $81.51.",
+   "etki": "Fuel, flights and heating could cost more if this lasts. The US energy agency still expects lower oil prices on average in 2027.",
+   "kaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+   },
+   "ikinciKaynak": {
+    "ad": "Al Jazeera, citing Reuters",
+    "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+   }
+  },
+  {
+   "bolge": "Europe",
+   "etiket": "Interest rates",
+   "baslik": "Britain holds at 4% by a single vote",
+   "metin": "Five members of the Bank of England's committee voted to hold and four wanted 4.25%. British prices rose 3.6% in November. The bank expects about 4% by the middle of next year.",
+   "etki": "If your mortgage in Britain follows the bank's rate, it stays where it is for now. February is the next date to watch.",
+   "kaynak": {
+    "ad": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+   },
+   "ikinciKaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   }
+  },
+  {
+   "bolge": "Asia",
+   "etiket": "Trade",
+   "baslik": "India signs a trade deal with the European Union",
+   "metin": "The agreement was signed in Brussels on 16 December. India also reached an interim trade agreement with the United States and a deal with Canada in recent days. The European Parliament must still approve the European one.",
+   "etki": "Over the years, some goods from India may get cheaper in Europe, and European goods in India. Nothing changes in shops this week.",
+   "kaynak": {
+    "ad": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+   },
+   "ikinciKaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+   }
+  },
+  {
+   "bolge": "Asia",
+   "etiket": "Interest rates",
+   "baslik": "Japan is expected to raise rates on Friday",
+   "metin": "Analysts expect the Bank of Japan to go to 1.5% from 1.25%. It would be the third rise this year in a country that lived with rates near zero for decades.",
+   "etki": "Japanese savers lend money all over the world. When rates rise at home, some of that money may return, and borrowing elsewhere can get a little dearer.",
+   "kaynak": {
+    "ad": "The Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40074498"
+   },
+   "ikinciKaynak": {
+    "ad": "Jiji Press",
+    "url": "https://jen.jiji.com/business/economy/2026121001130/"
+   }
+  },
+  {
+   "bolge": "Africa",
+   "etiket": "Energy",
+   "baslik": "Nigeria goes dark twice in two days",
+   "metin": "The national power grid failed on Wednesday and again on Thursday. The operator is looking for the cause and does not rule out sabotage. Power had returned to parts of Lagos and Abuja.",
+   "etki": "Families and shops there run generators on petrol and diesel. Each blackout is an extra bill for them.",
+   "kaynak": {
+    "ad": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+   },
+   "ikinciKaynak": {
+    "ad": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours"
+   }
+  },
+  {
+   "bolge": "Latin America",
+   "etiket": "Trade",
+   "baslik": "Brazil takes US tariffs to the World Trade Organization",
+   "metin": "The organization agreed on Thursday to set up a panel. It will review extra US duties of 25% and 12.5% on Brazilian products, with some exemptions. Washington had blocked the first request in November.",
+   "etki": "Cases like this usually take a long time. Until then importers pay the duty, and part of it can end up in the price you see.",
+   "kaynak": {
+    "ad": "World Trade Organization",
+    "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
+   }
+  },
+  {
+   "bolge": "North America",
+   "etiket": "Cars",
+   "baslik": "US Congress votes to keep Chinese cars out until 2042",
+   "metin": "The House passed the bill 405 to 7, after the Senate approved it without opposition. It now goes to the president. High tariffs already keep almost all Chinese cars out of the country.",
+   "etki": "American buyers will have fewer cheap electric cars to choose from. Other countries may see more of them, at sharper prices.",
+   "kaynak": {
+    "ad": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+   },
+   "ikinciKaynak": {
+    "ad": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+   }
+  }
+ ],
+ "teknoloji": [
+  {
+   "bolge": "Europe",
+   "etiket": "Social media",
+   "baslik": "The European Union fines TikTok €1.91 billion",
+   "metin": "Regulators say endless scrolling and autoplay harm users, above all children, and that TikTok did too little about it. The company strongly disagrees and will appeal.",
+   "neden": "The fine is large, but the order to change the design matters more. Other apps earn their money in the same way.",
+   "kaynak": {
+    "ad": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+   },
+   "ikinciKaynak": {
+    "ad": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+   }
+  },
+  {
+   "bolge": "Global",
+   "etiket": "Chips",
+   "baslik": "Who let the Nvidia chips through?",
+   "metin": "US senators questioned Commerce Secretary Howard Lutnick about advanced Nvidia chips that reached China despite export rules. US prosecutors say servers worth more than $2.5 billion were sent there.",
+   "neden": "Chip shares lead the stock market in both directions. New rules on who may buy them could move savings and pension funds too.",
+   "kaynak": {
+    "ad": "NPR",
+    "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+   },
+   "ikinciKaynak": {
+    "ad": "DW",
+    "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710"
+   }
+  }
+ ],
+ "beklentiler": [
+  {
+   "konu": "Interest rates",
+   "yon": "yukari",
+   "vade": "2027",
+   "ozet": "The Federal Reserve signalled that two more rises are possible next year. The Bank of England says February is possible.",
+   "neden": "Energy has kept prices rising faster than the 2% that central banks aim for.",
+   "kimDiyor": "The central banks. Deutsche Bank's Mark Wall disagrees on Europe and expects Thursday's rise to be the last of this cycle",
+   "kaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   }
+  },
+  {
+   "konu": "Oil",
+   "yon": "asagi",
+   "vade": "2027 average",
+   "ozet": "Brent could average $85 a barrel in 2027, below Thursday's $89.66.",
+   "neden": "The agency expects Middle East production to recover and stocks to grow. The forecast was finished before this week's attacks.",
+   "kimDiyor": "US Energy Information Administration, 8 December",
+   "kaynak": {
+    "ad": "US Energy Information Administration",
+    "url": "https://www.eia.gov/outlooks/steo/"
+   }
+  },
+  {
+   "konu": "Gold",
+   "yon": "yukari",
+   "vade": "end of 2027",
+   "ozet": "Goldman Sachs sees $4,650 an ounce by the end of 2027, about a quarter above today's price. UBS and Societe Generale say $5,000.",
+   "neden": "Rising US rates have pushed gold down this year. The banks expect a recovery once those rises stop, and central banks keep buying.",
+   "kimDiyor": "Four large banks, late November. Bank of America is more careful: it sees gold averaging $3,500 in 2027 if oil reaches $150",
+   "kaynak": {
+    "ad": "investingLive, comparing four banks",
+    "url": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+   }
+  },
+  {
+   "konu": "The dollar",
+   "yon": "asagi",
+   "vade": "next 12 months",
+   "ozet": "Currency experts see the euro at $1.14 in a year, from $1.07 now. That would mean a weaker dollar.",
+   "neden": "US rates may reach their peak by then. But most of the same experts say the dollar is more likely to surprise with strength in the next three months.",
+   "kimDiyor": "Reuters poll of currency strategists, 1 December",
+   "kaynak": {
+    "ad": "Reuters poll via Kitco",
+    "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/resurgent-us-dollar-pushes-fx-forecasters-weakness-calls-further-2027"
+   }
+  },
+  {
+   "konu": "Homes in the United States",
+   "yon": "yukari",
+   "vade": "2027",
+   "ozet": "Prices may rise about 1.2%. That is less than inflation, so in real terms homes would get slightly cheaper.",
+   "neden": "With mortgage rates near 7%, many families cannot buy, and more homes wait for a buyer.",
+   "kimDiyor": "Realtor.com, 2 December. It expects mortgage rates to average 6.9% and inflation to be 2.9%",
+   "kaynak": {
+    "ad": "Realtor.com 2027 forecast",
+    "url": "https://www.prnewswire.com/news-releases/realtorcom-2027-housing-forecast-market-balance-will-tilt-toward-buyers-but-affordability-expected-to-lag-302954559.html"
+   }
+  }
+ ],
+ "ders": {
+  "no": 1,
+  "id": "where-your-money-actually-goes",
+  "seviye": 1,
+  "baslik": "Where does your money actually go?",
+  "ozet": "Before you change anything, watch. One month of honest notes will teach you more than any budget.",
+  "paragraflar": [
+   "Ask someone what they earn and you get an exact number. Ask what they spend and you get a guess. The guess is nearly always too low, because we remember the rent and forget the small things.",
+   "So for one month, write down everything. A notebook is fine, your bank app is fine. Do not try to save yet. If you change your habits while you are measuring them, you measure somebody else.",
+   "At the end, put every payment into one of three groups: things you must pay, things you chose, and things you cannot explain. The third group is usually where the surprise is."
+  ],
+  "ornek": {
+   "baslik": "An example",
+   "metin": "Say $4,200 comes in each month. Rent is $1,450, food $620, transport $380, bills $410 and a loan $300. That makes $3,160, so $1,040 should be left. But only $250 was saved. Where did the other $790 go? Over a year that is $9,480."
+  },
+  "bugun": "Open your bank app and read the last ten payments. Say out loud what each one was for. Count how many you had forgotten.",
+  "kaynak": {
+   "ad": "US Consumer Financial Protection Bureau",
+   "url": "https://www.consumerfinance.gov/about-us/blog/budgeting-how-to-create-a-budget-and-stick-with-it/"
+  }
+ },
+ "karikatur": {
+  "baslik": "Only a dip",
+  "altyazi": "“The analysts say it is only a dip, sir.”",
+  "dayanak": "The S&P 500 nearly lost its whole 2026 gain this week, before two days of buying.",
+  "cizim": "Inside a grand drawing room that is flooding, water up to the seat of the armchair. Mr. Ashford sits calmly in the armchair reading a newspaper. Hobbs the butler stands beside him knee-deep in water, holding a silver tray with a teacup. A goldfish swims past.",
+  "karakterler": [
+   "ashford",
+   "hobbs"
+  ]
+ },
+ "koseYazilari": [
+  {
+   "kose": "The Morning Note",
+   "imza": "The Editors",
+   "baslik": "You do not have to answer the door",
+   "ilham": {
+    "kisi": "Warren Buffett",
+    "kim": "then chairman of Berkshire Hathaway",
+    "ne": "his 1987 letter to shareholders, where he retells Ben Graham's story of Mr. Market.",
+    "kaynak": {
+     "ad": "Berkshire Hathaway 1987 letter",
+     "url": "https://www.berkshirehathaway.com/letters/1987.html"
+    }
+   },
+   "paragraflar": [
+    "Warren Buffett once described the stock market as a business partner called Mr. Market. Every day he knocks and names a price. Some days he is cheerful and the price is high. Other days he sees only trouble, and he would sell you everything for very little.",
+    "This week he knocked in both moods. On Tuesday the year's gains were nearly gone. By Thursday he was cheerful again. Did the companies change that much in two days? Probably not. He did.",
+    "Buffett's line is worth keeping: “Mr. Market is there to serve you, not to guide you.” You can listen to the price and do nothing. He will be back tomorrow."
+   ]
+  },
+  {
+   "kose": "The Market Compass",
+   "imza": "The Markets Desk",
+   "baslik": "Is this the last one?",
+   "ilham": {
+    "kisi": "Mark Wall",
+    "kim": "chief European economist at Deutsche Bank",
+    "ne": "his view, given to CNBC, that Thursday's rise could be the last in Europe's current cycle.",
+    "kaynak": {
+     "ad": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    }
+   },
+   "paragraflar": [
+    "Everyone asks how high rates will go. A better question may be when they stop. Mark Wall of Deutsche Bank thinks Europe may already be there. He sees no clear sign that dear energy is pushing up everything else, and an economy without much energy of its own.",
+    "The European Central Bank does not promise that. It says it will look at the numbers at each meeting. So watch two things in January: the price of oil, and whether prices other than energy start to move. If they stay calm, he could be right."
+   ]
+  }
+ ],
+ "senaryolar": {
+  "olumlu": [
+   "Shipping in the Gulf gets safer and oil falls back. Pressure on prices eases, and central banks can stop raising rates.",
+   "The rebound in shares holds into January, and people's savings end the year a little higher."
+  ],
+  "olumsuz": [
+   "The attacks go on and oil stays dear. Rates could then rise further in Europe, Britain and America.",
+   "The two good days turn out to be only a pause, and shares return to the lows of early this week."
+  ],
+  "riskler": "Everything in this issue leads back to one narrow strait. When so many prices depend on one place, forecasts are worth less than usual. Ours and everybody else's.",
+  "uyari": "These are scenarios, not predictions. This is not investment advice."
+ },
+ "ajanda": [
+  {
+   "gun": "Friday, 18 Dec",
+   "olay": "Bank of Japan interest rate decision",
+   "onem": "yuksek"
+  },
+  {
+   "gun": "Wednesday, 23 Dec",
+   "olay": "United States: third-quarter growth, final reading, and November income and spending",
+   "onem": "yuksek"
+  },
+  {
+   "gun": "Wednesday, 23 Dec",
+   "olay": "The new European Central Bank rates take effect",
+   "onem": "orta"
+  },
+  {
+   "gun": "Tuesday, 12 Jan",
+   "olay": "US energy agency publishes its next oil price outlook",
+   "onem": "orta"
+  }
+ ],
+ "sozluk": [
+  {
+   "terim": "Basis point",
+   "aciklama": "One hundredth of a percent. When a bank raises its rate by 25 basis points, it goes up by a quarter of a percent."
+  },
+  {
+   "terim": "Deposit facility rate",
+   "aciklama": "What the European Central Bank pays banks that leave money with it overnight. It is the rate people mean when they say the ECB raised rates."
+  },
+  {
+   "terim": "Brent crude",
+   "aciklama": "Oil from the North Sea whose price is used as the reference for most of the oil sold in the world."
+  }
+ ],
+ "teyitNotlari": [
+  "US share prices are from Wednesday's close. New York was still trading when this issue was prepared.",
+  "Reports differ on the number of tankers attacked. CNBC counted at least five from British maritime reports, Reuters at least eight. We used the later and higher count.",
+  "The gold forecasts are from a report comparing the banks in late November. We did not see the banks' own papers, and some may have changed their numbers since.",
+  "The price of gold differs slightly between sources, by about 0.6% at the time of writing.",
+  "The euro area energy figure of 17.9% is from Eurostat, as reported by CNBC."
+ ],
+ "kaynaklar": [
+  {
+   "baslik": "CNBC: US stock market report",
+   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+  },
+  {
+   "baslik": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+  },
+  {
+   "baslik": "The Irish Times",
+   "url": "https://www.irishtimes.com/business/2026/12/17/european-shares-rally-as-tech-stocks-gain-and-investors-digest-ecb-hike/"
+  },
+  {
+   "baslik": "CNBC quotes: STOXX 600",
+   "url": "https://www.cnbc.com/quotes/.STOXX"
+  },
+  {
+   "baslik": "CNBC quotes: Nikkei 225",
+   "url": "https://www.cnbc.com/quotes/.N225"
+  },
+  {
+   "baslik": "Squawk News",
+   "url": "https://squawknews.com/news/1082476-asian-markets-close-nikkei-3-0-hang-seng-0-4-shanghai-0-2-kospi-2-3"
+  },
+  {
+   "baslik": "CNBC quotes: Shanghai Composite",
+   "url": "https://www.cnbc.com/quotes/.SSEC"
+  },
+  {
+   "baslik": "CNBC: oil prices and tanker attacks",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+  },
+  {
+   "baslik": "Al Jazeera, citing Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+  },
+  {
+   "baslik": "gold-api.com",
+   "url": "https://gold-api.com"
+  },
+  {
+   "baslik": "CoinGecko, PAX Gold",
+   "url": "https://www.coingecko.com/en/coins/pax-gold"
+  },
+  {
+   "baslik": "CoinGecko: Bitcoin",
+   "url": "https://www.coingecko.com/en/coins/bitcoin"
+  },
+  {
+   "baslik": "Coinbase: Bitcoin",
+   "url": "https://www.coinbase.com/price/bitcoin"
+  },
+  {
+   "baslik": "CoinGecko: Ethereum",
+   "url": "https://www.coingecko.com/en/coins/ethereum"
+  },
+  {
+   "baslik": "Coinbase: Ethereum",
+   "url": "https://www.coinbase.com/price/ethereum"
+  },
+  {
+   "baslik": "US Treasury",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "baslik": "European Central Bank: reference exchange rates",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "baslik": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  },
+  {
+   "baslik": "CNBC: central bank decisions",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+  },
+  {
+   "baslik": "European Commission: EU and India trade agreement",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+  },
+  {
+   "baslik": "CNBC: India's trade deals",
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+  },
+  {
+   "baslik": "The Nation Thailand",
+   "url": "https://www.nationthailand.com/news/world/40074498"
+  },
+  {
+   "baslik": "Jiji Press",
+   "url": "https://jen.jiji.com/business/economy/2026121001130/"
+  },
+  {
+   "baslik": "BBC: Nigeria power cuts",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+  },
+  {
+   "baslik": "Al Jazeera: Nigeria blackout",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours"
+  },
+  {
+   "baslik": "World Trade Organization",
+   "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
+  },
+  {
+   "baslik": "Al Jazeera: US vote on Chinese cars",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+  },
+  {
+   "baslik": "BBC: US vote on Chinese vehicles",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+  },
+  {
+   "baslik": "European Commission: TikTok decision",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+  },
+  {
+   "baslik": "BBC: TikTok fine",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+  },
+  {
+   "baslik": "NPR",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+  },
+  {
+   "baslik": "DW",
+   "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710"
+  },
+  {
+   "baslik": "US Energy Information Administration",
+   "url": "https://www.eia.gov/outlooks/steo/"
+  },
+  {
+   "baslik": "investingLive, comparing four banks",
+   "url": "https://investinglive.com/commodities/gold-s-road-back-to-5-000-four-big-banks-bet-on-recovery-but-the-fed-sets-the-pace/"
+  },
+  {
+   "baslik": "Reuters poll via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/resurgent-us-dollar-pushes-fx-forecasters-weakness-calls-further-2027"
+  },
+  {
+   "baslik": "Realtor.com 2027 forecast",
+   "url": "https://www.prnewswire.com/news-releases/realtorcom-2027-housing-forecast-market-balance-will-tilt-toward-buyers-but-affordability-expected-to-lag-302954559.html"
+  },
+  {
+   "baslik": "US Consumer Financial Protection Bureau",
+   "url": "https://www.consumerfinance.gov/about-us/blog/budgeting-how-to-create-a-budget-and-stick-with-it/"
+  },
+  {
+   "baslik": "Berkshire Hathaway 1987 letter",
+   "url": "https://www.berkshirehathaway.com/letters/1987.html"
+  },
+  {
+   "baslik": "European Central Bank: decision of 17 December",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "baslik": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "baslik": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
+  },
+  {
+   "baslik": "US Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/schedule"
+  }
+ ]
+}

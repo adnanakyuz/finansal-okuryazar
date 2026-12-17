@@ -2,7 +2,7 @@
 // ve GitHub Actions yayını durdurur; okur hatalı sayıyı hiç görmez.
 // Kullanım: node scripts/dogrula.mjs            → hepsini denetle
 //           node scripts/dogrula.mjs 2026-10-18 → yalnızca o günü denetle (arşiv yine kontrol edilir)
-import { readdir, readFile } from "node:fs/promises";
+import { access, readdir, readFile } from "node:fs/promises";
 import { dogrula } from "../sema.js";
 
 const KLASOR = new URL("../sayilar/", import.meta.url);
@@ -13,7 +13,12 @@ const yaz = (isaret, m) => console.log(`${isaret} ${m}`);
 
 const sayiNo = new Map();
 const sozlukGecmisi = []; // [tarih, terim] — son 30 günde aynı terim tekrar etmesin diye
-const kucuk = (s) => String(s || "").toLocaleLowerCase("tr-TR").trim();
+const kucuk = (s) => String(s || "").toLowerCase().trim();
+const M = JSON.parse(await readFile(new URL("../mufredat.json", import.meta.url), "utf8")).dersler;
+const R = await readFile(new URL("../veri/rakamlar.json", import.meta.url), "utf8").then(JSON.parse).catch(() => null);
+const dersGecmisi = new Map(); // ders.id → ilk çıktığı tarih (dersler hiçbir zaman tekrar etmez)
+let sonDers = 0;
+const cizimGecmisi = new Map(); // karikatür dosyası → kullanıldığı tarih (aynı çizim iki kez basılmaz)
 for (const f of dosyalar) {
   const tarih = f.slice(0, 10);
   let d;
@@ -22,9 +27,41 @@ for (const f of dosyalar) {
   sayiNo.set(tarih, d.sayi);
   const oncekiTerimler = sozlukGecmisi.filter(([t]) => (Date.parse(tarih) - Date.parse(t)) / 864e5 <= 30).map(([, x]) => x);
   for (const s of Array.isArray(d.sozluk) ? d.sozluk : []) sozlukGecmisi.push([tarih, kucuk(s?.terim)]);
+  const oncekiDers = sonDers, dersTekrar = dersGecmisi.get(d.ders?.id);
+  if (d.ders?.id && !dersTekrar) dersGecmisi.set(d.ders.id, tarih);
+  if (Number.isInteger(d.ders?.no)) sonDers = d.ders.no;
+  const cizimTekrar = cizimGecmisi.get(d.karikatur?.gorsel);
+  if (d.karikatur?.gorsel && !cizimTekrar) cizimGecmisi.set(d.karikatur.gorsel, tarih);
   if (hedef && tarih !== hedef) continue;
   const { hatalar, uyarilar } = dogrula(d);
   for (const s of Array.isArray(d.sozluk) ? d.sozluk : []) if (oncekiTerimler.includes(kucuk(s?.terim))) uyarilar.push(`sozluk: "${s.terim}" son 30 gün içinde zaten açıklandı, başka bir terim seçin`);
+  // Doğruluk: "anahtar" taşıyan piyasa kalemleri, o sabah makineyle çekilen rakamla karşılaştırılır.
+  // Ertesi sabah rakamlar.json yenilendiğinde eski sayı yeni rakamlarla karşılaştırılmasın diye
+  // dosya, sayının gününden en çok 6 saat önce ve ertesi günün ilk çekiminden (04.37 UTC) önce alınmış olmalı.
+  const yas = R ? (Date.parse(R.olusturma) - Date.parse(tarih + "T00:00:00Z")) / 36e5 : NaN;
+  if (R && tarih === dosyalar.at(-1).slice(0, 10) && yas >= -6 && yas < 28.5) {
+    let bakilan = 0;
+    for (const m of Array.isArray(d.piyasalar) ? d.piyasalar : []) {
+      if (!m?.anahtar) continue;
+      const k = R.kalemler?.[m.anahtar];
+      if (!k) { hatalar.push(`piyasalar "${m.ad}": veri/rakamlar.json içinde "${m.anahtar}" yok`); continue; }
+      const v = Number(String(m.deger).replace(/[^\d.-]/g, ""));
+      const sinir = k.birim === "%" ? 0.15 : Math.abs(k.deger) * (/^(btc|eth)/.test(m.anahtar) ? 0.06 : 0.025);
+      if (!(Math.abs(v - k.deger) <= sinir)) hatalar.push(`piyasalar "${m.ad}": yazılan ${m.deger}, otomatik çekilen ${k.deger}; fark çok büyük`);
+      bakilan++;
+    }
+    if (bakilan < 5) hatalar.push(`piyasalar: en az 5 kalem "anahtar" ile otomatik rakamlara bağlanmalı (şu an ${bakilan})`);
+  } else if (!hedef || tarih === hedef) uyarilar.push("rakamlar veri/rakamlar.json ile karşılaştırılmadı (dosya bu sayının gününe ait değil)");
+  if (d.ders) {
+    const beklenen = M[oncekiDers];
+    if (d.ders.no !== oncekiDers + 1) hatalar.push(`ders.no: sıradaki ders ${oncekiDers + 1} olmalı (şu an ${d.ders.no})`);
+    if (beklenen && (d.ders.id !== beklenen.id || d.ders.seviye !== beklenen.seviye)) hatalar.push(`ders: müfredatta sıradaki ders "${beklenen.id}" (seviye ${beklenen.seviye}), bu sayıda "${d.ders.id}" var`);
+    if (dersTekrar) hatalar.push(`ders: "${d.ders.id}" ${dersTekrar} sayısında zaten işlendi`);
+  }
+  if (cizimTekrar) hatalar.push(`karikatur.gorsel: ${d.karikatur.gorsel} ${cizimTekrar} sayısında zaten kullanıldı`);
+  if (d.karikatur?.gorsel && !/^https:/.test(d.karikatur.gorsel)) {
+    try { await access(new URL("../" + d.karikatur.gorsel, import.meta.url)); } catch { hatalar.push(`karikatur.gorsel: ${d.karikatur.gorsel} dosyası yok`); }
+  }
   if (d.tarih !== tarih) hatalar.push(`tarih alanı (${d.tarih}) dosya adıyla (${tarih}) aynı değil`);
   for (const h of hatalar) yaz("✗", `${f}: ${h}`);
   for (const u of uyarilar) yaz("!", `${f}: ${u}`);

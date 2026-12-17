@@ -6,7 +6,7 @@ name: Yayınla
 
 on:
   push:
-    branches: [main, "claude/**"]
+    branches: [main, "claude/**", "!claude/data-**"]
   workflow_dispatch:
 
 permissions:
@@ -61,7 +61,8 @@ jobs:
       - name: Yalnızca okura gidecek dosyaları topla
         run: |
           mkdir _site
-          cp -r index.html sema.js karikatur.js grafik.js sw.js manifest.webmanifest ikonlar sayilar _site/
+          cp -r index.html sema.js grafik.js sw.js manifest.webmanifest coin.webp coin_spin.webm karikatur sayilar _site/
+          mkdir -p _site/ikonlar && cp ikonlar/ikon-*.png _site/ikonlar/
           mkdir -p _site/veri && cp veri/gecmis.json _site/veri/ 2>/dev/null || true
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5

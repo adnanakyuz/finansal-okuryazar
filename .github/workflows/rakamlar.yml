@@ -1,23 +1,32 @@
-# Her sabah 06.00 civarı (İstanbul):
-#  1. Ücretsiz kaynaklardan kur, altın ve kripto rakamlarını çeker → veri/rakamlar.json
-#  2. Ücretsiz haber akışlarından (RSS) son 72 saatin haberlerini çeker → veri/haberler.json
-#  3. Son 90 günün fiyat geçmişini çeker → veri/gecmis.json (Piyasalar sayfasındaki grafikler)
-# Yazı işleri 07.00'de bu iki dosyayı kaynak olarak kullanır (bulut ortamı haber sitelerini açamasa da).
+# Sabah verisi: rakamlar (veri/rakamlar.json), haber havuzu (veri/haberler.json), grafik geçmişi (veri/gecmis.json).
+# GitHub'ın saatli görevleri saatlerce gecikebiliyor (17 Aralık 2026'da 6 saat gecikti, sayı çıkmadı). Bu yüzden:
+#  1. Sabaha birkaç ayrı saat kondu.
+#  2. Yazar veriyi eski bulursa claude/data-GÜN adlı dalı gönderir; veri hemen çekilir, dal silinir.
 name: Rakamları ve haberleri çek
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # 03.00 UTC = 06.00 İstanbul (GitHub bazen 10-30 dk gecikir)
+    - cron: "37 4,6,8 * * *"
+    - cron: "23 9 * * *"
+  push:
+    branches: ["claude/data-**"]
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: veri
+  cancel-in-progress: false
+
 jobs:
   cek:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -33,7 +42,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add veri/rakamlar.json veri/haberler.json veri/gecmis.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Günün rakamları ve haberleri $(TZ=Europe/Istanbul date +%F)"
-          git pull --rebase
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Data $(date -u +'%F %H:%M') UTC"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: İstek dalını sil
+        if: always() && startsWith(github.ref, 'refs/heads/claude/data-')
+        run: git push origin --delete "${GITHUB_REF_NAME}" || true

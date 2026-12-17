@@ -1,77 +1,103 @@
-// Ücretsiz ve anahtarsız resmî/açık kaynaklardan günün rakamlarını çeker, veri/rakamlar.json'a yazar.
-// Sabah yazı işleri bu dosyayı "birinci kaynak" olarak kullanır; ikinci kaynakla teyit eder.
+// Ücretsiz ve anahtarsız resmî/açık kaynaklardan günün GLOBAL rakamlarını çeker, veri/rakamlar.json'a yazar.
+// Sabah yazı işleri bu dosyayı "birinci kaynak" olarak kullanır; scripts/dogrula.mjs de sayıdaki rakamları buradan denetler.
 // Bir kaynak çökerse diğerleri yine yazılır, çöken kaynak "hatalar" listesine düşer.
 //
-// Kaynaklar (17 Ekim 2026'da denendi, hiçbiri anahtar istemiyor):
-//   TCMB günlük kurlar   https://www.tcmb.gov.tr/kurlar/today.xml      (iş günleri ~15.30'da güncellenir)
-//   Frankfurter (ECB)    https://api.frankfurter.dev/v1/latest          (iş günleri ~17.00 CET)
-//   CoinGecko            https://api.coingecko.com/api/v3/simple/price  (ücretsiz, dakikada birkaç istek sınırı)
-//   gold-api.com         https://api.gold-api.com/price/XAU             (ons altın/gümüş, anlık)
+// Kaynaklar (17 Aralık 2026'da denendi, hiçbiri anahtar istemiyor):
+//   ABD Hazinesi   günlük getiri eğrisi (2, 10, 30 yıl)      NY Fed   efektif faiz ve Fed hedef aralığı
+//   ECB            mevduat faizi                              BLS      ABD enflasyonu ve işsizliği
+//   Frankfurter    ECB referans kurları (iş günleri)          CoinGecko  Bitcoin, Ethereum
+//   gold-api.com   ons altın ve gümüş (anlık)
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { hazineSerisi } from "./hazine.mjs";
 
 const DOSYA = new URL("../veri/rakamlar.json", import.meta.url);
-const ONS_GRAM = 31.1034768;
 const zaman = new Date().toISOString();
-const sonuc = { olusturma: zaman, not: "Otomatik çekildi. Değişimler bir önceki çalıştırmaya göredir.", kalemler: {}, hatalar: [] };
+const sonuc = { olusturma: zaman, not: "Automatic. 'degisim' is against the previous business day where 'oncekiGun' is given, otherwise against the previous run or 24 hours; see 'degisimTuru'.", kalemler: {}, hatalar: [] };
 
 let onceki = {};
-try { onceki = JSON.parse(await readFile(DOSYA, "utf8")).kalemler || {}; } catch {}
+try { onceki = JSON.parse(await readFile(DOSYA, "utf8")); } catch {}
 
 async function getir(url, tur = "json") {
-  const r = await fetch(url, { headers: { "User-Agent": "finansal-okuryazar/1.0 (+github pages)" }, signal: AbortSignal.timeout(20000) });
+  const r = await fetch(url, { headers: { "User-Agent": "mr-wealth-daily/1.0" }, signal: AbortSignal.timeout(25000) });
   if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
   return tur === "json" ? r.json() : r.text();
 }
-
+const yuvarla = (v, b) => Number(v.toFixed(b));
 function ekle(anahtar, ad, deger, birim, kaynak, url, ek = {}) {
   if (typeof deger !== "number" || !isFinite(deger)) throw new Error(`${ad}: geçersiz değer`);
-  const eski = onceki[anahtar]?.deger;
-  const degisimYuzde = typeof eski === "number" && eski ? Number((((deger - eski) / eski) * 100).toFixed(2)) : null;
-  sonuc.kalemler[anahtar] = { ad, deger: Number(deger.toFixed(4)), birim, kaynak, url, zaman, degisimYuzde, ...ek };
+  sonuc.kalemler[anahtar] = { ad, deger: yuvarla(deger, 4), birim, kaynak, url, ...ek };
 }
+const yuzde = (yeni, eski) => yuvarla(((yeni - eski) / eski) * 100, 2);
+async function dene(ad, is) { try { await is(); } catch (e) { sonuc.hatalar.push(`${ad}: ${e.message}`); } }
 
-async function dene(ad, is) {
-  try { await is(); } catch (e) { sonuc.hatalar.push(`${ad}: ${e.message}`); }
-}
+await Promise.all([
+  dene("Frankfurter", async () => {
+    const bas = new Date(Date.now() - 10 * 864e5).toISOString().slice(0, 10);
+    const j = await getir(`https://api.frankfurter.dev/v1/${bas}..?base=USD&symbols=EUR,JPY,GBP,CNY,INR,CHF`);
+    const g = Object.keys(j.rates).sort(), son = j.rates[g.at(-1)], once = j.rates[g.at(-2)];
+    const kur = (anahtar, ad, f, birim) => ekle(anahtar, ad, f(son), birim, "European Central Bank reference rates (via Frankfurter)", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", { gun: g.at(-1), oncekiGun: g.at(-2), degisim: yuzde(f(son), f(once)), degisimTuru: "% vs previous business day" });
+    kur("eurusd", "Euro in dollars", (r) => 1 / r.EUR, "$");
+    kur("gbpusd", "Pound in dollars", (r) => 1 / r.GBP, "$");
+    kur("usdjpy", "Dollar in yen", (r) => r.JPY, "");
+    kur("usdcny", "Dollar in yuan", (r) => r.CNY, "");
+    kur("usdinr", "Dollar in rupees", (r) => r.INR, "");
+    kur("usdchf", "Dollar in Swiss francs", (r) => r.CHF, "");
+  }),
+  dene("US Treasury", async () => {
+    const s = await hazineSerisi(40);
+    const son = s.at(-1), once = s.at(-2);
+    for (const [k, ad] of [["us2y", "US 2-year yield"], ["us10y", "US 10-year yield"], ["us30y", "US 30-year yield"]])
+      ekle(k, ad, son[k], "%", "US Department of the Treasury", "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve", { gun: son.gun, oncekiGun: once.gun, degisim: yuvarla(son[k] - once[k], 2), degisimTuru: "points vs previous business day" });
+  }),
+  dene("NY Fed", async () => {
+    const r = (await getir("https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json")).refRates[0];
+    ekle("fed_faiz", "Effective federal funds rate", r.percentRate, "%", "Federal Reserve Bank of New York", "https://www.newyorkfed.org/markets/reference-rates/effr", { gun: r.effectiveDate, hedefAralik: `${r.targetRateFrom.toFixed(2)}–${r.targetRateTo.toFixed(2)}%` });
+  }),
+  dene("ECB", async () => {
+    const csv = (await getir("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=csvdata&detail=dataonly", "text")).trim().split(/\r?\n/);
+    const b = csv[0].split(","), v = csv[1].split(",");
+    ekle("ecb_faiz", "ECB deposit facility rate", Number(v[b.indexOf("OBS_VALUE")]), "%", "European Central Bank", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html", { gun: v[b.indexOf("TIME_PERIOD")] });
+  }),
+  dene("BLS", async () => {
+    const seri = async (id) => { const j = await getir(`https://api.bls.gov/publicAPI/v1/timeseries/data/${id}`); if (j.status !== "REQUEST_SUCCEEDED") throw new Error(`${id}: ${j.status}`); return j.Results.series[0].data.filter((x) => /^M(0\d|1[0-2])$/.test(x.period) && isFinite(Number(x.value))); };
+    const tufe = await seri("CUUR0000SA0"), son = tufe[0], gecen = tufe.find((x) => x.period === son.period && Number(x.year) === Number(son.year) - 1);
+    if (!gecen) throw new Error("CPI: bir yıl öncesi yok");
+    ekle("us_enflasyon", "US inflation, 12 months (CPI)", yuvarla((Number(son.value) / Number(gecen.value) - 1) * 100, 1), "%", "US Bureau of Labor Statistics", "https://www.bls.gov/cpi/", { donem: `${son.periodName} ${son.year}` });
+    const iss = (await seri("LNS14000000"))[0];
+    ekle("us_issizlik", "US unemployment rate", Number(iss.value), "%", "US Bureau of Labor Statistics", "https://www.bls.gov/cps/", { donem: `${iss.periodName} ${iss.year}` });
+  }),
+  dene("CoinGecko", async () => {
+    const j = await getir("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true");
+    for (const [k, id, ad] of [["btc", "bitcoin", "Bitcoin"], ["eth", "ethereum", "Ethereum"]])
+      ekle(k, ad, j[id].usd, "$", "CoinGecko", `https://www.coingecko.com/en/coins/${id}`, { zaman, degisim: yuvarla(j[id].usd_24h_change, 2), degisimTuru: "% over 24 hours" });
+  }),
+  ...[["gold", "XAU", "Gold, per ounce"], ["silver", "XAG", "Silver, per ounce"]].map(([k, kod, ad]) => dene(ad, async () => {
+    const x = await getir(`https://api.gold-api.com/price/${kod}`);
+    // Veri günde birkaç kez çekilir: son 30 saatin fiyatları "izler"de tutulur, 24 saate en yakın olanla
+    // (20-30 saat arası) karşılaştırılır. Böylesi yoksa değişim yazılmaz (yanlış rakam olmasın).
+    const saat = (t) => (Date.parse(zaman) - Date.parse(t)) / 36e5, eski = onceki.kalemler?.[k];
+    const izler = [...(eski?.izler || (eski?.zaman ? [{ zaman: eski.zaman, deger: eski.deger }] : [])), { zaman: x.updatedAt, deger: x.price }]
+      .filter((i, n, l) => saat(i.zaman) < 30 && l.findIndex((j) => j.zaman === i.zaman) === n);
+    const dun = izler.filter((i) => saat(i.zaman) > 20).sort((p, q) => Math.abs(saat(p.zaman) - 24) - Math.abs(saat(q.zaman) - 24))[0];
+    ekle(k, ad, x.price, "$", "gold-api.com", "https://gold-api.com", { zaman: x.updatedAt, ...(dun ? { degisim: yuzde(x.price, dun.deger), degisimTuru: "% over about 24 hours" } : {}), izler });
+  })),
+]);
 
-await dene("TCMB", async () => {
-  const xml = await getir("https://www.tcmb.gov.tr/kurlar/today.xml", "text");
-  const tarih = xml.match(/Tarih="([\d.]+)"/)?.[1];
-  for (const kod of ["USD", "EUR", "GBP"]) {
-    const blok = xml.match(new RegExp(`<Currency[^>]*Kod="${kod}"[\\s\\S]*?</Currency>`))?.[0];
-    if (!blok) throw new Error(`${kod} bulunamadı`);
-    const al = Number(blok.match(/<ForexBuying>([\d.]+)</)?.[1]);
-    const sat = Number(blok.match(/<ForexSelling>([\d.]+)</)?.[1]);
-    ekle(`tcmb_${kod.toLowerCase()}`, `${kod}/TRY (TCMB döviz satış)`, sat, "TL", "TCMB gösterge kuru", "https://www.tcmb.gov.tr/kurlar/today.xml", { alis: al, bultenTarihi: tarih });
-  }
+// İkinci kaynak: resmî olmayan rakamlar (altın, gümüş, kripto) başka bir piyasayla karşılaştırılır.
+// Fark %2'yi geçerse rakam dosyadan ÇIKARILIR: yanlış bilgi yerine eksik bilgi.
+const ikinci = async (k, ad, url, al) => dene(`${k} ikinci kaynak`, async () => {
+  const x = sonuc.kalemler[k]; if (!x) return;
+  const v = Number(al(await getir(url)));
+  if (!isFinite(v) || !v) throw new Error("ikinci kaynak değer vermedi");
+  const fark = yuzde(v, x.deger);
+  if (Math.abs(fark) > 2) { delete sonuc.kalemler[k]; throw new Error(`kaynaklar uyuşmuyor (${x.deger} / ${v}), rakam çıkarıldı`); }
+  x.ikinciKaynak = { ad, url: { btc: "https://www.coinbase.com/price/bitcoin", eth: "https://www.coinbase.com/price/ethereum", gold: "https://www.coingecko.com/en/coins/pax-gold" }[k], deger: v, farkYuzde: fark };
 });
-
-await dene("Frankfurter", async () => {
-  const j = await getir("https://api.frankfurter.dev/v1/latest?base=USD&symbols=TRY,EUR");
-  ekle("ecb_usdtry", "USD/TRY (ECB referans)", j.rates.TRY, "TL", "Avrupa Merkez Bankası (Frankfurter)", "https://www.frankfurter.app", { gun: j.date });
-  ekle("ecb_eurusd", "EUR/USD (ECB referans)", 1 / j.rates.EUR, "$", "Avrupa Merkez Bankası (Frankfurter)", "https://www.frankfurter.app", { gun: j.date });
-});
-
-await dene("CoinGecko", async () => {
-  const j = await getir("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd,try&include_24hr_change=true");
-  ekle("btc_usd", "Bitcoin", j.bitcoin.usd, "$", "CoinGecko", "https://www.coingecko.com/tr/coins/bitcoin", { degisim24sYuzde: Number(j.bitcoin.usd_24h_change.toFixed(2)), tl: j.bitcoin.try });
-  ekle("eth_usd", "Ethereum", j.ethereum.usd, "$", "CoinGecko", "https://www.coingecko.com/tr/coins/ethereum", { degisim24sYuzde: Number(j.ethereum.usd_24h_change.toFixed(2)), tl: j.ethereum.try });
-});
-
-await dene("gold-api", async () => {
-  const xau = await getir("https://api.gold-api.com/price/XAU");
-  ekle("ons_altin", "Ons altın", xau.price, "$", "gold-api.com", "https://gold-api.com", { kaynakZamani: xau.updatedAt });
-  const xag = await getir("https://api.gold-api.com/price/XAG");
-  ekle("ons_gumus", "Ons gümüş", xag.price, "$", "gold-api.com", "https://gold-api.com", { kaynakZamani: xag.updatedAt });
-});
-
-// Gram altın: ons fiyatı × dolar kuru ÷ 31,10. Kuyumcu/Kapalıçarşı fiyatı birkaç TL farklı olabilir.
-await dene("Gram altın hesabı", async () => {
-  const ons = sonuc.kalemler.ons_altin?.deger;
-  const kur = sonuc.kalemler.ecb_usdtry?.deger ?? sonuc.kalemler.tcmb_usd?.deger;
-  if (!ons || !kur) throw new Error("ons altın veya dolar kuru yok, hesaplanamadı");
-  ekle("gram_altin", "Gram altın (hesaplanan)", (ons * kur) / ONS_GRAM, "TL", "Hesap: ons altın × USD/TRY ÷ 31,10", "https://gold-api.com", { hesap: true });
-});
+await Promise.all([
+  ikinci("btc", "Coinbase", "https://api.coinbase.com/v2/prices/BTC-USD/spot", (j) => j.data.amount),
+  ikinci("eth", "Coinbase", "https://api.coinbase.com/v2/prices/ETH-USD/spot", (j) => j.data.amount),
+  ikinci("gold", "CoinGecko (PAX Gold, one token per ounce)", "https://api.coingecko.com/api/v3/simple/price?ids=pax-gold&vs_currencies=usd", (j) => j["pax-gold"].usd),
+]);
 
 await mkdir(new URL("../veri/", import.meta.url), { recursive: true });
 await writeFile(DOSYA, JSON.stringify(sonuc, null, 2) + "\n");

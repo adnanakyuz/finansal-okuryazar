@@ -5,24 +5,48 @@
 import { writeFile, mkdir } from "node:fs/promises";
 
 const KAYNAKLAR = [
-  ["AA Ekonomi", "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"],
-  ["Bloomberg HT", "https://www.bloomberght.com/rss"],
-  ["NTV Ekonomi", "https://www.ntv.com.tr/ekonomi.rss"],
-  ["Habertürk Ekonomi", "https://www.haberturk.com/rss/ekonomi.xml"],
-  ["TRT Haber Ekonomi", "https://www.trthaber.com/ekonomi_articles.rss"],
-  ["Dünya", "https://www.dunya.com/rss"],
-  ["Ekonomim", "https://www.ekonomim.com/export/rss"],
-  ["CNBC-e", "https://www.cnbce.com/rss"],
-  ["Investing.com Türkiye", "https://tr.investing.com/rss/news.rss"],
-  ["BBC Türkçe", "https://feeds.bbci.co.uk/turkce/rss.xml"],
-  ["DW Türkçe", "https://rss.dw.com/rdf/rss-tur-all"],
-  ["CNBC (ABD)", "https://www.cnbc.com/id/10001147/device/rss/rss.html"],
-  ["BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"],
+  // [ad, adres, bölge, resmî mi]
+  ["CNBC Top News", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "North America"],
+  ["CNBC Economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html", "North America"],
+  ["CNBC Finance", "https://www.cnbc.com/id/10000664/device/rss/rss.html", "Global"],
+  ["CNBC Asia", "https://www.cnbc.com/id/19832390/device/rss/rss.html", "Asia"],
+  ["CNBC Europe", "https://www.cnbc.com/id/19794221/device/rss/rss.html", "Europe"],
+  ["CNBC Technology", "https://www.cnbc.com/id/19854910/device/rss/rss.html", "Global"],
+  ["CNBC Personal Finance", "https://www.cnbc.com/id/21324812/device/rss/rss.html", "North America"],
+  ["NPR Business", "https://feeds.npr.org/1006/rss.xml", "North America"],
+  ["BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml", "Global"],
+  ["BBC Technology", "https://feeds.bbci.co.uk/news/technology/rss.xml", "Global"],
+  ["BBC Asia", "https://feeds.bbci.co.uk/news/world/asia/rss.xml", "Asia"],
+  ["BBC Africa", "https://feeds.bbci.co.uk/news/world/africa/rss.xml", "Africa"],
+  ["BBC Latin America", "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml", "Latin America"],
+  ["BBC Middle East", "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml", "Middle East"],
+  ["DW Business", "https://rss.dw.com/rdf/rss-en-bus", "Europe"],
+  ["France 24 Business", "https://www.france24.com/en/business-tech/rss", "Europe"],
+  ["Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", "Middle East"],
+  ["Nikkei Asia", "https://asia.nikkei.com/rss/feed/nar", "Asia"],
+  ["Channel NewsAsia Business", "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936", "Asia"],
+  ["Economic Times India", "https://economictimes.indiatimes.com/rssfeedsdefault.cms", "Asia"],
+  ["ABC Australia Business", "https://www.abc.net.au/news/feed/51892/rss.xml", "Oceania"],
+  ["MercoPress", "https://en.mercopress.com/rss/", "Latin America"],
+  ["AllAfrica Business", "https://allafrica.com/tools/headlines/rdf/business/headlines.rdf", "Africa"],
+  ["TechCrunch", "https://techcrunch.com/feed/", "Global"],
+  ["Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml", "North America", true],
+  ["US Bureau of Economic Analysis", "https://apps.bea.gov/rss/rss.xml", "North America", true],
+  ["US Bureau of Labor Statistics", "https://www.bls.gov/feed/bls_latest.rss", "North America", true],
+  ["US SEC", "https://www.sec.gov/news/pressreleases.rss", "North America", true],
+  ["US EIA", "https://www.eia.gov/rss/todayinenergy.xml", "Global", true],
+  ["US FTC", "https://www.ftc.gov/feeds/press-release.xml", "North America", true],
+  ["European Central Bank", "https://www.ecb.europa.eu/rss/press.html", "Europe", true],
+  ["Bank of England", "https://www.bankofengland.co.uk/rss/news", "Europe", true],
+  ["Bank of Japan", "https://www.boj.or.jp/en/rss/whatsnew.xml", "Asia", true],
+  ["Reserve Bank of Australia", "https://www.rba.gov.au/rss/rss-cb-media-releases.xml", "Oceania", true],
+  ["BIS", "https://www.bis.org/doclist/all_pressrels.rss", "Global", true],
+  ["WTO", "https://www.wto.org/library/rss/latest_news_e.xml", "Global", true],
 ];
 const PENCERE_SAAT = 72;      // hafta sonu da kapsansın diye 3 gün
-const KAYNAK_BASI = 40;
+const KAYNAK_BASI = 25;
 
-const sonuc = { olusturma: new Date().toISOString(), not: `Son ${PENCERE_SAAT} saatin haberleri, ücretsiz RSS akışlarından otomatik çekildi.`, haberler: [], kaynaklar: [], hatalar: [] };
+const sonuc = { olusturma: new Date().toISOString(), not: `News from the last ${PENCERE_SAAT} hours, collected from free public feeds.`, haberler: [], kaynaklar: [], hatalar: [] };
 
 const varlik = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
 function temizle(s) {
@@ -52,25 +76,25 @@ function ayikla(xml) {
 
 const sinir = Date.now() - PENCERE_SAAT * 3600e3;
 const gorulen = new Set();
-for (const [ad, url] of KAYNAKLAR) {
-  try {
-    const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (finansal-okuryazar; +https://adnanakyuz.github.io/finansal-okuryazar/)" }, signal: AbortSignal.timeout(20000) });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const hepsi = ayikla(await r.text());
-    const taze = hepsi.filter((h) => !h.tarih || Date.parse(h.tarih) >= sinir).slice(0, KAYNAK_BASI);
-    let eklenen = 0;
-    for (const h of taze) {
-      const anahtar = h.url.replace(/[?#].*$/, "");
-      if (gorulen.has(anahtar)) continue;
-      gorulen.add(anahtar);
-      sonuc.haberler.push({ kaynak: ad, ...h });
-      eklenen++;
-    }
-    sonuc.kaynaklar.push({ ad, url, haber: eklenen });
-  } catch (e) {
-    sonuc.hatalar.push(`${ad}: ${e.message}`);
+// Kaynaklar aynı anda istenir, sonuçlar listedeki sırayla eklenir.
+const gelen = await Promise.allSettled(KAYNAKLAR.map(async ([, url]) => {
+  const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; mr-wealth-daily/1.0)" }, signal: AbortSignal.timeout(25000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return ayikla(await r.text());
+}));
+gelen.forEach((g, i) => {
+  const [ad, url, bolge, resmi] = KAYNAKLAR[i];
+  if (g.status === "rejected") { sonuc.hatalar.push(`${ad}: ${g.reason.message}`); return; }
+  let eklenen = 0;
+  for (const h of g.value.filter((h) => h.tarih && Date.parse(h.tarih) >= sinir)) {
+    const anahtar = h.url.replace(/[?#].*$/, "");
+    if (gorulen.has(anahtar) || eklenen >= KAYNAK_BASI) continue;
+    gorulen.add(anahtar);
+    sonuc.haberler.push({ kaynak: ad, bolge, ...(resmi ? { resmi: true } : {}), ...h });
+    eklenen++;
   }
-}
+  sonuc.kaynaklar.push({ ad, url, haber: eklenen });
+});
 sonuc.haberler.sort((a, b) => (b.tarih || "").localeCompare(a.tarih || ""));
 
 await mkdir(new URL("../veri/", import.meta.url), { recursive: true });

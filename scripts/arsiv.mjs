@@ -8,7 +8,7 @@ const dosyalar = (await readdir(KLASOR)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json
 const sayilar = [];
 for (const f of dosyalar) {
   const d = JSON.parse(await readFile(new URL(f, KLASOR), "utf8"));
-  sayilar.push({ tarih: d.tarih, tarihMetni: d.tarihMetni, sayi: d.sayi, baslik: d.manset?.baslik ?? "" });
+  sayilar.push({ tarih: d.tarih, tarihMetni: d.tarihMetni, sayi: d.sayi, baslik: d.manset?.baslik ?? "", ders: d.ders ? { no: d.ders.no, baslik: d.ders.baslik } : undefined });
 }
 
 await writeFile(new URL("index.json", KLASOR), JSON.stringify({ sayilar }, null, 2) + "\n");

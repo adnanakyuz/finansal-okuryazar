@@ -1,8 +1,8 @@
 {
-  "name": "finansal-okuryazar",
+  "name": "mr-wealth-daily",
   "private": true,
   "type": "module",
-  "description": "Her sabah çıkan ücretsiz günlük ekonomi gazetesi",
+  "description": "Free global daily money newspaper",
   "scripts": {
     "arsiv": "node scripts/arsiv.mjs",
     "dogrula": "node scripts/dogrula.mjs",

@@ -1,883 +1,505 @@
-<!doctype html>
-<html lang="tr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Finansal Okuryazar</title>
-<meta name="description" content="Paranın dilini sade Türkçeyle anlatan, her sabah çıkan ücretsiz günlük ekonomi gazetesi.">
-<meta name="theme-color" content="#FBFAF8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+<title>Mr. Wealth Daily</title>
+<meta name="description" content="Mr. Wealth Daily: the morning money briefing. World markets, economies and AI, explained in plain English. Every figure sourced. Not investment advice.">
+<meta name="theme-color" content="#131B29">
+<meta property="og:title" content="Mr. Wealth Daily">
+<meta property="og:description" content="Money, explained for people who make it. A new issue every morning.">
+<meta property="og:type" content="website">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="ikonlar/ikon.svg" type="image/svg+xml">
+<link rel="icon" href="ikonlar/ikon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="ikonlar/ikon-180.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Okuryazar">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,900&family=Source+Serif+4:opsz,wght@8..60,600..800&family=Inter:opsz,wght@14..32,400..700&family=Kalam:wght@700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Düzen: basılı günlük gazete. Künye ve kulaklar, kayan piyasa şeridi, numaralı sayfa menüsü,
-   her sayfanın başında folyo satırı, iki yana yaslı sütunlar, ince sütun çizgileri. */
+/* Mr. Wealth palette: charcoal navy, champagne gold, ivory; gains emerald, losses muted burgundy. */
 :root{
-  --paper:#FBFAF8; --paper-2:#F0EFEB; --ink:#16181D; --ink-2:#4A4C52; --muted:#76777C;
-  --rule:#16181D; --hair:#D6D4CF; --accent:#B3121B; --up:#1C7A49; --down:#B3121B; --flat:#76777C;
-  --box:#FFFFFF; --olcek:1;
-  --f-logo:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
-  --f-display:"Source Serif 4", Georgia, "Times New Roman", serif;
-  --f-body:"Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --f-ui:"Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --bg:#131B29; --bg2:#1A2436; --bg3:#202C40;
+  --ivory:#ECE4D3; --ivory2:#D6CEBD; --dim:#A7A091;
+  --gold:#CBAE74; --gold2:#E2CC9C; --rule:rgba(203,174,116,.32); --hair:rgba(203,174,116,.16);
+  --up:#3E9A72; --down:#C0606E; --flat:#A7A091;
+  --serif:"Playfair Display",Georgia,serif; --sans:Inter,system-ui,sans-serif;
+  --olcek:1;
+  /* names used by grafik.js */
+  --ink:var(--gold); --ink-2:var(--ivory2); --paper:var(--bg); --box:var(--bg2); --muted:var(--dim); --accent:var(--gold); --f-ui:var(--sans);
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#121316; --paper-2:#1B1C20; --ink:#ECEAE5; --ink-2:#BEBCB6; --muted:#8E8D89;
-  --rule:#ECEAE5; --hair:#34353A; --accent:#FF5B5F; --up:#4CC38A; --down:#FF6B6E; --flat:#8E8D89; --box:#1A1B1F; color-scheme:dark }}
-:root[data-theme="dark"]{
-  --paper:#121316; --paper-2:#1B1C20; --ink:#ECEAE5; --ink-2:#BEBCB6; --muted:#8E8D89;
-  --rule:#ECEAE5; --hair:#34353A; --accent:#FF5B5F; --up:#4CC38A; --down:#FF6B6E; --flat:#8E8D89; --box:#1A1B1F; color-scheme:dark }
-
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.7;letter-spacing:-.005em;font-feature-settings:"cv11","ss01";overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
-a{color:inherit}
-a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.kicker{font-family:var(--f-ui);font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
-h1,h2,h3,h4{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15;letter-spacing:-.01em}
-p{margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:calc(16px * var(--olcek));scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ivory);font:400 1rem/1.62 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--gold2);text-underline-offset:3px}
+a:hover{color:var(--ivory)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
 .num{font-variant-numeric:tabular-nums}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.yasla{hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
-/* İki yana yaslama yalnızca geniş sütunlarda: dar sütunda kelime arası boşluklar açılıp okumayı zorlaştırıyor. */
-@media (min-width:1000px){.sutunlar .yasla,.front-main .yasla{text-align:justify}}
-
-/* Üst satır ve araçlar */
-.topline{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center;padding-block:10px;border-bottom:1px solid var(--hair);font-family:var(--f-ui);font-size:13px;color:var(--ink-2)}
-.tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.tools select,.tools button{font-family:var(--f-ui);font-size:13px;background:var(--box);color:var(--ink);border:1px solid var(--hair);border-radius:3px;padding:5px 8px;cursor:pointer;min-height:32px}
-.tools select{max-width:210px}
-.tools button[aria-pressed="true"]{border-color:var(--ink)}
-
-/* Künye ve kulaklar */
-.mast{display:grid;grid-template-columns:150px minmax(0,1fr) 150px;align-items:center;gap:12px;padding-block:18px 8px}
-.ear{border:1px solid var(--rule);padding:8px 10px;font-family:var(--f-ui);font-size:12px;line-height:1.35;text-transform:uppercase;letter-spacing:.05em;text-align:center}
-.ear b{display:block;font-family:var(--f-display);font-size:20px;letter-spacing:0;text-transform:none;line-height:1.1;margin-top:2px}
-.title{text-align:center}
-.marka{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,22px)}
-.marka svg{width:clamp(78px,13vw,132px);height:auto;flex:none}
-.marka .kalem-cizgi{stroke:var(--accent)} .marka .kalem{fill:var(--ink)} .marka .kalem-delik{fill:var(--paper);stroke:var(--paper)} .marka .satir{fill:var(--muted)}
-.title h1{font-family:var(--f-logo);font-weight:900;font-size:clamp(30px,7.6vw,80px);letter-spacing:-.01em;line-height:.95;text-align:left}
-.title h1 span{color:var(--accent);display:block}
-.motto{margin-top:8px;font-style:italic;color:var(--ink-2);font-size:15.5px}
-.mastrule{border:0;border-top:3px solid var(--rule);margin:8px 0 0}
-.mastrule2{border:0;border-top:1px solid var(--rule);margin:3px 0 0}
-.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding-block:7px;font-family:var(--f-ui);font-size:13px;letter-spacing:.04em;text-transform:uppercase;border-bottom:1px solid var(--rule)}
-
-/* Durum bandı (bugünün sayısı yoksa, arşivden okunuyorsa, çevrimdışıysa) */
-.durum{display:none;margin-top:10px;padding:9px 12px;font-family:var(--f-ui);font-size:14.5px;background:var(--paper-2);border-left:4px solid var(--accent)}
-.durum.on{display:block}
-.durum a{font-weight:700}
-
-/* Kayan piyasa şeridi */
-.tape{overflow:hidden;border-bottom:1px solid var(--hair);background:var(--paper)}
-.tape-in{display:flex;width:max-content;animation:kay var(--sure,60s) linear infinite}
-.tape:hover .tape-in,.tape:focus-within .tape-in,.tape.dur .tape-in{animation-play-state:paused}
-@keyframes kay{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.tape{overflow-x:auto}.tape-in{animation:none}}
-.tick{display:flex;flex-direction:column;padding:8px 16px;border-right:1px solid var(--hair);font-family:var(--f-ui);min-width:118px}
-.tick .n{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
-.tick .v{font-size:17px;font-weight:600;white-space:nowrap}
-.tick .c{font-size:13px;font-weight:600;white-space:nowrap}
 .up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
 
-/* Sayfa menüsü */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--paper);border-bottom:1px solid var(--rule)}
-.nav-in{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-.nav-in::-webkit-scrollbar{display:none}
-.nav button{font-family:var(--f-ui);font-size:14px;font-weight:600;letter-spacing:.03em;background:none;border:0;color:var(--ink-2);padding:11px 11px;white-space:nowrap;cursor:pointer;border-bottom:3px solid transparent}
-.nav button small{font-weight:700;color:var(--muted);margin-right:5px}
-.nav button:hover{color:var(--ink);border-bottom-color:var(--hair)}
-.nav button.on{color:var(--ink);border-bottom-color:var(--accent)}
+/* Top line + controls */
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;font-size:.82rem;color:var(--dim);border-bottom:1px solid var(--rule)}
+.ctrl{display:flex;gap:8px;align-items:center}
+.ctrl select,.ctrl button{background:var(--bg2);color:var(--ivory2);border:1px solid var(--hair);font:500 .8rem var(--sans);padding:6px 10px;border-radius:3px;cursor:pointer;min-height:34px}
+/* Masthead with the coin */
+.mast{text-align:center;padding:8px 0 18px;border-bottom:3px double var(--gold)}
+.seat{width:150px;height:150px;margin:20px auto 14px;position:relative}
+.coin{width:100%;height:100%;display:block;filter:drop-shadow(0 14px 26px rgba(0,0,0,.55))}
+.coin.fly{position:fixed;z-index:20;margin:0;will-change:transform}
+.veil{position:fixed;inset:0;z-index:15;background:radial-gradient(60% 60% at 50% 50%,#1E2A40,#0C121C);transition:opacity 1s ease .15s}
+.veil.off{opacity:0;pointer-events:none}
+.mast h1{font-family:var(--serif);font-weight:900;font-size:clamp(46px,8vw,104px);line-height:.95}
+/* Gold title: polished face in front, a rim behind it, and a gleam that travels along the rim. */
+.mast h1{display:flow-root;position:relative;isolation:isolate;filter:drop-shadow(0 3px 10px rgba(0,0,0,.45))}
+.mast h1::before,.mast h1 span{display:block;padding:.06em .06em .2em;margin:-.06em -.06em -.2em;color:transparent;-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text}
+.mast h1 span{position:relative;background-image:linear-gradient(180deg,#C9A25C 0%,#F6E7BE 14%,#DDBF80 36%,#B48A45 55%,#E6CB8F 75%,#B88F4A 92%,#C9A25C 100%);background-size:100% .95em;background-position:0 .06em}
+.mast h1::before{content:attr(data-t);content:attr(data-t) / "";position:absolute;inset:0;z-index:-1;-webkit-text-stroke:.045em transparent;
+  background-image:linear-gradient(105deg,transparent 42%,rgba(255,244,212,.75) 47%,#fff 50%,rgba(255,244,212,.75) 53%,transparent 58%),linear-gradient(#8A6328,#8A6328);
+  background-size:300% 100%,100% 100%;background-position:100% 0,0 0;animation:gleam 4.5s linear infinite}
+@keyframes gleam{to{background-position:0% 0,0 0}}
+@media (prefers-reduced-motion:reduce){.mast h1::before{animation:none;background-position:50% 0,0 0}}
+.mast .motto{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.2rem;margin-top:10px}
+.mast .meta{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;color:var(--dim);font-size:.85rem;margin-top:10px}
+.mast .meta b{color:var(--gold);font-weight:600}
+.durum:empty{display:none}
+.durum{margin:12px auto 0;max-width:640px;background:var(--bg2);border:1px solid var(--rule);color:var(--gold2);padding:8px 14px;font-size:.86rem}
+body.intro .top,body.intro .mast h1,body.intro .mast .motto,body.intro .mast .meta,body.intro .tape,body.intro .nav,body.intro main,body.intro footer{opacity:0}
+.top,.mast h1,.mast .motto,.mast .meta,.tape,.nav,main,footer{transition:opacity .8s ease}
 
-/* Sayfalar */
-main{padding-block:18px 40px;zoom:var(--olcek)}
-.page{padding-block:30px 8px;border-top:3px double var(--rule);scroll-margin-top:60px}
-.page:first-child{border-top:0;padding-top:4px}
-.folio{display:flex;justify-content:space-between;gap:10px;font-family:var(--f-ui);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-bottom:6px;border-bottom:1px solid var(--hair);margin-bottom:14px}
-.folio b{color:var(--ink)}
-.folio .orta{font-family:var(--f-logo);font-weight:900;letter-spacing:.04em;color:var(--ink)}
-.pagehead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
-.pagehead h2{font-size:clamp(26px,4.4vw,38px);font-weight:800}
-.pagehead .alt{font-family:var(--f-body);font-size:15.5px;color:var(--ink-2);text-align:right}
-.lead-p{font-size:18px;color:var(--ink-2)}
+/* Ticker tape */
+.tape{overflow:hidden;border-bottom:1px solid var(--rule)}
+.tape-in{display:flex;gap:42px;white-space:nowrap;padding:11px 0;font-size:.88rem;width:max-content;animation:roll 60s linear infinite}
+.tape:hover .tape-in{animation-play-state:paused}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape{overflow-x:auto}.tape-in{animation:none}.tape-in [aria-hidden]{display:none}}
+.tape b{font-weight:600;margin:0 6px;color:var(--ivory)}
+/* Section nav */
+.nav{position:sticky;top:0;z-index:5;background:rgba(19,27,41,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.nav-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 32px;max-width:1240px;margin:0 auto}
+.nav a{flex:none;color:var(--ivory2);text-decoration:none;font-size:.82rem;font-weight:500;padding:12px 7px;border-bottom:2px solid transparent}
+.nav a.on{color:var(--gold);border-bottom-color:var(--gold)}
 
-/* 1. sayfa */
-.manset-ust{display:flex;flex-direction:column;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--rule);margin-bottom:18px}
-.manset-ust h2.man{font-size:clamp(34px,6.4vw,70px);font-weight:800;letter-spacing:-.01em}
-.front{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px}
-.front-main{min-width:0;display:flex;flex-direction:column;gap:14px}
-.front-main .spot{font-size:20px;line-height:1.5}
-.dateline{font-family:var(--f-ui);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
-.bullets{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
-.bullets li{padding-left:20px;position:relative}
-.bullets li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;background:var(--accent)}
-.side{min-width:0;display:flex;flex-direction:column;gap:18px;border-left:1px solid var(--hair);padding-left:24px}
-.box{background:var(--box);border:1px solid var(--hair);padding:16px 18px}
-.box h4{font-family:var(--f-ui);font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-bottom:10px;color:var(--ink)}
-.box p{font-size:16px}
-.mini{width:100%;border-collapse:collapse;font-family:var(--f-ui);font-size:15px}
-.mini td{padding:6px 0;border-bottom:1px solid var(--hair)}
-.mini td:nth-child(2),.mini td:nth-child(3){text-align:right;white-space:nowrap;padding-left:8px}
-.icindekiler{list-style:none;margin:0;padding:0;font-family:var(--f-ui);font-size:15px}
-.icindekiler li{border-bottom:1px dotted var(--hair)}
-.icindekiler button{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:8px;width:100%;padding:6px 0}
-.icindekiler button:hover span:first-child{text-decoration:underline}
-.icindekiler button:focus-visible{outline:2px solid var(--accent)}
-.icindekiler b{font-weight:700}
-.seconds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:26px;border-top:3px solid var(--rule)}
-.seconds article{padding:16px 20px 4px 0;display:flex;flex-direction:column;gap:8px;min-width:0}
-.seconds article+article{padding-left:20px;border-left:1px solid var(--hair)}
-.seconds h3{font-size:24px;font-weight:700}
-.seconds p{font-size:16px;color:var(--ink-2)}
+/* Pages */
+.page{padding:44px 0 10px;scroll-margin-top:50px}
+.page+.page{border-top:1px solid var(--rule)}
+.ph{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:22px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.ph h2{font-family:var(--serif);font-weight:700;font-size:clamp(28px,3.2vw,40px);line-height:1.1}
+.ph span{color:var(--dim);font-size:.86rem}
+.kicker{color:var(--gold);font-size:.88rem;font-weight:500}
+p.src.src{font-size:.82rem;color:var(--dim);margin-top:8px}
 
-/* Piyasa tablosu */
-.tblwrap{overflow-x:auto;border-top:2px solid var(--rule)}
-table.mkt{width:100%;border-collapse:collapse;font-size:16px;min-width:620px}
-.mkt th{font-family:var(--f-ui);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 10px 8px 0;border-bottom:1px solid var(--rule)}
-.mkt td{padding:12px 10px 12px 0;border-bottom:1px solid var(--hair);vertical-align:top}
-.mkt td.a{font-family:var(--f-ui);font-weight:600;white-space:nowrap}
-.mkt td.v{font-family:var(--f-ui);font-weight:600;white-space:nowrap;text-align:right}
-.mkt td.c{font-family:var(--f-ui);font-weight:700;white-space:nowrap;text-align:right;padding-right:18px}
-.mkt td.w{color:var(--ink-2);font-size:15.5px}
-.arrow{display:inline-block;width:1.1em}
-.kaydir{display:none;font-family:var(--f-ui);font-size:12.5px;color:var(--muted);margin:0 0 6px}
-.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:22px}
-.rate .big{font-family:var(--f-display);font-size:40px;font-weight:800;line-height:1;margin:4px 0}
-.rate .lbl{font-family:var(--f-ui);font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
-.rate p{margin-top:8px;font-size:15.5px;color:var(--ink-2)}
+/* Always visible note */
+.nia{max-width:1240px;margin:0 auto;padding:0 32px 6px;font-size:.76rem;color:var(--gold2)}
+/* Two-minute briefing */
+.two h2{font-family:var(--serif);font-weight:800;font-size:clamp(30px,3.8vw,48px);line-height:1.08}
+.two .open{font-family:var(--serif);font-size:1.3rem;line-height:1.5;color:var(--ivory);max-width:62ch;margin:14px 0 24px}
+.two ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+.two li{padding:14px 0;border-top:1px solid var(--hair);color:var(--ivory2);line-height:1.55}
+.two li a{display:block;font-family:var(--serif);font-weight:700;font-size:1.14rem;color:var(--gold2);text-decoration:none;margin-bottom:2px}
+.two li a:hover{text-decoration:underline}
+/* Daily Lesson */
+.lesson{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:44px}
+.lesson h3{font-family:var(--serif);font-weight:800;font-size:clamp(28px,3.2vw,42px);line-height:1.1;margin:4px 0 12px}
+.lesson .sum{font-family:var(--serif);font-style:italic;font-size:1.24rem;line-height:1.45;color:var(--gold2);margin-bottom:16px;max-width:56ch}
+.lesson .txt{font-size:1.06rem;line-height:1.7;margin-bottom:14px;max-width:66ch}
+.lesson aside{display:grid;gap:14px;align-content:start}
+.box.paper{background:var(--ivory);color:#1B2433;border-top-color:var(--gold)}
+.box.paper p{color:#2C3546}
+.earlier{margin-top:20px;font-size:.92rem;color:var(--dim)} .earlier a{margin-right:16px;display:inline-block}
+.small{margin-top:18px;color:var(--dim);font-size:.84rem}
+/* Front page */
+.front{display:grid;grid-template-columns:1.7fr 1fr}
+.lead{padding-right:36px;border-right:1px solid var(--rule)}
+.lead h2{font-family:var(--serif);font-weight:800;font-size:clamp(34px,4.4vw,58px);line-height:1.04;margin:8px 0 16px}
+.lead .dek{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--ivory2);line-height:1.42;max-width:46ch}
+.lead ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.lead li{padding-left:22px;position:relative;color:var(--ivory2)}
+.lead li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:1px;background:var(--gold)}
+.side{padding-left:32px;display:grid;gap:0;align-content:start}
+.side article{padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid var(--hair)}
+.side h3{font-family:var(--serif);font-weight:700;font-size:1.45rem;line-height:1.2;margin:6px 0 8px}
+.side p{color:var(--ivory2);font-size:.95rem}
 
-/* Fiyat grafikleri: tek satır aralık seçici, küçük çoklu çizgi grafikler, tablo görünümü */
-.gr-bolum{margin-top:28px;padding-top:16px;border-top:1px solid var(--rule)}
+/* Markets */
+.mk{width:100%;border-collapse:collapse;font-size:.95rem}
+.mk th{text-align:left;color:var(--dim);font-weight:500;font-size:.8rem;padding:0 12px 8px 0;border-bottom:1px solid var(--rule)}
+.mk td{padding:12px 12px 12px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+.mk td.v{text-align:right;font-weight:600;white-space:nowrap}
+.mk td.c{text-align:right;white-space:nowrap;width:90px}
+.mk td.w{color:var(--ivory2);font-size:.9rem;width:46%}
+.mk td.n{font-weight:600;white-space:nowrap}
+.rates{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:26px}
+.rate{background:var(--bg2);border:1px solid var(--hair);padding:16px 18px}
+.rate h4{font-family:var(--serif);font-size:1.15rem;font-weight:600}
+.rate .now{font-size:1.6rem;font-weight:600;color:var(--gold);margin:4px 0}
+.rate p{color:var(--ivory2);font-size:.9rem}
+/* Price charts (grafik.js) */
+.gr-bolum{margin-top:30px;padding-top:18px;border-top:1px solid var(--rule)}
 .gr-ust{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
-.gr-ust h3{font-size:24px;font-weight:700}
-.gr-aralik{display:flex;border:1px solid var(--hair);border-radius:4px;overflow:hidden}
-.gr-aralik button{font:600 14px var(--f-ui);background:var(--box);color:var(--ink-2);border:0;padding:7px 14px;cursor:pointer;min-height:36px}
-.gr-aralik button+button{border-left:1px solid var(--hair)}
-.gr-aralik button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.gr-izgara-kap{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.gr-kart{margin:0;background:var(--box);border:1px solid var(--hair);padding:12px 12px 6px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.gr-kart figcaption{display:flex;flex-direction:column;gap:1px;font-family:var(--f-ui)}
-.gr-ad{font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
-.gr-deger{font-size:21px;font-weight:600;color:var(--ink)}
-.gr-fark{font-size:14px;font-weight:700;margin-left:4px}
-.gr-donem{font-size:12.5px;color:var(--muted)}
+.gr-ust h3{font-family:var(--serif);font-size:1.5rem;font-weight:700}
+.gr-aralik{display:flex;border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.gr-aralik button{font:600 .85rem var(--sans);background:var(--bg2);color:var(--ivory2);border:0;padding:7px 14px;cursor:pointer;min-height:36px}
+.gr-aralik button+button{border-left:1px solid var(--rule)}
+.gr-aralik button[aria-pressed="true"]{background:var(--gold);color:var(--bg)}
+.gr-izgara-kap{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.gr-kart{margin:0;background:var(--bg2);border:1px solid var(--hair);padding:14px 14px 8px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.gr-kart figcaption{display:flex;flex-direction:column;gap:2px}
+.gr-ad{font-size:.8rem;font-weight:600;color:var(--dim)}
+.gr-deger{font-size:1.35rem;font-weight:600;color:var(--ivory)}
+.gr-fark{font-size:.85rem;font-weight:700;margin-left:6px}
+.gr-fark.up{color:var(--up)} .gr-fark.down{color:var(--down)} .gr-fark.flat{color:var(--flat)}
+.gr-donem{font-size:.8rem;color:var(--dim)}
 .gr-cerceve{position:relative}
 .gr-svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
 .gr-izgara{stroke:var(--hair);stroke-width:1}
-.gr-eksen{font:500 10px var(--f-ui);fill:var(--muted);font-variant-numeric:tabular-nums}
-.gr-alan{fill:var(--ink);opacity:.08}
-.gr-cizgi{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.gr-uc{fill:var(--ink);stroke:var(--box);stroke-width:2}
-.gr-dikey{stroke:var(--muted);stroke-width:1}
+.gr-eksen{font:500 10px var(--sans);fill:var(--dim);font-variant-numeric:tabular-nums}
+.gr-alan{fill:var(--gold);opacity:.09}
+.gr-cizgi{fill:none;stroke:var(--gold);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.gr-uc{fill:var(--gold);stroke:var(--bg2);stroke-width:2}
+.gr-dikey{stroke:var(--dim);stroke-width:1}
 .gr-hedef{cursor:crosshair;outline:none}
-.gr-hedef:focus-visible{outline:2px solid var(--accent)}
-.gr-ipucu{position:absolute;top:-6px;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-family:var(--f-ui);font-size:12.5px;line-height:1.25;padding:5px 8px;border-radius:4px;pointer-events:none;white-space:nowrap;display:flex;flex-direction:column;align-items:center}
+.gr-ipucu{position:absolute;top:-6px;transform:translateX(-50%);background:var(--ivory);color:var(--bg);font-size:.78rem;line-height:1.25;padding:5px 8px;border-radius:3px;pointer-events:none;white-space:nowrap;display:flex;flex-direction:column;align-items:center}
 .gr-ipucu.sagda{transform:translateX(-100%)}
 .gr-ipucu[hidden]{display:none}
-.gr-ipucu b{font-size:14px}
-.gr-tablo{margin-top:14px;font-family:var(--f-ui);font-size:14.5px}
-.gr-tablo summary{cursor:pointer;color:var(--ink-2);font-weight:600}
-.gr-tbl{min-width:560px}
-.gr-tbl td{padding:8px 10px 8px 0}
-.gr-tbl td.num{text-align:right;font-family:var(--f-ui);white-space:nowrap}
-.gr-kaynak{margin-top:10px;font-family:var(--f-ui);font-size:13px;color:var(--muted)}
-@media (max-width:600px){.gr-tbl{min-width:0}.gr-tbl thead{display:table-header-group}.gr-tbl tr{display:table-row}.gr-tbl td{display:table-cell;padding:6px 8px 6px 0;font-size:13px}}
-
-/* Okuma sayfası (Dosya): iki sütun gövde + yan kutular */
-.read{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px}
-.read .head{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
-.read .head h3{font-size:clamp(30px,4.6vw,46px);font-weight:800}
-.read .head .spot{font-size:19px;color:var(--ink-2)}
-.sutunlar{columns:2 280px;column-gap:30px;column-rule:1px solid var(--hair)}
-.sutunlar p{margin-bottom:14px}
-.dropcap::first-letter{font-family:var(--f-display);font-weight:800;float:left;font-size:4.1em;line-height:.82;padding:6px 8px 0 0;color:var(--accent)}
-.aside{min-width:0;display:flex;flex-direction:column;gap:16px}
-.explain{border-top:3px solid var(--accent);background:var(--box);border-left:1px solid var(--hair);border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:14px 16px}
-.explain h4{font-family:var(--f-ui);font-size:13px;letter-spacing:.09em;text-transform:uppercase;margin-bottom:8px}
-.explain p{font-size:15.5px}
-
-/* Haberler */
-.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
-.news article{padding:16px 0;border-bottom:1px solid var(--hair);display:flex;flex-direction:column;gap:8px;min-width:0}
-.news h3{font-size:24px;font-weight:700}
-.news p{font-size:16px}
-.etki{font-family:var(--f-ui);font-size:14.5px;color:var(--ink-2);background:var(--paper-2);padding:8px 10px;border-left:3px solid var(--ink);text-align:left}
-.etki b{color:var(--ink)}
-.kaynak{font-family:var(--f-ui);font-size:13px;color:var(--muted)}
-.kaynak a{text-underline-offset:2px}
-
-/* Köşe yazıları */
-.columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
-.col{padding:4px 22px 14px;min-width:0;display:flex;flex-direction:column;gap:12px}
-.col:first-child{padding-left:0}
-.col+.col{border-left:1px solid var(--hair)}
-.col .byline{display:flex;align-items:center;gap:10px}
-.col .seal{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:17px;flex:none}
-.col .who{font-family:var(--f-ui);font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:700;line-height:1.3}
-.col .who small{display:block;font-weight:400;color:var(--muted);letter-spacing:.04em;text-transform:none;font-size:13px}
-.col h3{font-size:24px;font-weight:700}
-.col p{font-size:16px}
-
-/* Günün karikatürü: 3 sütunlu bant, telefonda 1 sütun. Balon yazıları karenin genişliğine göre ölçeklenir. */
-.kr-bant{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.kr-kare{position:relative;aspect-ratio:560/420;border:3.5px solid #16181D;overflow:hidden;container-type:inline-size;background:#F4EBDD}
-.kr-kare svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.kr-no{position:absolute;left:6px;top:4px;font:700 12px var(--f-ui);color:#9A8F80;z-index:2}
-.kr-balon{position:absolute;top:2.5%;background:#fff;color:#16181D;border:2.5px solid #16181D;border-radius:46%/40%;padding:2.8cqw 4.6cqw;font:700 3.5cqw/1.13 Kalam,"Comic Sans MS",cursive;text-align:center;text-transform:uppercase;z-index:3}
-.kr-balon::after{content:"";position:absolute;bottom:-3.2cqw;left:var(--x,50%);border-left:1.8cqw solid transparent;border-right:1.8cqw solid transparent;border-top:3.6cqw solid #16181D;transform:translateX(-50%) skewX(var(--e,-18deg))}
-.kr-balon::before{content:"";position:absolute;bottom:-2.1cqw;left:var(--x,50%);border-left:1.2cqw solid transparent;border-right:1.2cqw solid transparent;border-top:2.6cqw solid #fff;transform:translateX(-50%) skewX(var(--e,-18deg));z-index:1}
-.kr-dayanak{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin-top:10px;font-family:var(--f-ui);font-size:13.5px;color:var(--muted)}
-@media (max-width:900px){.kr-bant{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.kr-bant{grid-template-columns:minmax(0,1fr)}}
-
-/* Senaryolar */
-.scen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.scen .box h4.pos{color:var(--up)} .scen .box h4.neg{color:var(--down)}
-.scen ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:16px}
-.disclaimer{margin-top:16px;font-family:var(--f-ui);font-size:14px;color:var(--muted)}
-
-/* Ajanda */
-.agenda{list-style:none;margin:0;padding:0;border-top:2px solid var(--rule)}
-.agenda li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--hair)}
-.agenda .d{font-family:var(--f-ui);font-weight:700;font-size:15px}
-.agenda .hi .d{color:var(--accent)}
-.agenda .e{font-size:16px}
-.pill{display:inline-block;font-family:var(--f-ui);font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--accent);color:var(--accent);padding:1px 6px;margin-left:8px;vertical-align:2px}
-
-/* Sözlük */
-.dict{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:0}
-.dict dt{font-family:var(--f-display);font-weight:800;font-size:22px}
-.dict dd{margin:6px 0 0;font-size:16px;color:var(--ink-2)}
-.dict div{border-top:2px solid var(--ink);padding-top:10px}
-
-/* Kaynaklar */
-.notes{font-family:var(--f-ui);font-size:14.5px;color:var(--ink-2);margin:0 0 16px;padding-left:18px}
-.notes li{margin-bottom:4px}
-.sources{columns:2 300px;column-gap:28px;font-family:var(--f-ui);font-size:14px;margin:0;padding-left:22px}
-.sources li{break-inside:avoid;margin-bottom:5px}
-.sources a{text-decoration-color:var(--hair);text-underline-offset:2px}
-.sources a:hover{text-decoration-color:var(--accent)}
-/* Fiyat beklentileri */
-.bek-uyari{background:var(--paper-2);border-left:4px solid var(--accent);padding:12px 14px;font-size:15.5px;margin-bottom:18px}
-.bek-uyari b{margin-right:6px}
-.bekler{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.bek{background:var(--box);border:1px solid var(--hair);border-top:4px solid var(--flat);padding:14px 16px 16px;display:flex;flex-direction:column;gap:9px;min-width:0}
-.bek.y-up{border-top-color:var(--up)} .bek.y-down{border-top-color:var(--down)}
-.bek-ust{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.bek-ust h3{font-size:24px;font-weight:700}
-.bek-yon{font-family:var(--f-ui);font-weight:700;font-size:14.5px;white-space:nowrap}
-.bek-vade{font-family:var(--f-ui);font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-.bek p{font-size:16px}
-.bek .kim{font-family:var(--f-ui);font-size:14px;color:var(--ink-2)}
-
-/* Ana ekrana ekle: üst düğme, telefonda alttaki şerit, iPhone için adım penceresi */
-.kur-dugme{font-weight:700;border-color:var(--ink)!important}
-.kur-serit{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;align-items:center;gap:12px;background:var(--ink);color:var(--paper);padding:12px max(16px,env(safe-area-inset-left,0px)) calc(12px + env(safe-area-inset-bottom,0px));font-family:var(--f-ui);box-shadow:0 -4px 18px rgba(0,0,0,.18)}
-.kur-serit.on{display:flex}
-.kur-serit img{width:40px;height:40px;border-radius:9px;flex:none;background:#FBFAF8}
-.kur-serit p{flex:1;min-width:0;font-size:14.5px;line-height:1.35}
-.kur-serit p b{display:block;font-size:15.5px}
-.kur-serit .ekle{background:var(--accent);color:#fff;border:0;border-radius:4px;padding:10px 14px;font:700 15px var(--f-ui);cursor:pointer;flex:none}
-.kur-serit .kapat{background:none;border:0;color:var(--paper);font-size:22px;line-height:1;padding:6px;cursor:pointer;flex:none;opacity:.75}
-body.serit-acik{padding-bottom:84px}
-dialog.kur-pencere{border:0;border-radius:10px;padding:0;max-width:min(420px,calc(100vw - 32px));background:var(--box);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
-dialog.kur-pencere::backdrop{background:rgba(0,0,0,.45)}
-.kur-pencere .ic{padding:22px 22px 18px;display:flex;flex-direction:column;gap:14px}
-.kur-pencere h2{font-size:24px;font-weight:700}
-.kur-pencere ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-family:var(--f-ui);font-size:16px}
-.kur-pencere li{display:flex;gap:12px;align-items:center}
-.kur-pencere .no{width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
-.kur-pencere svg{width:26px;height:26px;flex:none;vertical-align:middle}
-.kur-pencere button{align-self:flex-end;font:600 15px var(--f-ui);background:var(--ink);color:var(--paper);border:0;border-radius:4px;padding:9px 16px;cursor:pointer}
-@media print{.kur-serit{display:none!important}}
-
-/* Öner: karekod ve paylaş */
-.oner{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;border-top:3px double var(--rule);padding-block:24px}
-.oner .kod{background:#fff;padding:8px;border:1px solid var(--hair);width:164px;height:164px}
-.oner .kod img{display:block;width:100%;height:100%;image-rendering:pixelated}
-.oner h2{font-size:26px;font-weight:700;margin-bottom:6px}
-.oner p{color:var(--ink-2);font-size:16px}
-.oner .adres{font-family:var(--f-ui);font-weight:600;color:var(--ink);word-break:break-all;margin-top:8px}
-.oner .dugmeler{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.oner button{font-family:var(--f-ui);font-size:15px;font-weight:600;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:3px;padding:9px 14px;cursor:pointer}
-.oner button.ikincil{background:transparent;color:var(--ink)}
-@media (max-width:520px){.oner{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.oner .dugmeler{justify-content:center}}
-
-footer{border-top:3px solid var(--rule);padding-block:14px 30px;font-family:var(--f-ui);font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
-footer .kunye{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-
-/* Boş durum */
-.empty{text-align:center;padding-block:60px;display:flex;flex-direction:column;gap:12px;align-items:center}
-.empty h2{font-size:34px;font-weight:800}
-.empty p{max-width:52ch;color:var(--ink-2)}
-.press{width:56px;height:4px;background:var(--accent);animation:press 1.4s ease-in-out infinite}
-@keyframes press{0%,100%{transform:scaleX(.3)}50%{transform:scaleX(1)}}
-@media (prefers-reduced-motion:reduce){.press{animation:none}}
+.gr-tablo{margin-top:14px;font-size:.9rem}
+.gr-tablo summary{cursor:pointer;color:var(--ivory2);font-weight:600}
+.gr-tbl{min-width:420px;width:100%;border-collapse:collapse}
+.gr-tbl th{text-align:left;color:var(--dim);font-weight:500;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+.gr-tbl td{padding:7px 10px 7px 0;border-bottom:1px solid var(--hair)}
+.gr-tbl td.num{text-align:right;white-space:nowrap}
+.gr-kaynak{margin-top:10px;font-size:.8rem;color:var(--dim)}
+.tblwrap{overflow-x:auto}
+/* Price outlook */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--bg2);border:1px solid var(--hair);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-family:var(--serif);font-size:1.3rem;font-weight:700;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card .yon{font:600 .8rem var(--sans);color:var(--gold);text-align:right}
+.card p{color:var(--ivory2);font-size:.93rem}
+.card .who{color:var(--gold);font-size:.84rem}
+/* The File */
+.read{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px}
+.read h3{font-family:var(--serif);font-weight:800;font-size:clamp(28px,3.4vw,44px);line-height:1.08;margin:6px 0 18px}
+.read .body p{font-family:var(--serif);font-size:1.18rem;line-height:1.66;color:var(--ivory);margin-bottom:16px;max-width:66ch}
+.read .body p:first-child::first-letter{float:left;font-size:4.4rem;line-height:.82;padding:6px 10px 0 0;color:var(--gold);font-weight:800}
+.read aside{display:grid;gap:14px;align-content:start}
+.box{background:var(--bg2);border-top:2px solid var(--gold);padding:16px 18px}
+.box h4{font-family:var(--serif);font-size:1.1rem;margin-bottom:6px}
+.box p{color:var(--ivory2);font-size:.92rem}
+/* News lists */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 36px}
+.news article{padding:18px 0 20px;border-bottom:1px solid var(--hair)}
+.news h3{font-family:var(--serif);font-weight:700;font-size:1.35rem;line-height:1.22;margin:4px 0 8px}
+.news p{color:var(--ivory2);font-size:.95rem}
+.news .why{margin-top:10px;font-size:.9rem;color:var(--ivory);padding-left:12px;border-left:2px solid var(--gold)}
+.news .why b{color:var(--gold);font-weight:600}
+/* Columns */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}
+.col h3{font-family:var(--serif);font-weight:700;font-size:1.6rem;line-height:1.18;margin:6px 0 4px}
+.col .by{color:var(--dim);font-size:.84rem;margin-bottom:12px}
+.col .insp{font-family:var(--sans);font-size:.85rem;color:var(--dim);border-top:1px solid var(--hair);padding-top:10px}.col .insp b{color:var(--gold);font-weight:600}
+.col p{font-family:var(--serif);font-size:1.08rem;line-height:1.62;color:var(--ivory2);margin-bottom:12px}
+/* Cartoon */
+.cartoon{max-width:760px;margin:0 auto;text-align:center}
+.cartoon .frame{background:var(--ivory);padding:18px;border:1px solid var(--rule)}
+.cartoon img{width:100%;height:auto;display:block}
+.cartoon figcaption{font-family:var(--serif);font-style:italic;font-size:1.35rem;margin-top:14px}
+.cartoon .ctx{color:var(--dim);font-size:.85rem;margin-top:8px}
+/* What next */
+.next{display:grid;grid-template-columns:1fr 1fr;border-top:3px double var(--gold)}
+.next div{padding:22px 26px 10px 0}
+.next div+div{padding-left:26px;border-left:1px solid var(--rule)}
+.next h3{font-family:var(--serif);font-size:1.5rem;font-weight:700;margin-bottom:10px}
+.next ul{padding-left:18px;color:var(--ivory2)} .next li{margin-bottom:8px}
+.risks{margin-top:18px;color:var(--ivory2)} .warn{margin-top:12px;color:var(--gold);font-size:.88rem}
+/* Calendar, glossary, sources */
+.cal{list-style:none;display:grid;gap:0}
+.cal li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--hair)}
+.cal .d{color:var(--gold);font-weight:600}
+.cal .hi::after{content:"Key";margin-left:8px;font-size:.72rem;color:var(--bg);background:var(--gold);padding:1px 6px;border-radius:2px;vertical-align:2px}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px 36px}
+.gloss dt{font-family:var(--serif);font-weight:700;font-size:1.2rem;color:var(--ivory)}
+.gloss dd{color:var(--ivory2);font-size:.95rem}
+.srcs{columns:2;column-gap:36px;font-size:.88rem;padding-left:18px}
+.srcs li{margin-bottom:6px;break-inside:avoid}
+.notes{margin-top:22px;color:var(--ivory2);font-size:.9rem;padding-left:18px}
+/* Footer */
+footer{margin-top:50px;border-top:3px double var(--gold);padding:30px 0 60px;color:var(--dim);font-size:.86rem}
+.foot{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+.foot h2{font-family:var(--serif);color:var(--ivory);font-size:1.6rem;margin-bottom:6px}
+.foot .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.foot button{background:var(--gold);color:var(--bg);border:0;font:600 .9rem var(--sans);padding:10px 16px;border-radius:3px;cursor:pointer}
+.foot button.alt{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.foot .fine{grid-column:1/-1;border-top:1px solid var(--hair);padding-top:16px}
+.empty{text-align:center;padding:80px 0}
+.empty h2{font-family:var(--serif);font-size:2rem;margin-bottom:8px}
 
 @media (max-width:900px){
-  .mast{grid-template-columns:minmax(0,1fr)}
-  .ear{display:none}
-  .front,.read{grid-template-columns:minmax(0,1fr)}
-  .side{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:18px}
-  .seconds,.columns{grid-template-columns:minmax(0,1fr)}
-  .seconds article+article,.col+.col{padding-left:0;border-left:0;border-top:1px solid var(--hair)}
-  .col{padding:16px 0}
-  .news,.scen{grid-template-columns:minmax(0,1fr)}
-  .kaydir{display:block}
-}
-@media (max-width:600px){
-  /* Telefonda piyasa tablosu kart olur: üstte ad-seviye-değişim, altında sade açıklama. Yana kaydırma yok. */
-  table.mkt{min-width:0}
-  .mkt thead{display:none}
-  .mkt tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:0 14px;padding:12px 0;border-bottom:1px solid var(--hair)}
-  .mkt td{border:0;padding:0}
-  .mkt td.c{padding-right:0}
-  .mkt td.w{grid-column:1/-1;margin-top:6px}
-  .kaydir{display:none}
-}
-@media (max-width:520px){
-  body{font-size:16.5px}
-  .agenda li{grid-template-columns:minmax(0,1fr);gap:2px}
-  .meta{font-size:11.5px}
-  .folio .orta{display:none}
-  .pagehead{flex-direction:column;gap:2px}
-  .pagehead .alt{text-align:left}
-}
-@media print{
-  .tools,.nav,.tape,.durum{display:none!important}
-  body{background:#fff;color:#000}
-  .page{break-before:page}
+  .wrap{padding:0 18px}.nav-in{padding:0 18px}
+  #t-date{display:none}.top{justify-content:flex-end}.ctrl select{max-width:200px}
+  .front,.read,.next,.foot{grid-template-columns:1fr}
+  .lead{padding-right:0;border-right:0}.side{padding-left:0;margin-top:28px}
+  .next div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .two ul,.lesson{grid-template-columns:1fr}.nia{padding:0 18px 6px}
+  .ph{flex-direction:column;gap:4px}.mk,.mk tbody{display:block}
+  .mk thead{display:none}.mk tr{display:grid;grid-template-columns:1fr auto auto;gap:0 14px;padding:12px 0;border-bottom:1px solid var(--hair)}
+  .mk td{border:0;padding:0}.mk td.c{width:auto;min-width:74px}.mk td.n{white-space:normal}.mk td.w{grid-column:1/-1;width:auto;padding-top:4px}
+  .srcs{columns:1}
+  .cal li{grid-template-columns:1fr;gap:2px}
+  .news{grid-template-columns:1fr}
 }
 </style>
 </head>
-<body>
+<body class="intro">
+<div class="veil" id="veil"></div>
 <div class="wrap">
-  <div class="topline">
-    <span id="tl-left">Günlük ekonomi gazetesi · Ücretsiz</span>
-    <div class="tools">
-      <label for="arsiv" class="sr">Arşiv</label>
-      <select id="arsiv" aria-label="Arşivden sayı seç"><option>Yükleniyor…</option></select>
-      <button type="button" id="kucult" aria-label="Yazıyı küçült">A−</button>
-      <button type="button" id="buyut" aria-label="Yazıyı büyüt">A+</button>
-      <button type="button" id="tema" aria-label="Gece/gündüz görünümü">◐</button>
-      <button type="button" id="kur" class="kur-dugme" hidden>📲 Uygulamayı yükle</button>
+  <div class="top">
+    <span id="t-date">Mr. Wealth Daily</span>
+    <div class="ctrl">
+      <select id="arsiv" aria-label="Open an earlier issue"><option>Loading…</option></select>
+      <button type="button" id="kucult" aria-label="Smaller text">A−</button>
+      <button type="button" id="buyut" aria-label="Larger text">A+</button>
     </div>
   </div>
   <header class="mast">
-    <div class="ear" id="ear-l">Sayı<b id="ear-no">—</b></div>
-    <div class="title">
-      <div class="marka">
-        <svg viewBox="60 70 400 370" aria-hidden="true">
-          <path class="kalem-cizgi" d="M78 420 L170 334 L224 372 L310 262" fill="none" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
-          <g transform="translate(316 256) rotate(45) scale(0.7)">
-            <path class="kalem" d="M0 0 C34 -52 76 -100 76 -156 L76 -214 L-76 -214 L-76 -156 C-76 -100 -34 -52 0 0 Z"/>
-            <rect class="kalem" x="-90" y="-262" width="180" height="40" rx="8"/>
-            <circle class="kalem-delik" cx="0" cy="-128" r="20"/>
-            <path class="kalem-delik" d="M0 -106 V-16" stroke-width="9" stroke-linecap="round"/>
-          </g>
-          <g class="satir"><rect x="70" y="92" width="150" height="14" rx="7"/><rect x="70" y="124" width="190" height="14" rx="7"/><rect x="70" y="156" width="120" height="14" rx="7"/></g>
-        </svg>
-        <h1>FİNANSAL <span>OKURYAZAR</span></h1>
-      </div>      <p class="motto">Paranın dilini sade Türkçeyle anlatan günlük gazete</p>
-    </div>
-    <div class="ear">Fiyatı<b>0 TL</b></div>
+    <div class="seat" id="seat"><video class="coin" id="coin" src="coin_spin.webm" poster="coin.webp" autoplay muted loop playsinline aria-hidden="true"></video></div>
+    <h1 data-t="Mr. Wealth Daily"><span>Mr. Wealth Daily</span></h1>
+    <p class="motto">Money, explained for people who make it.</p>
+    <div class="meta"><span id="m-date">—</span><span id="m-no">Issue —</span><span>A new issue every morning</span><span>World edition</span></div>
+    <div class="durum" id="durum" role="status"></div>
   </header>
-  <hr class="mastrule"><hr class="mastrule2">
-  <div class="meta"><span id="m-date">—</span><span id="m-no">Sayı —</span><span id="m-note">Her sabah yeni sayı</span></div>
-  <div class="durum" id="durum" role="status"></div>
 </div>
-<div class="tape" id="tape-k" aria-label="Piyasa şeridi"><div class="tape-in" id="tape"></div></div>
-<nav class="nav" aria-label="Sayfalar"><div class="nav-in wrap" id="nav"></div></nav>
-<main class="wrap" id="paper">
-  <section class="empty">
-    <div class="press" aria-hidden="true"></div>
-    <h2>Sayı matbaada</h2>
-    <p>Gazete yükleniyor…</p>
-  </section>
-</main>
-<div class="wrap">
-<div class="kur-serit" id="kur-serit" role="region" aria-label="Uygulamayı yükle">
-  <img src="ikonlar/ikon-192.png" alt="">
-  <p><b>Gazeteyi ana ekrana ekle</b>Her sabah tek dokunuşla aç.</p>
-  <button type="button" class="ekle" id="kur-ekle">Ekle</button>
-  <button type="button" class="kapat" id="kur-kapat" aria-label="Kapat">×</button>
-</div>
-<dialog class="kur-pencere" id="kur-pencere" aria-labelledby="kur-baslik">
-  <div class="ic">
-    <h2 id="kur-baslik">Ana ekrana ekle</h2>
-    <ol id="kur-adimlar"></ol>
-    <button type="button" id="kur-tamam">Tamam</button>
-  </div>
-</dialog>
-<section class="oner" aria-labelledby="oner-baslik">
-  <div class="kod"><img src="ikonlar/karekod.svg" width="148" height="148" alt="Finansal Okuryazar sitesinin karekodu"></div>
-  <div>
-    <h2 id="oner-baslik">Bu gazeteyi tanıdıklarına öner</h2>
-    <p>Telefonun kamerasını karekoda tut; gazete açılsın. Ücretsiz, üyelik yok.</p>
-    <p class="adres">adnanakyuz.github.io/finansal-okuryazar</p>
-    <div class="dugmeler">
-      <button type="button" id="paylas">Paylaş</button>
-      <button type="button" id="kopyala" class="ikincil">Bağlantıyı kopyala</button>
+<div class="tape" aria-label="Market ticker"><div class="tape-in" id="tape"></div></div>
+<nav class="nav" aria-label="Sections"><div class="nav-in" id="nav"></div><p class="nia">Not investment advice. For information only.</p></nav>
+<main class="wrap" id="paper"><section class="empty"><h2>The issue is on the press</h2><p>Give it a moment.</p></section></main>
+<footer class="wrap">
+  <div class="foot">
+    <div>
+      <h2>Pass it on</h2>
+      <p>Know someone who should read this every morning? Send them the paper. It is free.</p>
+      <div class="btns"><button type="button" id="paylas">Share</button><button type="button" id="kopyala" class="alt">Copy link</button></div>
     </div>
+    <div><p>Watch the stories come to life on YouTube: <a href="https://www.youtube.com/@mrwealthdaily" target="_blank" rel="noopener">@mrwealthdaily</a></p></div>
+    <p class="fine">Mr. Wealth Daily is written with the help of AI and checked against public sources. It can make mistakes. <b>This is not investment advice.</b> Nothing here is a recommendation to buy or sell; check official sources before any money decision. EST. 2001.</p>
   </div>
-</section>
-<footer>
-  <div class="kunye"><span><b>FİNANSAL OKURYAZAR</b> · Yazı İşleri: Claude (yapay zekâ) · Her sabah yeniden basılır</span><span>İçerik bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.</span></div>
-  <span>Rakamlar baskı saatindeki değerlerdir; gün içinde değişebilir. Her haberin kaynağı, son sayfada listelenir.</span>
-  <span>Kaç kişinin okuduğunu ve hangi sayfaların okunduğunu adsız olarak sayıyoruz. Çerez kullanılmaz, kişisel bilgi toplanmaz.</span>
-</footer></div>
+</footer>
 
 <script type="module">
-import { dogrula } from "./sema.js";
-import { karikaturCiz } from "./karikatur.js";
+import { dogrula, KOSELER, SEVIYELER, BOLUM_ADI } from "./sema.js";
 import { grafiklerCiz } from "./grafik.js";
 
-const $ = (s, r = document) => r.querySelector(s);
-function el(tag, attrs, ...kids) {
-  const e = document.createElement(tag);
-  if (attrs) for (const k in attrs) {
-    if (k === "class") e.className = attrs[k];
-    else if (k === "text") e.textContent = attrs[k];
-    else e.setAttribute(k, attrs[k]);
-  }
-  for (const k of kids) { if (k == null || k === false) continue; e.append(k.nodeType ? k : document.createTextNode(String(k))); }
-  return e;
-}
+const $ = (s) => document.querySelector(s);
 const arr = (v) => (Array.isArray(v) ? v : []);
 const str = (v) => (v == null ? "" : String(v));
-const dirOf = (d) => (d === "up" ? "up" : d === "down" ? "down" : "flat");
-const arrow = (d) => (d === "up" ? "▲" : d === "down" ? "▼" : "■");
-const azalt = matchMedia("(prefers-reduced-motion: reduce)");
-const kayit = { al(k) { try { return localStorage.getItem(k); } catch { return null; } }, koy(k, v) { try { localStorage.setItem(k, v); } catch {} } };
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs) { const v = attrs[k]; if (v == null || v === false) continue; k === "class" ? (e.className = v) : k === "text" ? (e.textContent = v) : e.setAttribute(k, v); }
+  for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
+  return e;
+}
+const link = (u, t) => (/^https:\/\//i.test(str(u)) ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer", text: t || u }) : el("span", { text: t || u }));
+const kaynak = (k) => (k && k.url ? el("p", { class: "src" }, "Source: ", link(k.url, str(k.ad || "link"))) : null);
+const kaynaklar = (g) => { const k = [g.kaynak, g.ikinciKaynak].filter((x) => x?.url); return k.length ? el("p", { class: "src" }, k.length > 1 ? "Sources: " : "Source: ", k.flatMap((x, i) => [i ? ", " : null, link(x.url, str(x.ad || "link"))])) : null; };
+const tavsiyeDegil = () => el("p", { class: "small", text: "Not investment advice. For information and education only." });
+const YON = { up: "▲", down: "▼", flat: "■" };
+const BEKLENTI = { yukari: "▲ Higher", asagi: "▼ Lower", yatay: "■ Sideways", belirsiz: "Unclear" };
 
-// Bugünün tarihi, İstanbul saatiyle (YYYY-AA-GG) ve saat.
-const bugun = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Istanbul" }).format(new Date());
-const saat = () => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Istanbul", hour: "2-digit", hour12: false }).format(new Date()));
-
-let liste = [];   // sayilar/index.json → [{tarih, tarihMetni, sayi, baslik}]
-let current = null;
-
-/* Araçlar: yazı boyutu ve tema */
-const OLCEKLER = [0.9, 1, 1.12, 1.25, 1.4];
-let olcek = Math.max(0, OLCEKLER.indexOf(Number(kayit.al("fo-olcek")) || 1));
-function olcekUygula() { document.documentElement.style.setProperty("--olcek", OLCEKLER[olcek]); kayit.koy("fo-olcek", OLCEKLER[olcek]); }
-$("#kucult").onclick = () => { olcek = Math.max(0, olcek - 1); olcekUygula(); };
-$("#buyut").onclick = () => { olcek = Math.min(OLCEKLER.length - 1, olcek + 1); olcekUygula(); };
+/* Text size */
+const OLCEK = [0.9, 1, 1.12, 1.25]; let olcek = Number(localStorage.getItem("mw-olcek") || 1);
+const olcekUygula = () => { document.documentElement.style.setProperty("--olcek", olcek); localStorage.setItem("mw-olcek", olcek); };
+$("#kucult").onclick = () => { olcek = OLCEK[Math.max(0, OLCEK.indexOf(olcek) - 1)] ?? 1; olcekUygula(); };
+$("#buyut").onclick = () => { olcek = OLCEK[Math.min(OLCEK.length - 1, OLCEK.indexOf(olcek) + 1)] ?? 1; olcekUygula(); };
 olcekUygula();
-const tema = kayit.al("fo-tema");
-if (tema) document.documentElement.dataset.theme = tema;
-$("#tema").onclick = () => {
-  const koyu = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  const yeni = koyu ? "light" : "dark";
-  document.documentElement.dataset.theme = yeni; kayit.koy("fo-tema", yeni);
-};
 
-/* Sayfa menüsü */
-const SAYFALAR = [
-  ["s-manset", "Manşet"], ["s-piyasa", "Piyasalar"], ["s-beklenti", "Fiyat Beklentileri"], ["s-dosya", "Dosya"], ["s-gundem", "Gündem"],
-  ["s-tekno", "Teknoloji"], ["s-kose", "Köşe Yazıları"], ["s-karikatur", "Karikatür"], ["s-senaryo", "Ne Olabilir?"],
-  ["s-ajanda", "Ajanda"], ["s-sozluk", "Sözlük"], ["s-kaynak", "Kaynaklar"],
-];
-let gorunen = SAYFALAR;
-function git(id) {
-  const t = document.getElementById(id);
-  if (t) t.scrollIntoView({ behavior: azalt.matches ? "auto" : "smooth", block: "start" });
-}
-function navKur() {
-  const n = $("#nav"); n.textContent = "";
-  gorunen.forEach(([id, ad], i) => {
-    const b = el("button", { type: "button", "data-t": id, class: i === 0 ? "on" : "" }, el("small", { text: String(i + 1) }), ad);
-    b.addEventListener("click", () => git(id));
-    n.append(b);
-  });
-}
-function spy() {
-  let on = gorunen[0]?.[0];
-  for (const [id] of gorunen) { const t = document.getElementById(id); if (t && t.getBoundingClientRect().top < 140) on = id; }
-  document.querySelectorAll("#nav button").forEach((b) => {
-    const a = b.dataset.t === on;
-    if (a && !b.classList.contains("on")) b.scrollIntoView({ block: "nearest", inline: "nearest" });
-    b.classList.toggle("on", a);
-  });
-}
-addEventListener("scroll", spy, { passive: true });
+/* Sections */
+const BOLUMLER = [["s-two", "In two minutes"], ["s-front", "Front page"], ["s-markets", "Markets"], ["s-outlook", "Price outlook"], ["s-file", "The File"], ["s-world", "The World"], ["s-tech", "AI & Tech"], ["s-lesson", "Daily Lesson"], ["s-desk", "The Desk"], ["s-cartoon", "Cartoon"], ["s-next", "What next"], ["s-cal", "Calendar"], ["s-gloss", "Glossary"], ["s-src", "Sources"]];
+const sayfa = (id, baslik, alt) => { const s = el("section", { class: "page", id }); s.append(el("div", { class: "ph" }, el("h2", { text: baslik }), alt ? el("span", { text: alt }) : null)); return s; };
 
-/* Yardımcılar */
-function folio(no, d) { return el("div", { class: "folio" }, el("span", null, "Sayfa ", el("b", { text: String(no) })), el("span", { class: "orta", text: "Finansal Okuryazar" }), el("span", { text: str(d.tarihMetni || d.tarih) })); }
-function pagehead(baslik, alt) { return el("div", { class: "pagehead" }, el("h2", { text: baslik }), alt ? el("span", { class: "alt", text: alt }) : null); }
-function link(u, t) { return /^https:\/\//i.test(str(u)) ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer", text: t || u }) : el("span", { text: t || u }); }
-function kaynakSatiri(k) { return k && k.url ? el("p", { class: "kaynak" }, "Kaynak: ", link(k.url, str(k.ad || "bağlantı") + " ↗")) : null; }
-
+let liste = [], current = null;
 function render(d) {
   current = d;
+  $("#m-date").textContent = str(d.tarihMetni || d.tarih);
+  $("#m-no").textContent = "Issue No. " + d.sayi;
+  $("#t-date").textContent = str(d.tarihMetni || d.tarih);
+  document.title = `Mr. Wealth Daily, ${str(d.tarihMetni || d.tarih)}`;
+  // Ticker
+  const tape = $("#tape"); tape.textContent = "";
+  const parca = arr(d.piyasalar).map((m) => el("span", null, str(m.ad), el("b", { class: "num", text: str(m.deger) }), el("span", { class: m.yon, text: `${YON[m.yon] || ""} ${str(m.degisim)}` })));
+  tape.append(...parca, ...parca.map((p) => { const c = p.cloneNode(true); c.setAttribute("aria-hidden", "true"); return c; }));
+
   const P = $("#paper"); P.textContent = "";
-  const tm = str(d.tarihMetni || d.tarih);
-  $("#m-date").textContent = tm;
-  $("#m-no").textContent = "Sayı " + str(d.sayi || "—");
-  $("#ear-no").textContent = str(d.sayi || "—");
-  $("#m-note").textContent = str(d.notlar || "Her sabah yeni sayı");
-  $("#tl-left").textContent = "Günlük ekonomi gazetesi · Ücretsiz";
-  document.title = "Finansal Okuryazar · " + tm;
+  const var_ = { "s-tech": arr(d.teknoloji).length > 0, "s-outlook": arr(d.beklentiler).length > 0, "s-cartoon": !!d.karikatur?.gorsel };
 
-  // Kayan şerit: içerik iki kez yazılır, yarısı kadar kayınca başa döner.
-  const tp = $("#tape"); tp.textContent = "";
-  const tik = (m, gizli) => el("div", { class: "tick", ...(gizli ? { "aria-hidden": "true" } : {}) }, el("span", { class: "n", text: str(m.ad) }), el("span", { class: "v num", text: str(m.deger) }), el("span", { class: "c num " + dirOf(m.yon), text: arrow(m.yon) + " " + str(m.degisim) }));
-  arr(d.piyasalar).forEach((m) => tp.append(tik(m)));
-  if (!azalt.matches) arr(d.piyasalar).forEach((m) => tp.append(tik(m, true)));
-  tp.style.setProperty("--sure", Math.max(30, arr(d.piyasalar).length * 5) + "s");
+  if (d.notlar) P.append(el("p", { class: "durum", style: "text-align:center", text: str(d.notlar) }));
 
-  // Bölümlerden boş olanları atla, sayfa numaraları kaymasın diye sırayla numaralandır.
-  const var_ = { "s-tekno": arr(d.teknoloji).length > 0, "s-beklenti": arr(d.beklentiler).length > 0, "s-karikatur": arr(d.karikatur?.kareler).length > 0 };
-  gorunen = SAYFALAR.filter(([id]) => var_[id] !== false);
-  const no = (id) => gorunen.findIndex(([x]) => x === id) + 1;
-  navKur();
+  // Two-minute briefing
+  const s0 = el("section", { class: "page two", id: "s-two" });
+  s0.append(el("h2", { text: "Everything you need, in two minutes" }), el("p", { class: "open", text: str(d.gununOzeti) }),
+    el("ul", null, arr(d.ikiDakika).map((x) => el("li", null, el("a", { href: "#s-" + x.git, title: "Read more: " + BOLUM_ADI[x.git], text: str(x.konu) }), str(x.metin)))));
+  P.append(s0);
 
-  // SAYFA 1 · MANŞET
+  // Front page
   const M = d.manset || {};
-  const s1 = el("section", { class: "page", id: "s-manset" });
-  s1.append(el("div", { class: "manset-ust" }, el("span", { class: "kicker", text: str(M.ustBaslik) }), el("h2", { class: "man", text: str(M.baslik) })));
-  const fm = el("div", { class: "front-main" }, el("p", { class: "spot yasla" }, el("span", { class: "dateline", text: "İstanbul — " }), str(M.spot)));
-  if (arr(M.ozet).length) { const ul = el("ul", { class: "bullets" }); arr(M.ozet).forEach((x) => ul.append(el("li", { text: str(x) }))); fm.append(el("h4", { class: "kicker", text: "Kısaca" }), ul); }
-  const side = el("aside", { class: "side" });
-  if (d.gununOzeti) side.append(el("div", { class: "box" }, el("h4", { text: "Günün özeti" }), el("p", { text: str(d.gununOzeti) })));
-  const tb = el("tbody");
-  arr(d.piyasalar).slice(0, 7).forEach((m) => tb.append(el("tr", null, el("td", { text: str(m.ad) }), el("td", { class: "num", text: str(m.deger) }), el("td", { class: "num " + dirOf(m.yon), text: arrow(m.yon) + " " + str(m.degisim) }))));
-  side.append(el("div", { class: "box" }, el("h4", { text: "Piyasalar bir bakışta" }), el("table", { class: "mini" }, tb)));
-  const ic = el("ol", { class: "icindekiler" });
-  gorunen.slice(1).forEach(([id, ad]) => { const b = el("button", { type: "button" }, el("span", { text: ad }), el("b", { text: String(no(id)) })); b.onclick = () => git(id); ic.append(el("li", null, b)); });
-  side.append(el("div", { class: "box" }, el("h4", { text: "Bu sayıda" }), ic));
-  s1.append(el("div", { class: "front" }, fm, side));
-  if (arr(d.ikinciMansetler).length) {
-    const sc = el("div", { class: "seconds" });
-    arr(d.ikinciMansetler).forEach((a) => sc.append(el("article", null, el("span", { class: "kicker", text: str(a.ustBaslik) }), el("h3", { text: str(a.baslik) }), el("p", { class: "yasla", text: str(a.spot) }))));
-    s1.append(sc);
-  }
+  const s1 = el("section", { class: "page front", id: "s-front" });
+  s1.append(
+    el("article", { class: "lead" },
+      el("div", { class: "kicker", text: str(M.ustBaslik) }),
+      el("h2", { text: str(M.baslik) }),
+      el("p", { class: "dek", text: str(M.spot) }),
+      el("ul", null, arr(M.ozet).map((x) => el("li", { text: str(x) })))),
+    el("div", { class: "side" }, arr(d.ikinciMansetler).map((a) => el("article", null, el("div", { class: "kicker", text: str(a.ustBaslik) }), el("h3", { text: str(a.baslik) }), el("p", { text: str(a.spot) })))));
   P.append(s1);
 
-  // PİYASALAR
-  const s2 = el("section", { class: "page", id: "s-piyasa" });
-  s2.append(folio(no("s-piyasa"), d), pagehead("Piyasalar", "Rakamlar ve sade nedenleri"));
-  const t = el("table", { class: "mkt" });
-  t.append(el("thead", null, el("tr", null, el("th", { text: "Varlık" }), el("th", { text: "Seviye", style: "text-align:right" }), el("th", { text: "Değişim", style: "text-align:right;padding-right:18px" }), el("th", { text: "Neden? Sade anlatım" }))));
-  const tbb = el("tbody");
-  arr(d.piyasalar).forEach((m) => tbb.append(el("tr", null, el("td", { class: "a", text: str(m.ad) }), el("td", { class: "v num", text: str(m.deger) }), el("td", { class: "c num " + dirOf(m.yon) }, el("span", { class: "arrow", text: arrow(m.yon) }), str(m.degisim)), el("td", { class: "w", text: str(m.neden) }))));
-  t.append(tbb);
-  s2.append(el("p", { class: "kaydir", text: "Tabloyu sağa kaydırarak açıklamaları okuyabilirsiniz →" }), el("div", { class: "tblwrap" }, t));
-  if (arr(d.faiz).length) {
-    const r = el("div", { class: "rates" });
-    arr(d.faiz).forEach((f) => r.append(el("div", { class: "box rate" }, el("span", { class: "lbl", text: str(f.kurum) }), el("div", { class: "big num", text: str(f.mevcut) }), el("p", null, el("b", { text: "Beklenti: " }), str(f.beklenti)), f.not ? el("p", { text: str(f.not) }) : null)));
-    s2.append(r);
-  }
-  // Fiyat grafikleri: veri/gecmis.json bir kez indirilir, her sayıda aynı (en güncel) grafikler gösterilir.
-  const grafikYeri = el("div");
-  s2.append(grafikYeri);
-  gecmisGetir().then((g) => { if (g && Object.keys(g.seriler || {}).length) grafikYeri.append(grafiklerCiz(g)); });
+  // Markets
+  const s2 = sayfa("s-markets", "The markets", "What moved, and why it matters");
+  s2.append(el("div", { class: "tblwrap" }, el("table", { class: "mk" },
+    el("thead", null, el("tr", null, el("th", { text: "Market" }), el("th", { text: "Level", style: "text-align:right" }), el("th", { text: "Change", style: "text-align:right" }), el("th", { class: "w", text: "Why it moved" }))),
+    el("tbody", null, arr(d.piyasalar).map((m) => el("tr", null, el("td", { class: "n", text: str(m.ad) }), el("td", { class: "v num", text: str(m.deger) }), el("td", { class: `c num ${m.yon}`, text: `${YON[m.yon] || ""} ${str(m.degisim)}` }), el("td", { class: "w" }, str(m.neden), kaynaklar(m))))))));
+  if (arr(d.faiz).length) s2.append(el("div", { class: "rates" }, arr(d.faiz).map((f) => el("div", { class: "rate" }, el("h4", { text: str(f.kurum) }), el("div", { class: "now num", text: str(f.mevcut) }), el("p", { text: str(f.beklenti) })))));
+  const gy = el("div"); s2.append(gy);
+  fetch("veri/gecmis.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((g) => { if (g && Object.keys(g.seriler || {}).length) gy.append(grafiklerCiz(g)); }).catch(() => {});
   P.append(s2);
 
-  // FİYAT BEKLENTİLERİ: altın, konut, arsa, otomobil… Kurumların açıkladığı tahminlerin sade özeti.
-  if (var_["s-beklenti"]) {
-    const YON = { yukari: ["up", "▲ Yükselebilir"], asagi: ["down", "▼ Düşebilir"], yatay: ["flat", "■ Yatay seyredebilir"], belirsiz: ["flat", "◆ Yön belirsiz"] };
-    const sb = el("section", { class: "page", id: "s-beklenti" });
-    sb.append(folio(no("s-beklenti"), d), pagehead("Fiyat Beklentileri", "Ne pahalanabilir, ne ucuzlayabilir?"));
-    sb.append(el("p", { class: "bek-uyari" }, el("b", { text: "Tahmin, tavsiye değil." }), el("span", { text: "Burada kurumların ve uzmanların açıkladığı beklentileri sade dille özetliyoruz. Gelecek kesin bilinmez, tahminler sık sık tutmaz. Para kararı vermeden önce kendi durumunu düşün." })));
-    const g = el("div", { class: "bekler" });
-    arr(d.beklentiler).forEach((b) => {
-      const [cls, yazi] = YON[b.yon] || YON.belirsiz;
-      g.append(el("article", { class: "bek y-" + cls },
-        el("div", { class: "bek-ust" }, el("h3", { text: str(b.konu) }), el("span", { class: "bek-yon " + cls, text: yazi })),
-        b.vade ? el("span", { class: "bek-vade", text: "Vade: " + str(b.vade) }) : null,
-        el("p", { text: str(b.ozet) }),
-        b.neden ? el("p", { class: "etki" }, el("b", { text: "Neden? " }), str(b.neden)) : null,
-        b.kimDiyor ? el("p", { class: "kim" }, el("b", { text: "Kim böyle düşünüyor: " }), str(b.kimDiyor)) : null,
-        kaynakSatiri(b.kaynak)));
-    });
-    sb.append(g); P.append(sb);
+  // Price outlook
+  if (var_["s-outlook"]) {
+    const s = sayfa("s-outlook", "Price outlook", "What the institutions expect. Their words, not ours.");
+    s.append(el("div", { class: "cards" }, arr(d.beklentiler).map((b) => { return el("article", { class: "card" }, el("h3", null, str(b.konu), el("span", { class: "yon", text: `${BEKLENTI[b.yon] || ""}, ${str(b.vade)}` })), el("p", { text: str(b.ozet) }), el("p", { text: str(b.neden) }), el("div", { class: "who", text: str(b.kimDiyor) }), kaynak(b.kaynak)); })), tavsiyeDegil());
+    P.append(s);
   }
 
-  // DOSYA
+  // The File
   const D = d.dosya || {};
-  const s3 = el("section", { class: "page", id: "s-dosya" });
-  s3.append(folio(no("s-dosya"), d), pagehead("Günün Dosyası", "Derinlemesine, ama sade"));
-  const govde = el("div", { class: "sutunlar" });
-  arr(D.paragraflar).forEach((p, i) => govde.append(el("p", { class: "yasla" + (i === 0 ? " dropcap" : ""), text: str(p) })));
-  const body = el("div", { style: "min-width:0" }, el("div", { class: "head" }, el("span", { class: "kicker", text: str(D.ustBaslik) }), el("h3", { text: str(D.baslik) }), D.spot ? el("p", { class: "spot", text: str(D.spot) }) : null), govde);
-  const as = el("aside", { class: "aside" });
-  arr(D.kutular).forEach((k) => as.append(el("div", { class: "explain" }, el("h4", { text: str(k.baslik) }), el("p", { text: str(k.metin) }))));
-  s3.append(el("div", { class: "read" }, body, as));
+  const s3 = sayfa("s-file", "The File", str(D.ustBaslik));
+  s3.append(el("div", { class: "read" }, el("div", null, el("h3", { text: str(D.baslik) }), el("div", { class: "body" }, arr(D.paragraflar).map((p) => el("p", { text: str(p) })))), el("aside", null, arr(D.kutular).map((k) => el("div", { class: "box" }, el("h4", { text: str(k.baslik) }), el("p", { text: str(k.metin) }))))));
   P.append(s3);
 
-  // GÜNDEM ve TEKNOLOJİ
-  const haberSayfasi = (id, baslik, alt, liste, etiket, ekAlan, ekBaslik) => {
-    const s = el("section", { class: "page", id });
-    s.append(folio(no(id), d), pagehead(baslik, alt));
-    const nw = el("div", { class: "news" });
-    arr(liste).forEach((g) => nw.append(el("article", null,
-      el("span", { class: "kicker", text: str(g.etiket || etiket) }), el("h3", { text: str(g.baslik) }), el("p", { class: "yasla", text: str(g.metin) }),
-      g[ekAlan] ? el("p", { class: "etki" }, el("b", { text: ekBaslik + ": " }), str(g[ekAlan])) : null, kaynakSatiri(g.kaynak))));
-    s.append(nw); P.append(s);
-  };
-  haberSayfasi("s-gundem", "Türkiye ve Dünya", "Gündem ve cebinize etkisi", d.gundem, "Gündem", "etki", "Cebine etkisi");
-  if (var_["s-tekno"]) haberSayfasi("s-tekno", "Yapay Zekâ ve Teknoloji", "Paranın yeni adresi", d.teknoloji, "Teknoloji", "neden", "Neden önemli");
+  // News
+  const haber = (id, baslik, alt, liste, ek, ekAd) => { const s = sayfa(id, baslik, alt); s.append(el("div", { class: "news" }, liste.map((g) => el("article", null, el("div", { class: "kicker", text: g.bolge ? `${g.bolge}, ${str(g.etiket)}` : str(g.etiket) }), el("h3", { text: str(g.baslik) }), el("p", { text: str(g.metin) }), g[ek] ? el("p", { class: "why" }, el("b", { text: ekAd + " " }), str(g[ek])) : null, kaynaklar(g))))); P.append(s); };
+  haber("s-world", "The World", "What happened, region by region", arr(d.gundem), "etki", "What it means for you:");
+  if (var_["s-tech"]) haber("s-tech", "AI & Tech", "Where the money in technology is going", arr(d.teknoloji), "neden", "Why it matters:");
 
-  // KÖŞE YAZILARI
-  const s6 = el("section", { class: "page", id: "s-kose" });
-  s6.append(folio(no("s-kose"), d), pagehead("Köşe Yazıları", "Yazı İşleri masalarından görüş"));
-  const cols = el("div", { class: "columns" });
-  arr(d.koseYazilari).forEach((c) => {
-    const ini = str(c.kose).split(/\s+/).map((w) => w[0] || "").join("").slice(0, 2).toLocaleUpperCase("tr-TR");
-    const cc = el("article", { class: "col" }, el("div", { class: "byline" }, el("span", { class: "seal", text: ini, "aria-hidden": "true" }), el("span", { class: "who" }, str(c.kose), el("small", { text: str(c.imza || "Yazı İşleri") }))), el("h3", { text: str(c.baslik) }));
-    arr(c.paragraflar).forEach((p) => cc.append(el("p", { class: "yasla", text: str(p) })));
-    cols.append(cc);
-  });
-  s6.append(cols); P.append(s6);
+  // Daily Lesson
+  const Dr = d.ders || {}, Or = Dr.ornek || {};
+  const sL = sayfa("s-lesson", "Daily Lesson", `Lesson ${Dr.no}, level ${Dr.seviye}: ${SEVIYELER[Dr.seviye - 1] || ""}`);
+  const onceki = liste.filter((x) => x.ders && x.tarih < d.tarih).slice(0, 5);
+  sL.append(el("div", { class: "lesson" },
+    el("div", null, el("h3", { text: str(Dr.baslik) }), el("p", { class: "sum", text: str(Dr.ozet) }), arr(Dr.paragraflar).map((p) => el("p", { class: "txt", text: str(p) })), kaynak(Dr.kaynak),
+      onceki.length ? el("p", { class: "earlier" }, "Earlier lessons: ", onceki.map((x) => el("a", { href: "#" + x.tarih, text: `${x.ders.no}. ${x.ders.baslik}` }))) : null),
+    el("aside", null, el("div", { class: "box paper" }, el("h4", { text: str(Or.baslik) }), el("p", { text: str(Or.metin) })), el("div", { class: "box" }, el("h4", { text: "Try this today" }), el("p", { text: str(Dr.bugun) })))), tavsiyeDegil());
+  P.append(sL);
 
-  // GÜNÜN KARİKATÜRÜ
-  if (var_["s-karikatur"]) {
-    const kr = d.karikatur;
-    const sk = el("section", { class: "page", id: "s-karikatur" });
-    sk.append(folio(no("s-karikatur"), d), pagehead("Günün Karikatürü", str(kr.baslik)));
-    sk.append(karikaturCiz(kr));
-    sk.append(el("p", { class: "kr-dayanak" }, el("span", { text: str(kr.dayanak) }), el("span", { text: "Ahmet Amca, Esnaf Kemal ve Zeynep · Karakterler hayalidir" })));
-    P.append(sk);
+  // The Desk
+  const s4 = sayfa("s-desk", "The Desk", "Columns");
+  s4.append(el("div", { class: "cols" }, arr(d.koseYazilari).map((c) => el("article", { class: "col" }, el("div", { class: "kicker", text: str(c.kose) }), el("h3", { text: str(c.baslik) }), el("div", { class: "by", text: str(c.imza || KOSELER[c.kose]) }), arr(c.paragraflar).map((p) => el("p", { text: str(p) })), c.ilham ? el("p", { class: "insp" }, "Inspired by ", el("b", { text: str(c.ilham.kisi) }), `, ${str(c.ilham.kim)}: ${str(c.ilham.ne)} `, link(c.ilham.kaynak?.url, "Source")) : null))), tavsiyeDegil());
+  P.append(s4);
+
+  // Cartoon
+  if (var_["s-cartoon"]) {
+    const K = d.karikatur;
+    const s = sayfa("s-cartoon", "The cartoon", str(K.baslik));
+    s.append(el("figure", { class: "cartoon" }, el("div", { class: "frame" }, el("img", { src: K.gorsel, alt: str(K.baslik), loading: "lazy" })), el("figcaption", { text: str(K.altyazi) }), el("p", { class: "ctx", text: str(K.dayanak) })));
+    P.append(s);
   }
 
-  // BUNDAN SONRA NE OLABİLİR?
-  const Y = d.senaryolar || {};
-  const s7 = el("section", { class: "page", id: "s-senaryo" });
-  s7.append(folio(no("s-senaryo"), d), pagehead("Bundan Sonra Ne Olabilir?", "İki ihtimal, sade dille"));
-  const mk = (baslik, cls, l) => { const ul = el("ul"); arr(l).forEach((x) => ul.append(el("li", { text: str(x) }))); return el("div", { class: "box" }, el("h4", { class: cls, text: baslik }), ul); };
-  s7.append(el("div", { class: "scen" }, mk("İyi giderse", "pos", Y.olumlu), mk("Kötü giderse", "neg", Y.olumsuz)));
-  if (Y.riskler) s7.append(el("p", { class: "lead-p yasla", style: "margin-top:16px", text: str(Y.riskler) }));
-  s7.append(el("p", { class: "disclaimer", text: str(Y.uyari || "Bu sayfa analiz amaçlıdır, yatırım tavsiyesi değildir.") }));
+  // What could happen
+  const S = d.senaryolar || {};
+  const s5 = sayfa("s-next", "What could happen next", "Scenarios, not predictions");
+  s5.append(el("div", { class: "next" }, el("div", null, el("h3", { text: "If it goes well" }), el("ul", null, arr(S.olumlu).map((x) => el("li", { text: str(x) })))), el("div", null, el("h3", { text: "If it goes badly" }), el("ul", null, arr(S.olumsuz).map((x) => el("li", { text: str(x) }))))),
+    S.riskler ? el("p", { class: "risks", text: str(S.riskler) }) : null, el("p", { class: "warn", text: str(S.uyari) }));
+  P.append(s5);
+
+  // Calendar
+  const s6 = sayfa("s-cal", "On the calendar", "Dates that could move money");
+  s6.append(el("ul", { class: "cal" }, arr(d.ajanda).map((a) => el("li", null, el("span", { class: "d" + (a.onem === "yuksek" ? " hi" : ""), text: str(a.gun) }), el("span", { text: str(a.olay) })))));
+  P.append(s6);
+
+  // Glossary
+  const s7 = sayfa("s-gloss", "Glossary", "Today's terms, in plain English");
+  s7.append(el("dl", { class: "gloss" }, arr(d.sozluk).map((s) => el("div", null, el("dt", { text: str(s.terim) }), el("dd", { text: str(s.aciklama) })))));
   P.append(s7);
 
-  // AJANDA
-  const s8 = el("section", { class: "page", id: "s-ajanda" });
-  s8.append(folio(no("s-ajanda"), d), pagehead("Ajanda", "Takvimde neler var?"));
-  const ag = el("ul", { class: "agenda" });
-  arr(d.ajanda).forEach((a) => { const hi = a.onem === "yuksek"; ag.append(el("li", { class: hi ? "hi" : "" }, el("span", { class: "d", text: str(a.gun) }), el("span", { class: "e" }, str(a.olay), hi ? el("span", { class: "pill", text: "Kritik" }) : null))); });
-  s8.append(ag); P.append(s8);
+  // Sources
+  const s8 = sayfa("s-src", "Sources and checks", "Every figure in this issue, and where it came from");
+  s8.append(el("ol", { class: "srcs" }, arr(d.kaynaklar).map((k) => el("li", null, link(k.url, str(k.baslik))))));
+  if (arr(d.teyitNotlari).length) s8.append(el("h3", { class: "kicker", style: "margin-top:24px", text: "What we could not confirm" }), el("ul", { class: "notes" }, arr(d.teyitNotlari).map((n) => el("li", { text: str(n) }))));
+  P.append(s8);
 
-  // SÖZLÜK
-  const s9 = el("section", { class: "page", id: "s-sozluk" });
-  s9.append(folio(no("s-sozluk"), d), pagehead("Okuryazarlık Sözlüğü", "Bugünün kavramları"));
-  const dl = el("dl", { class: "dict" });
-  arr(d.sozluk).forEach((s) => dl.append(el("div", null, el("dt", { text: str(s.terim) }), el("dd", { text: str(s.aciklama) }))));
-  s9.append(dl); P.append(s9);
-
-  // KAYNAKLAR
-  const s10 = el("section", { class: "page", id: "s-kaynak" });
-  s10.append(folio(no("s-kaynak"), d), pagehead("Kaynaklar ve Teyit Notları", "Şeffaflık sayfası"));
-  if (arr(d.teyitNotlari).length) {
-    const ul = el("ul", { class: "notes" }); arr(d.teyitNotlari).forEach((n) => ul.append(el("li", { text: str(n) })));
-    s10.append(el("h4", { class: "kicker", text: "Teyit notları: emin olamadıklarımız", style: "margin-bottom:8px" }), ul);
-  }
-  const ol = el("ol", { class: "sources" });
-  arr(d.kaynaklar).forEach((k) => ol.append(el("li", null, link(k.url, str(k.baslik)))));
-  s10.append(el("h4", { class: "kicker", text: "Bu sayıda kullanılan kaynaklar", style: "margin-bottom:8px" }), ol);
-  P.append(s10);
-
-  arsivDoldur();
-  durumYaz();
-  spy();
+  // Nav
+  const nav = $("#nav"); nav.textContent = "";
+  BOLUMLER.filter(([id]) => document.getElementById(id)).forEach(([id, ad]) => nav.append(el("a", { href: "#" + id, "data-id": id, text: ad })));
 }
 
-function durumYaz() {
-  const b = $("#durum"); b.textContent = ""; b.className = "durum";
-  if (!current || !liste.length) return;
-  const enYeni = liste[0];
-  if (current.tarih !== enYeni.tarih) {
-    const a = el("a", { href: "#" + enYeni.tarih, text: "En yeni sayıya git →" });
-    b.append("Arşivden " + str(current.tarihMetni) + " sayısını okuyorsunuz. ", a);
-  } else if (enYeni.tarih < bugun()) {
-    b.append(saat() < 9
-      ? "Bugünkü sayı matbaada; genellikle sabah 07.30 civarında çıkar. Şimdilik son sayıyı okuyorsunuz."
-      : "Bugünkü sayı henüz yayımlanmadı. Son sayıyı (" + str(enYeni.tarihMetni) + ") okuyorsunuz.");
-  } else if (!navigator.onLine) {
-    b.append("İnternet bağlantısı yok; cihazda kayıtlı son sayıyı okuyorsunuz.");
-  } else return;
-  b.classList.add("on");
-}
+/* Highlight the section in view */
+const gozcu = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) document.querySelectorAll(".nav a").forEach((a) => a.classList.toggle("on", a.dataset.id === e.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
+new MutationObserver(() => document.querySelectorAll(".page").forEach((p) => gozcu.observe(p))).observe($("#paper"), { childList: true });
 
+function bos(baslik, mesaj) { $("#paper").replaceChildren(el("section", { class: "empty" }, el("h2", { text: baslik }), el("p", { text: mesaj }))); }
 function arsivDoldur() {
   const s = $("#arsiv"); s.textContent = "";
-  if (!liste.length) { s.append(el("option", { text: "Henüz sayı yok" })); return; }
-  liste.forEach((x) => { const o = el("option", { value: str(x.tarih), text: str(x.tarihMetni || x.tarih) + " · Sayı " + str(x.sayi) }); if (current && current.tarih === x.tarih) o.selected = true; s.append(o); });
+  if (!liste.length) { s.append(el("option", { text: "No issues yet" })); return; }
+  liste.forEach((x) => s.append(el("option", { value: x.tarih, text: `No. ${x.sayi}, ${x.tarihMetni || x.tarih}` })));
+  if (current) s.value = current.tarih;
 }
-$("#arsiv").addEventListener("change", (e) => { location.hash = e.target.value; });
-
-function bos(baslik, mesaj) {
-  const P = $("#paper"); P.textContent = "";
-  P.append(el("section", { class: "empty" }, el("h2", { text: baslik }), el("p", { text: mesaj })));
-}
-
-let gecmisSozu = null;
-const gecmisGetir = () => (gecmisSozu ||= fetch("veri/gecmis.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
-
-async function getir(yol) {
-  const r = await fetch(yol, { cache: "no-cache" });
-  if (!r.ok) throw new Error(yol + " → " + r.status);
-  return r.json();
-}
-
+$("#arsiv").onchange = (e) => { location.hash = e.target.value; };
+async function getir(yol) { const r = await fetch(yol, { cache: "no-cache" }); if (!r.ok) throw new Error(yol + " " + r.status); return r.json(); }
 async function sayiAc(tarih) {
   const hedef = liste.find((x) => x.tarih === tarih) || liste[0];
   try {
     const d = await getir("sayilar/" + hedef.tarih + ".json");
     const { hatalar } = dogrula(d);
-    if (hatalar.length) { console.warn("Sayı denetimi:", hatalar); bos("Bu sayı denetimden geçemedi", "Bu sayıda hatalı ya da eksik bilgi bulundu, bu yüzden gösterilmiyor. Arşivden başka bir sayı seçebilirsiniz."); arsivDoldur(); return; }
-    const ayni = current && current.tarih === d.tarih;
-    render(d);
-    if (!ayni) sayacBagla(d);
-    if (!ayni) scrollTo({ top: 0 });
-  } catch (e) {
-    console.warn(e);
-    bos("Sayı açılamadı", navigator.onLine ? "Gazete şu an yüklenemedi. Biraz sonra sayfayı yenileyin." : "İnternet bağlantısı yok ve bu sayı cihazda kayıtlı değil. Bağlanınca tekrar deneyin.");
-    arsivDoldur();
-  }
+    if (hatalar.length) { console.warn("Issue check:", hatalar); bos("This issue did not pass our checks", "We found missing or incorrect information, so it is not shown. Choose another issue from the archive."); arsivDoldur(); return; }
+    render(d); arsivDoldur(); durumYaz();
+  } catch (e) { console.warn(e); bos("The issue could not be opened", navigator.onLine ? "Please refresh the page in a moment." : "You are offline and this issue is not saved on your device."); arsivDoldur(); }
 }
-
+function durumYaz() {
+  const bugun = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const d = $("#durum");
+  d.textContent = !navigator.onLine ? "You are offline. Showing the last issue saved on this device." : current && liste[0] && current.tarih === liste[0].tarih && current.tarih < bugun && new Date().getUTCHours() >= 13 ? "Today's issue is not out yet. This is the latest one." : "";
+}
 addEventListener("hashchange", () => { const h = location.hash.slice(1); if (/^\d{4}-\d{2}-\d{2}$/.test(h)) sayiAc(h); });
-
+addEventListener("online", durumYaz); addEventListener("offline", durumYaz);
 (async () => {
-  try {
-    const idx = await getir("sayilar/index.json");
-    liste = arr(idx.sayilar).filter((x) => x && x.tarih).sort((a, b) => (a.tarih < b.tarih ? 1 : -1));
-  } catch (e) { console.warn(e); }
-  if (!liste.length) { bos("Henüz sayı yok", "İlk sayı yarın sabah burada olacak."); arsivDoldur(); return; }
+  try { const idx = await getir("sayilar/index.json"); liste = arr(idx.sayilar).filter((x) => x && x.tarih).sort((a, b) => (a.tarih < b.tarih ? 1 : -1)); } catch (e) { console.warn(e); }
+  if (!liste.length) { bos("No issues yet", "The first issue arrives tomorrow morning."); arsivDoldur(); return; }
   await sayiAc(location.hash.slice(1));
 })();
 
-// Uygulama gibi kurulum ve çevrimdışı okuma.
-if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
-addEventListener("online", durumYaz); addEventListener("offline", durumYaz);
-// Ziyaretçi sayacı (GoatCounter). Çerez yok, kişisel bilgi yok; yalnızca kaç kez açıldığı,
-// hangi günün sayısının ve hangi sayfanın okunduğu sayılır. SAYAC boşsa hiçbir şey gönderilmez.
-const SAYAC = "finansalokuryazar";   // GoatCounter paneli: https://finansalokuryazar.goatcounter.com
-const sayacAcik = SAYAC && location.hostname !== "localhost" && location.hostname !== "127.0.0.1";
-const sayacKuyruk = [];
-const sayacDeneme = new URLSearchParams(location.search).has("sayac-test");   // deneme: göndermez, window.sayacKaydi'na yazar
-function say(yol, baslik) {
-  if (sayacDeneme) { (window.sayacKaydi ||= []).push(yol); return; }
-  if (!sayacAcik) return;
-  const v = { path: yol, title: baslik, event: true };
-  if (window.goatcounter && goatcounter.count) goatcounter.count(v); else sayacKuyruk.push(v);
-}
-if (sayacAcik) {
-  const s = document.createElement("script");
-  s.async = true; s.src = "https://gc.zgo.at/count.js";
-  s.dataset.goatcounter = "https://" + SAYAC + ".goatcounter.com/count";
-  s.onload = () => { sayacKuyruk.splice(0).forEach((v) => goatcounter.count(v)); };
-  document.head.append(s);
-}
-// Bir sayfa ekranın yarısını (kısa sayfalarda kendisinin çoğunu) 4 saniye kaplarsa "okundu" sayılır; aynı sayı için bir kez.
-let okunanlar = new Set(), bekleyen = new Map();
-const gozcu = "IntersectionObserver" in window ? new IntersectionObserver((girdiler) => {
-  for (const g of girdiler) {
-    const id = g.target.id;
-    const gorunur = g.isIntersecting && g.intersectionRect.height >= Math.min(g.boundingClientRect.height * 0.6, innerHeight * 0.5);
-    if (gorunur && !okunanlar.has(id) && !bekleyen.has(id)) {
-      bekleyen.set(id, setTimeout(() => {
-        bekleyen.delete(id); okunanlar.add(id);
-        const ad = (SAYFALAR.find(([x]) => x === id) || [, id])[1];
-        say("bolum/" + id.slice(2), "Bölüm: " + ad);
-      }, 4000));
-    } else if (!gorunur && bekleyen.has(id)) { clearTimeout(bekleyen.get(id)); bekleyen.delete(id); }
-  }
-}, { threshold: Array.from({ length: 21 }, (_, i) => i / 20) }) : null;
-function sayacBagla(d) {
-  say("sayi/" + d.tarih, "Sayı " + d.sayi + " · " + str(d.tarihMetni));
-  if (!gozcu) return;
-  gozcu.disconnect(); bekleyen.forEach(clearTimeout); bekleyen.clear(); okunanlar = new Set();
-  document.querySelectorAll("#paper .page").forEach((s) => gozcu.observe(s));
-}
+/* Share */
+$("#paylas").onclick = async () => { try { await navigator.share({ title: "Mr. Wealth Daily", url: location.origin + location.pathname }); } catch { $("#kopyala").click(); } };
+$("#kopyala").onclick = async (e) => { try { await navigator.clipboard.writeText(location.origin + location.pathname); e.target.textContent = "Link copied"; setTimeout(() => (e.target.textContent = "Copy link"), 2000); } catch {} };
 
-// Ana ekrana ekle. Android ve bilgisayarda (Chrome, Edge, Samsung) tarayıcının kendi kurulum
-// penceresi tek dokunuşla açılır. iPhone buna izin vermez; orada adımları gösteren pencere açılır.
-const kurulu = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
-const kurTest = new URLSearchParams(location.search).get("kur-test");   // deneme: ios | android
-const iPhone = kurTest === "ios" || /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-const telefon = matchMedia("(pointer: coarse)").matches || kurTest;
-let kurIstemi = null;
-const PAYLAS_SIMGE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Paylaş simgesi"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
-const EKLE_SIMGE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-label="Ekle simgesi"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>';
-function adim(no, html) { const li = el("li", null, el("span", { class: "no", text: String(no) })); const s = el("span"); s.innerHTML = html; li.append(s); return li; }
-function kurGoster() {
-  if (kurulu()) return;
-  $("#kur").hidden = false;
-  if (iPhone || telefon) $("#kur").textContent = "📲 Ana ekrana ekle";
-  let kapali = 0; try { kapali = Number(localStorage.getItem("fo-kur-kapat")) || 0; } catch {}
-  if (telefon && Date.now() - kapali > 14 * 864e5) { $("#kur-serit").classList.add("on"); document.body.classList.add("serit-acik"); }
-}
-function kurGizle() { $("#kur").hidden = true; $("#kur-serit").classList.remove("on"); document.body.classList.remove("serit-acik"); }
-async function kur() {
-  if (kurIstemi) {
-    kurIstemi.prompt();
-    const { outcome } = await kurIstemi.userChoice;
-    kurIstemi = null;
-    if (outcome === "accepted") kurGizle();
-    return;
+if ("serviceWorker" in navigator && location.protocol === "https:") addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+</script>
+<script>
+/* Coin intro: stands still and covers the screen, glides into its seat, then starts to turn. */
+(function(){
+  var coin=document.getElementById('coin'), seat=document.getElementById('seat'), veil=document.getElementById('veil'), b=document.body, RATE=0.55;
+  coin.defaultPlaybackRate=RATE; coin.playbackRate=RATE; coin.addEventListener('play',function(){coin.playbackRate=RATE});
+  function done(){b.classList.remove('intro');veil.classList.add('off');}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){done();return;}
+  if('scrollRestoration' in history)history.scrollRestoration='manual';
+  coin.pause();
+  // The diagonal of the window, so the coin reaches every corner.
+  var big=Math.hypot(innerWidth,innerHeight)*1.03, L=(innerWidth-big)/2, T=(innerHeight-big)/2, started=false;
+  coin.classList.add('fly');
+  Object.assign(coin.style,{width:big+'px',height:big+'px',left:L+'px',top:T+'px',opacity:0});
+  function start(){
+    if(started)return; started=true;
+    coin.style.opacity=1;
+    coin.animate([{opacity:0,transform:'scale(.35)'},{opacity:1,offset:.35},{opacity:1,transform:'scale(1)'}],{duration:900,easing:'cubic-bezier(.2,.8,.2,1)'});
+    setTimeout(function(){
+      scrollTo({top:0,left:0,behavior:'instant'});
+      var r=seat.getBoundingClientRect(), k=r.width/big;
+      coin.style.transformOrigin='0 0'; done();
+      coin.animate([{transform:'translate(0,0) scale(1)'},{transform:'translate('+(r.left-L)+'px,'+(r.top-T)+'px) scale('+k+')'}],{duration:1600,easing:'cubic-bezier(.65,0,.25,1)',fill:'forwards'}).onfinish=function(){
+        coin.getAnimations().forEach(function(x){x.cancel()});coin.classList.remove('fly');coin.removeAttribute('style');
+        var o=coin.play();if(o)o.catch(function(){});
+      };
+    },1900);
   }
-  const ol = $("#kur-adimlar"); ol.textContent = "";
-  $("#kur-baslik").textContent = iPhone || telefon ? "Ana ekrana ekle" : "Uygulamayı yükle";
-  if (iPhone) {
-    ol.append(adim(1, "Ekranın altındaki (iPad'de üstteki) " + PAYLAS_SIMGE + " <b>Paylaş</b> simgesine dokun."),
-      adim(2, "Açılan listede aşağı kaydır, " + EKLE_SIMGE + " <b>Ana Ekrana Ekle</b>'yi seç."),
-      adim(3, "Sağ üstteki <b>Ekle</b>'ye dokun. Gazete ana ekranında!"));
-  } else if (telefon) {
-    ol.append(adim(1, "Tarayıcının sağ üstündeki <b>⋮</b> menüsüne dokun."),
-      adim(2, "<b>Ana ekrana ekle</b> ya da <b>Uygulamayı yükle</b>'yi seç."),
-      adim(3, "<b>Ekle</b> / <b>Yükle</b>'ye dokun. Gazete ana ekranında!"));
-  } else if (/firefox/i.test(navigator.userAgent)) {
-    ol.append(adim(1, "Firefox siteleri uygulama olarak kurmuyor."),
-      adim(2, "<b>Ctrl+D</b> (Mac'te <b>⌘+D</b>) ile gazeteyi yer imlerine ekleyebilirsin."),
-      adim(3, "Uygulama gibi açmak istersen gazeteyi <b>Chrome</b> ya da <b>Edge</b> ile aç ve bu düğmeye tekrar bas."));
-  } else if (/safari/i.test(navigator.userAgent) && !/chrome|edg/i.test(navigator.userAgent)) {
-    ol.append(adim(1, "Ekranın en üstündeki menü çubuğunda <b>Dosya</b>'ya tıkla."),
-      adim(2, "<b>Dock'a Ekle</b>'yi seç."),
-      adim(3, "<b>Ekle</b>'ye tıkla. Gazete Dock'ta, uygulama gibi açılır."));
-  } else {
-    ol.append(adim(1, "Adres çubuğunun sağ ucundaki <b>yükle</b> simgesine (⊕ ya da ekranlı simge) tıkla. Görmüyorsan sağ üstteki <b>⋮</b> / <b>…</b> menüsünü aç."),
-      adim(2, "<b>Finansal Okuryazar'ı yükle</b> ya da <b>Uygulamalar → Bu siteyi uygulama olarak yükle</b>'yi seç."),
-      adim(3, "<b>Yükle</b>'ye tıkla. Gazete masaüstünde ve başlat menüsünde, kendi penceresinde açılır."));
-  }
-  $("#kur-pencere").showModal();
-}
-addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); kurIstemi = e; kurGoster(); });
-addEventListener("appinstalled", () => { kurGizle(); say("olay/ana-ekrana-eklendi", "Ana ekrana eklendi"); });
-// Düğme her cihazda görünür (zaten kuruluysa görünmez). Alttaki şerit yalnızca telefonda çıkar.
-kurGoster();
-$("#kur").onclick = kur;
-$("#kur-ekle").onclick = kur;
-$("#kur-kapat").onclick = () => { $("#kur-serit").classList.remove("on"); document.body.classList.remove("serit-acik"); try { localStorage.setItem("fo-kur-kapat", String(Date.now())); } catch {} };
-$("#kur-tamam").onclick = () => $("#kur-pencere").close();
-
-// Öner: telefonda paylaşım menüsünü açar, yoksa bağlantıyı panoya kopyalar.
-const SITE = "https://adnanakyuz.github.io/finansal-okuryazar/";
-async function kopyala(b) {
-  try { await navigator.clipboard.writeText(SITE); b.textContent = "Kopyalandı ✓"; }
-  catch { prompt("Bağlantıyı kopyalayın:", SITE); }
-  setTimeout(() => (b.textContent = "Bağlantıyı kopyala"), 2500);
-}
-$("#kopyala").onclick = (e) => kopyala(e.currentTarget);
-$("#paylas").onclick = async () => {
-  const veri = { title: "Finansal Okuryazar", text: "Paranın dilini sade Türkçeyle anlatan ücretsiz günlük ekonomi gazetesi:", url: SITE };
-  if (navigator.share) { try { await navigator.share(veri); } catch {} }
-  else kopyala($("#kopyala"));
-};
-// Telefonda şeride dokununca dursun, tekrar dokununca devam etsin.
-$("#tape-k").addEventListener("click", (e) => e.currentTarget.classList.toggle("dur"));
+  // Wait for the picture, so nobody sees an empty screen; never wait more than 3 seconds.
+  var pic=new Image(); pic.src=coin.poster; (pic.decode?pic.decode():Promise.resolve()).then(start,start); setTimeout(start,3000);
+})();
 </script>
 </body>
 </html>

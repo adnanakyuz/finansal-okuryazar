@@ -1,17 +1,17 @@
-// FİNANSAL OKURYAZAR · Piyasalar sayfasındaki fiyat grafikleri.
+// MR. WEALTH DAILY · Piyasalar sayfasındaki fiyat grafikleri.
 // veri/gecmis.json'daki her seri için küçük bir çizgi grafik çizer (aynı ölçek yok: her varlık kendi kartında).
 // Üstte tek satır aralık seçici (1 ay / 3 ay), her kartta son değer ve dönem değişimi,
 // üzerine gelince ya da dokununca tarih + değer gösteren çizgi; altta tablo görünümü.
 
 const NS = "http://www.w3.org/2000/svg";
-const AYLAR = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
-const tarihYaz = (t) => { const [, a, g] = t.split("-"); return `${Number(g)} ${AYLAR[Number(a) - 1]}`; };
-const sayi = (v, o) => v.toLocaleString("tr-TR", { minimumFractionDigits: o, maximumFractionDigits: o });
-const deger = (v, s) => (s.birim === "$" ? `${sayi(v, s.ondalik)} $` : `${sayi(v, s.ondalik)} TL`);
+const AYLAR = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const tarihYaz = (t) => { const [, a, g] = t.split("-"); return `${AYLAR[Number(a) - 1]} ${Number(g)}`; };
+const sayi = (v, o) => v.toLocaleString("en-US", { minimumFractionDigits: o, maximumFractionDigits: o });
+const deger = (v, s) => (s.birim === "$" ? `$${sayi(v, s.ondalik)}` : sayi(v, s.ondalik) + (s.birim === "%" ? "%" : ""));
 const kisa = (v, s) => {
   const o = v >= 10000 ? 0 : s.ondalik;
-  const t = v >= 100000 ? `${sayi(v / 1000, 0)} B` : sayi(v, o);
-  return s.birim === "$" ? `${t} $` : t;
+  const t = v >= 100000 ? `${sayi(v / 1000, 0)}K` : sayi(v, o);
+  return s.birim === "$" ? `$${t}` : s.birim === "%" ? `${t}%` : t;
 };
 
 function h(tag, attrs, ...kids) {
@@ -33,15 +33,16 @@ function kart(seri, gun) {
   const sinir = new Date(Date.parse(tum.at(-1)[0]) - gun * 864e5).toISOString().slice(0, 10);
   const p = tum.filter(([t]) => t >= sinir);
   const ilk = p[0][1], son = p.at(-1)[1];
-  const fark = ((son - ilk) / ilk) * 100;
-  const yon = Math.abs(fark) < 0.05 ? "flat" : fark > 0 ? "up" : "down";
+  const yuzde = seri.birim === "%"; // faizde yüzde değişim değil puan farkı gösterilir
+  const fark = yuzde ? son - ilk : ((son - ilk) / ilk) * 100;
+  const yon = Math.abs(fark) < (yuzde ? 0.005 : 0.05) ? "flat" : fark > 0 ? "up" : "down";
   let min = Math.min(...p.map((x) => x[1])), max = Math.max(...p.map((x) => x[1]));
   const pay = (max - min) * 0.08 || max * 0.01;
   const y0 = min - pay, y1 = max + pay;
   const X = (i) => SOL + (i / (p.length - 1)) * (W - SOL - SAG);
   const Y = (v) => UST + (1 - (v - y0) / (y1 - y0)) * (H - UST - ALT);
 
-  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, class: "gr-svg", role: "img", "aria-label": `${seri.ad}, son ${gun} gün: ${deger(ilk, seri)} → ${deger(son, seri)}` });
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, class: "gr-svg", role: "img", "aria-label": `${seri.ad}, last ${gun} days: ${deger(ilk, seri)} → ${deger(son, seri)}` });
   // En yüksek ve en düşük seviye çizgileri + etiketleri (sağda)
   for (const v of [max, min]) {
     svg.append(s("line", { x1: SOL, x2: W - SAG + 4, y1: Y(v), y2: Y(v), class: "gr-izgara" }));
@@ -59,7 +60,7 @@ function kart(seri, gun) {
   // Üzerine gelme katmanı
   const dikey = s("line", { y1: UST, y2: H - ALT, class: "gr-dikey", visibility: "hidden" });
   const nokta = s("circle", { r: 4, class: "gr-uc", visibility: "hidden" });
-  const alan = s("rect", { x: 0, y: 0, width: W, height: H, fill: "transparent", tabindex: "0", class: "gr-hedef", "aria-label": `${seri.ad} grafiğinde gezin (sol/sağ ok tuşları)` });
+  const alan = s("rect", { x: 0, y: 0, width: W, height: H, fill: "transparent", tabindex: "0", class: "gr-hedef", "aria-label": `Explore the ${seri.ad} chart (left and right arrow keys)` });
   svg.append(dikey, nokta, alan);
 
   const ipucu = h("div", { class: "gr-ipucu", hidden: "" });
@@ -92,8 +93,8 @@ function kart(seri, gun) {
   return h("figure", { class: "gr-kart" },
     h("figcaption", null,
       h("span", { class: "gr-ad", text: seri.ad }),
-      h("span", { class: "gr-deger num" }, deger(son, seri), " ", h("span", { class: `gr-fark ${yon}`, text: `${ok} %${sayi(Math.abs(fark), 1)}` })),
-      h("span", { class: "gr-donem", text: `${gun === 30 ? "1 ayda" : "3 ayda"} · en düşük ${kisa(min, seri)}, en yüksek ${kisa(max, seri)}` })),
+      h("span", { class: "gr-deger num" }, deger(son, seri), " ", h("span", { class: `gr-fark ${yon}`, text: `${ok} ${yuzde ? `${sayi(Math.abs(fark), 2)} pt` : `${sayi(Math.abs(fark), 1)}%`}` })),
+      h("span", { class: "gr-donem", text: `${gun === 30 ? "1 month" : "3 months"}: low ${kisa(min, seri)}, high ${kisa(max, seri)}` })),
     h("div", { class: "gr-cerceve" }, svg, ipucu));
 }
 
@@ -108,26 +109,26 @@ function tablo(veri) {
       return h("td", { class: "num", text: n ? deger(n[1], x) : "—" });
     })));
   }
-  return h("details", { class: "gr-tablo" }, h("summary", { text: "Rakamları tablo olarak göster (haftalık)" }),
-    h("div", { class: "tblwrap" }, h("table", { class: "mkt gr-tbl" }, h("thead", null, h("tr", null, h("th", { text: "Tarih" }), ...seriler.map((x) => h("th", { text: x.ad, style: "text-align:right" })))), tb)));
+  return h("details", { class: "gr-tablo" }, h("summary", { text: "Show the figures as a weekly table" }),
+    h("div", { class: "tblwrap" }, h("table", { class: "mkt gr-tbl" }, h("thead", null, h("tr", null, h("th", { text: "Date" }), ...seriler.map((x) => h("th", { text: x.ad, style: "text-align:right" })))), tb)));
 }
 
 // Grafik bölümünü kurar. veri: veri/gecmis.json içeriği.
 export function grafiklerCiz(veri) {
   const kap = h("section", { class: "gr-bolum", "aria-labelledby": "gr-baslik" });
   const izgara = h("div", { class: "gr-izgara-kap" });
-  const dugmeler = [[30, "1 ay"], [90, "3 ay"]].map(([g, ad]) => {
+  const dugmeler = [[30, "1 month"], [90, "3 months"]].map(([g, ad]) => {
     const b = h("button", { type: "button", "aria-pressed": g === 90 ? "true" : "false", text: ad });
     b.onclick = () => { dugmeler.forEach((x) => x.setAttribute("aria-pressed", String(x === b))); ciz(g); };
     return b;
   });
   const ciz = (g) => { izgara.textContent = ""; Object.values(veri.seriler).forEach((x) => { if (x.noktalar.length > 2) izgara.append(kart(x, g)); }); };
-  const guncel = new Date(veri.olusturma).toLocaleDateString("tr-TR", { day: "numeric", month: "long", timeZone: "Europe/Istanbul" });
+  const guncel = new Date(veri.olusturma).toLocaleDateString("en-US", { day: "numeric", month: "long", timeZone: "America/New_York" });
   kap.append(
-    h("div", { class: "gr-ust" }, h("h3", { id: "gr-baslik", text: "Fiyatların seyri" }), h("div", { class: "gr-aralik", role: "group", "aria-label": "Zaman aralığı" }, ...dugmeler)),
+    h("div", { class: "gr-ust" }, h("h3", { id: "gr-baslik", text: "How prices moved" }), h("div", { class: "gr-aralik", role: "group", "aria-label": "Time range" }, ...dugmeler)),
     izgara,
     tablo(veri),
-    h("p", { class: "gr-kaynak", text: `Grafikler her sabah güncellenir (son: ${guncel}). Kaynaklar: ${[...new Set(Object.values(veri.seriler).map((x) => x.kaynak))].join(" · ")}. Döviz grafikleri iş günü kapanışlarını gösterir.` }));
+    h("p", { class: "gr-kaynak", text: `Charts update every morning (last: ${guncel}). Sources: ${[...new Set(Object.values(veri.seriler).map((x) => x.kaynak))].join(", ")}. Currency charts show business-day closes.` }));
   ciz(90);
   return kap;
 }

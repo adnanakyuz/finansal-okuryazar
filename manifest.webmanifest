@@ -1,17 +1,16 @@
 {
-  "name": "Finansal Okuryazar",
-  "short_name": "Okuryazar",
-  "description": "Paranın dilini sade Türkçeyle anlatan, her sabah çıkan ücretsiz günlük ekonomi gazetesi.",
-  "lang": "tr",
+  "name": "Mr. Wealth Daily",
+  "short_name": "Mr. Wealth",
+  "description": "Money, explained for people who make it. A free global money paper, every morning.",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FBFAF8",
-  "theme_color": "#FBFAF8",
+  "background_color": "#131B29",
+  "theme_color": "#131B29",
   "icons": [
     { "src": "ikonlar/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "ikonlar/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "ikonlar/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
-    { "src": "ikonlar/ikon.svg", "sizes": "any", "type": "image/svg+xml" }
+    { "src": "ikonlar/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
