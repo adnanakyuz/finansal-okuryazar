@@ -1,7 +1,39 @@
 {
- "olusturma": "2026-12-17T20:34:36.829Z",
+ "olusturma": "2026-12-17T20:56:28.923Z",
  "not": "News from the last 72 hours, collected from free public feeds.",
  "haberler": [
+  {
+   "kaynak": "CNBC Personal Finance",
+   "bolge": "North America",
+   "baslik": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+   "ozet": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+   "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+   "tarih": "2026-12-17T20:54:19.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "ozet": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "tarih": "2026-12-17T20:52:29.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/musk-spacex-sued-over-claims-groks-advice-pushed-man-gambling-debt-suicide-6724091",
+   "tarih": "2026-12-17T20:43:13.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "ozet": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "tarih": "2026-12-17T20:39:15.000Z"
+  },
   {
    "kaynak": "Federal Reserve",
    "bolge": "North America",
@@ -10,6 +42,46 @@
    "ozet": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "tarih": "2026-12-17T20:30:00.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "ozet": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+   "tarih": "2026-12-17T20:27:04.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "India and the EU sign landmark free trade agreement",
+   "ozet": "Deal will eventually affect billions of dollars in goods.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "tarih": "2026-12-17T20:26:51.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Congress overrides Trump’s Epstein files veto: What happens next?",
+   "ozet": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+   "tarih": "2026-12-17T20:26:51.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+   "ozet": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+   "tarih": "2026-12-17T20:22:32.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+   "ozet": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+   "tarih": "2026-12-17T20:21:47.000Z"
   },
   {
    "kaynak": "Al Jazeera",
@@ -95,7 +167,7 @@
    "kaynak": "BBC Business",
    "bolge": "Global",
    "baslik": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "ozet": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+   "ozet": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-17T19:29:17.000Z"
   },
@@ -114,6 +186,14 @@
    "ozet": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
    "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
    "tarih": "2026-12-17T19:22:09.000Z"
+  },
+  {
+   "kaynak": "Economic Times India",
+   "bolge": "Asia",
+   "baslik": "'Triple Witching': Record $7.6 trillion options expiry puts Wall Street on alert as year end volatility looms",
+   "ozet": "Wall Street is bracing for a record $7.6 trillion options expiry on Friday, known as triple witching, as massive derivatives positions roll off. While analysts expect limited immediate market disruption, negative dealer gamma and large S&P 500 positions ahead of the December 31 expiry could influence volatility and year-end trading.",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/triple-witching-record-7-6-trillion-options-expiry-puts-wall-street-on-alert-as-year-end-volatility-looms/articleshow/136832012.cms",
+   "tarih": "2026-12-17T19:20:36.000Z"
   },
   {
    "kaynak": "CNBC Top News",
@@ -162,6 +242,14 @@
    "ozet": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
    "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
    "tarih": "2026-12-17T19:01:29.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "ozet": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "tarih": "2026-12-17T18:53:08.000Z"
   },
   {
    "kaynak": "CNBC Asia",
@@ -236,6 +324,14 @@
    "tarih": "2026-12-17T18:17:15.000Z"
   },
   {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "You can use Claude to dictate text in other apps and websites now",
+   "ozet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "tarih": "2026-12-17T18:12:25.000Z"
+  },
+  {
    "kaynak": "CNBC Top News",
    "bolge": "North America",
    "baslik": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
@@ -250,6 +346,14 @@
    "ozet": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
    "tarih": "2026-12-17T18:09:44.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+   "ozet": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area",
+   "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+   "tarih": "2026-12-17T18:09:41.000Z"
   },
   {
    "kaynak": "TechCrunch",
@@ -370,6 +474,14 @@
    "ozet": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
    "tarih": "2026-12-17T17:37:09.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Oracle squashes critical database bug that's been lurking since 2002",
+   "ozet": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+   "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+   "tarih": "2026-12-17T17:35:00.000Z"
   },
   {
    "kaynak": "Channel NewsAsia Business",
@@ -500,6 +612,14 @@
    "tarih": "2026-12-17T16:37:24.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "OVHcloud workers turn up the heat over sweltering datacenters",
+   "ozet": "Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French sites",
+   "url": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
+   "tarih": "2026-12-17T16:33:00.000Z"
+  },
+  {
    "kaynak": "BBC Business",
    "bolge": "Global",
    "baslik": "US lawmakers vote to ban Chinese vehicle sales until 2042",
@@ -545,6 +665,14 @@
    "baslik": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
    "ozet": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
    "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+   "tarih": "2026-12-17T16:00:00.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+   "ozet": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
    "tarih": "2026-12-17T16:00:00.000Z"
   },
   {
@@ -612,6 +740,14 @@
    "ozet": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-17T15:34:08.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+   "ozet": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+   "tarih": "2026-12-17T15:34:00.000Z"
   },
   {
    "kaynak": "Al Jazeera",
@@ -686,6 +822,14 @@
    "tarih": "2026-12-17T15:00:00.000Z"
   },
   {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "ozet": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "tarih": "2026-12-17T15:00:00.000Z"
+  },
+  {
    "kaynak": "Bank of England",
    "bolge": "Europe",
    "resmi": true,
@@ -703,28 +847,12 @@
    "tarih": "2026-12-17T14:58:38.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-   "ozet": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-   "tarih": "2026-12-17T14:57:21.000Z"
-  },
-  {
    "kaynak": "DW Business",
    "bolge": "Europe",
    "baslik": "ECB raises interest rates again amid Iran war energy inflation",
    "ozet": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "tarih": "2026-12-17T14:54:00.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "US Air Force officer first to be discharged for opposing Iran war",
-   "ozet": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-   "tarih": "2026-12-17T14:47:50.000Z"
   },
   {
    "kaynak": "CNBC Top News",
@@ -759,14 +887,6 @@
    "tarih": "2026-12-17T14:39:21.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Kataib Hezbollah fighters leave central Iraq after order",
-   "ozet": "Kataib Hezbollah fighters leave central Iraq after order",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-   "tarih": "2026-12-17T14:31:47.000Z"
-  },
-  {
    "kaynak": "TechCrunch",
    "bolge": "Global",
    "baslik": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -781,14 +901,6 @@
    "ozet": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
    "tarih": "2026-12-17T14:30:01.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-   "ozet": "In a rare intervention, Buckingham Palace issued a statement that appeared to raise concerns over the plan.",
-   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-   "tarih": "2026-12-17T14:26:48.000Z"
   },
   {
    "kaynak": "Channel NewsAsia Business",
@@ -815,12 +927,12 @@
    "tarih": "2026-12-17T14:20:13.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-   "ozet": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
-   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-   "tarih": "2026-12-17T14:13:23.000Z"
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+   "ozet": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
+   "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+   "tarih": "2026-12-17T14:20:00.000Z"
   },
   {
    "kaynak": "CNBC Top News",
@@ -863,12 +975,12 @@
    "tarih": "2026-12-17T14:02:50.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "LIVE: US Congress overrides Trump’s veto; Epstein files bill becomes law",
-   "ozet": "Congress overrides Trump's veto of legislation forcing ⁠⁠⁠⁠administration to release more ⁠⁠⁠⁠files related to Epstein.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-   "tarih": "2026-12-17T14:00:16.000Z"
+   "kaynak": "IEEE Spectrum AI",
+   "bolge": "Global",
+   "baslik": "Could Hardwired Hardware Pause Frontier AI Development?",
+   "ozet": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry leaders have continued to warn that the technology is advancing too quickly. But there has been little agreement on how to make a pause stick. Now, a group of more than two dozen researchers has proposed ",
+   "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+   "tarih": "2026-12-17T14:00:01.000Z"
   },
   {
    "kaynak": "US EIA",
@@ -922,6 +1034,14 @@
    "tarih": "2026-12-17T13:30:36.000Z"
   },
   {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "ozet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "tarih": "2026-12-17T13:30:00.000Z"
+  },
+  {
    "kaynak": "European Central Bank",
    "bolge": "Europe",
    "resmi": true,
@@ -929,6 +1049,14 @@
    "ozet": "",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "tarih": "2026-12-17T13:15:00.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Google coughs up $1B payout after switching Gemini on for kids",
+   "ozet": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
+   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+   "tarih": "2026-12-17T13:14:00.000Z"
   },
   {
    "kaynak": "CNBC Technology",
@@ -969,6 +1097,14 @@
    "ozet": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
    "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
    "tarih": "2026-12-17T12:40:35.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "MySQL database dump left online for anyone to download",
+   "ozet": "Don't put your .sql backups in the public web root",
+   "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+   "tarih": "2026-12-17T12:27:00.000Z"
   },
   {
    "kaynak": "Channel NewsAsia Business",
@@ -1071,11 +1207,19 @@
    "tarih": "2026-12-17T11:43:11.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+   "ozet": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+   "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+   "tarih": "2026-12-17T11:43:00.000Z"
+  },
+  {
    "kaynak": "Channel NewsAsia Business",
    "bolge": "Asia",
-   "baslik": "Dollar retreats, pound seesaws after BoE meeting",
+   "baslik": "Dollar retreats, pound rises after BoE unexpectedly leaves rates unchanged",
    "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/dollar-retreats-pound-seesaws-after-boe-meeting-6723081",
+   "url": "https://www.channelnewsasia.com/business/dollar-retreats-pound-rises-after-boe-unexpectedly-leaves-rates-unchanged-6723081",
    "tarih": "2026-12-17T11:42:45.000Z"
   },
   {
@@ -1119,6 +1263,14 @@
    "tarih": "2026-12-17T11:20:14.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "UK plans £150 BBC fee – even for households that don't watch",
+   "ozet": "Proposed media license would replace TV charge from 2028, with £100 tier subject to consultation",
+   "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
+   "tarih": "2026-12-17T11:13:54.000Z"
+  },
+  {
    "kaynak": "Channel NewsAsia Business",
    "bolge": "Asia",
    "baslik": "Finnish intelligence service says Russia tried to hack government Signal users",
@@ -1159,6 +1311,14 @@
    "tarih": "2026-12-17T11:05:38.000Z"
   },
   {
+   "kaynak": "Rest of World",
+   "bolge": "Global",
+   "baslik": "This is how smaller nations can check the AI superpowers",
+   "ozet": "An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. and Chinese companies.",
+   "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "tarih": "2026-12-17T11:00:00.000Z"
+  },
+  {
    "kaynak": "BBC Africa",
    "bolge": "Africa",
    "baslik": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
@@ -1167,20 +1327,20 @@
    "tarih": "2026-12-17T10:55:00.000Z"
   },
   {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Dutch watchdog sees big increase in AI-assisted cyberattacks",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/dutch-watchdog-sees-big-increase-in-ai-assisted-cyberattacks-6722906",
-   "tarih": "2026-12-17T10:30:45.000Z"
-  },
-  {
    "kaynak": "CNBC Technology",
    "bolge": "Global",
    "baslik": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
    "ozet": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
    "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
    "tarih": "2026-12-17T10:30:01.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+   "ozet": "Must have been a lot of red faces in Redmond...",
+   "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+   "tarih": "2026-12-17T10:15:00.000Z"
   },
   {
    "kaynak": "CNBC Technology",
@@ -1253,6 +1413,14 @@
    "ozet": "Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.",
    "url": "https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224",
    "tarih": "2026-12-17T09:34:36.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Kids' card details caught up in HyperJar payment processor breach",
+   "ozet": "Prepaid provider won't name affected partner or say how many customers were exposed",
+   "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+   "tarih": "2026-12-17T09:30:00.000Z"
   },
   {
    "kaynak": "AllAfrica Business",
@@ -1360,14 +1528,6 @@
    "tarih": "2026-12-17T06:20:09.000Z"
   },
   {
-   "kaynak": "Economic Times India",
-   "bolge": "Asia",
-   "baslik": "Swiggy shares drop 5%, tumble 47% in 2026. Time to catch this falling knife?",
-   "ozet": "Swiggy shares fell sharply on Thursday, giving up much of their recent recovery after rebounding 32% from a 52-week low. While Kotak Institutional Equities and Emkay Global see up to 41% upside potential, JM Financial remains cautious, citing Instamart's growth-versus-profitability dilemma and competitive pressures.",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-drop-5-tumble-47-in-2026-time-to-catch-this-falling-knife/articleshow/136811375.cms",
-   "tarih": "2026-12-17T06:17:22.000Z"
-  },
-  {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Nigeria: After Investing $2.39bn, Nigeria Hands Refineries to Chinese Consortium",
@@ -1384,14 +1544,6 @@
    "tarih": "2026-12-17T06:16:55.000Z"
   },
   {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Huang told Congress of more relationships with foreigners than previously disclosed",
-   "ozet": "Nvidia chief executive Jensen Huang acknowledged during a classified US congressional hearing having had relations with more foreign nationals than he had previously admitted, the BBC reported, after a source confirmed information first published by The New York Times.",
-   "url": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-17T05:39:00.000Z"
-  },
-  {
    "kaynak": "ABC Australia Business",
    "bolge": "Oceania",
    "baslik": "Chinese state-owned grain company fined for illegal Australian wheat trading",
@@ -1400,36 +1552,12 @@
    "tarih": "2026-12-17T05:34:49.000Z"
   },
   {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Argentina moves closer to sanctions on firms exploiting Falklands resources",
-   "ozet": "Argentina's Chamber of Deputies approved on Wednesday the National Sovereignty Defence bill, known as the “Malvinas Law”, which toughens sanctions against companies exploiting natural resources in the South Atlantic without Argentine authorization, including waters around the Falkland Islands.",
-   "url": "https://en.mercopress.com/2026/12/17/argentina-moves-closer-to-sanctions-on-firms-exploiting-falklands-resources?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-17T05:34:00.000Z"
-  },
-  {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Argentina suspends 2027 primaries and expands private campaign funding",
-   "ozet": "Argentina's Congress on Wednesday approved the electoral reform promoted by Javier Milei's government, which suspends on a one-off basis the open, simultaneous and mandatory primaries (PASO) scheduled for August 2027 and expands the role of private funding in campaigns.",
-   "url": "https://en.mercopress.com/2026/12/17/argentina-suspends-2027-primaries-and-expands-private-campaign-funding?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-17T05:26:00.000Z"
-  },
-  {
    "kaynak": "CNBC Finance",
    "bolge": "Global",
    "baslik": "Small businesses are betting against their own losses. Here’s how it could pay off",
    "ozet": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
    "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
    "tarih": "2026-12-17T05:07:40.000Z"
-  },
-  {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Ancap to appeal ruling suspending Uruguay's offshore oil exploration",
-   "ozet": "Ancap announced it will appeal the injunction issued by Judge Virginia Ginares suspending its offshore oil exploration contracts, arguing the first seismic campaign was carried out in full compliance with current environmental regulations.",
-   "url": "https://en.mercopress.com/2026/12/17/ancap-to-appeal-ruling-suspending-uruguay-s-offshore-oil-exploration?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-17T05:05:00.000Z"
   },
   {
    "kaynak": "AllAfrica Business",
@@ -1448,7 +1576,7 @@
    "tarih": "2026-12-17T04:58:13.000Z"
   },
   {
-   "kaynak": "TechCrunch",
+   "kaynak": "TechCrunch AI",
    "bolge": "Global",
    "baslik": "How Higgsfield built a fast-growing business around AI video",
    "ozet": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
@@ -1470,14 +1598,6 @@
    "ozet": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-17T04:43:02.000Z"
-  },
-  {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Uruguayan court suspends Ancap's offshore oil exploration contracts",
-   "ozet": "A Uruguayan judge issued a precautionary injunction suspending offshore oil exploration contracts that state oil company Ancap signed with subsidiaries of Chevron, Shell, YPF and APA, a ruling that could delay drilling of the first exploratory well, planned for 2027.",
-   "url": "https://en.mercopress.com/2026/12/17/uruguayan-court-suspends-ancap-s-offshore-oil-exploration-contracts?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-17T04:42:00.000Z"
   },
   {
    "kaynak": "ABC Australia Business",
@@ -1502,6 +1622,14 @@
    "ozet": "Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share.",
    "url": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
    "tarih": "2026-12-17T04:00:00.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Redis recovering after attackers creamed creds, boosted backups",
+   "ozet": "Database outfit confident this didn’t escalate to a supply chain attack",
+   "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+   "tarih": "2026-12-17T03:56:04.000Z"
   },
   {
    "kaynak": "ABC Australia Business",
@@ -1656,6 +1784,14 @@
    "tarih": "2026-12-17T01:09:50.000Z"
   },
   {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "ozet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "tarih": "2026-12-17T01:09:22.000Z"
+  },
+  {
    "kaynak": "ABC Australia Business",
    "bolge": "Oceania",
    "baslik": "Unemployment dips slightly to 4.8pc in November as part-time jobs increase",
@@ -1672,12 +1808,28 @@
    "tarih": "2026-12-17T00:37:11.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "HPE displaces VMware at Japanese managed cloud provider iNet",
+   "ozet": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+   "tarih": "2026-12-17T00:29:16.000Z"
+  },
+  {
    "kaynak": "CNBC Technology",
    "bolge": "Global",
    "baslik": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
    "ozet": "CNBC's Jim Cramer said investors considering owning Anthropic for the long term, should wait for a pullback.",
    "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
    "tarih": "2026-12-17T00:27:43.000Z"
+  },
+  {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "ozet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "tarih": "2026-12-17T00:21:58.000Z"
   },
   {
    "kaynak": "BBC Business",
@@ -1794,6 +1946,22 @@
    "tarih": "2026-12-16T22:11:21.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+   "ozet": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+   "url": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+   "tarih": "2026-12-16T22:06:52.000Z"
+  },
+  {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "Google launches Titanium, its first dedicated frontier cyber model",
+   "ozet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "tarih": "2026-12-16T22:01:11.000Z"
+  },
+  {
    "kaynak": "CNBC Technology",
    "bolge": "Global",
    "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
@@ -1818,12 +1986,28 @@
    "tarih": "2026-12-16T21:27:42.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+   "ozet": "Chipmakers earmark nearly $100B for new fab capacity",
+   "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+   "tarih": "2026-12-16T21:21:28.000Z"
+  },
+  {
    "kaynak": "BBC Business",
    "bolge": "Global",
    "baslik": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
    "ozet": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
    "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-16T21:15:58.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Undertext promises to record whether work came from humans or bots",
+   "ozet": "Instead of detecting AI, we could document human work",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+   "tarih": "2026-12-16T21:03:34.000Z"
   },
   {
    "kaynak": "ABC Australia Business",
@@ -1840,6 +2024,30 @@
    "ozet": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
    "tarih": "2026-12-16T20:48:55.000Z"
+  },
+  {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "State AGs say they don’t need new laws to rein in frontier AI",
+   "ozet": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "tarih": "2026-12-16T20:48:54.000Z"
+  },
+  {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "The unfolding Jensen Huang scandal: a timeline",
+   "ozet": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "tarih": "2026-12-16T20:40:00.000Z"
+  },
+  {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "Muse arrives on Meta AI glasses in the US",
+   "ozet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "tarih": "2026-12-16T20:38:07.000Z"
   },
   {
    "kaynak": "CNBC Technology",
@@ -1890,6 +2098,14 @@
    "tarih": "2026-12-16T19:15:44.000Z"
   },
   {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "ozet": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "tarih": "2026-12-16T19:13:34.000Z"
+  },
+  {
    "kaynak": "NPR Business",
    "bolge": "North America",
    "baslik": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
@@ -1898,11 +2114,51 @@
    "tarih": "2026-12-16T18:37:36.000Z"
   },
   {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "You can talk to Muse on Meta’s AI smart glasses now",
+   "ozet": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "tarih": "2026-12-16T18:30:00.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Critical Fortinet authentication bypass flaw under attack",
+   "ozet": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+   "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+   "tarih": "2026-12-16T18:26:52.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "Google scraps plan to force schools to allow AI summaries to use search",
+   "ozet": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "tarih": "2026-12-16T18:20:59.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+   "ozet": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+   "tarih": "2026-12-16T18:08:14.000Z"
+  },
+  {
    "kaynak": "ABC Australia Business",
    "bolge": "Oceania",
    "baslik": "US, Saudi interests circling major Australian gas producer sparks concern",
    "ozet": "A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that a takeover may not be in the nation's interest.",
    "url": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218",
+   "tarih": "2026-12-16T18:00:00.000Z"
+  },
+  {
+   "kaynak": "TechCrunch AI",
+   "bolge": "Global",
+   "baslik": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "ozet": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
    "tarih": "2026-12-16T18:00:00.000Z"
   },
   {
@@ -1938,6 +2194,14 @@
    "tarih": "2026-12-16T16:53:13.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Democrats want AI datacenters to pay for their power habit",
+   "ozet": "Sponsors say levy could raise $440B over a decade to support workers and families",
+   "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+   "tarih": "2026-12-16T16:45:00.000Z"
+  },
+  {
    "kaynak": "CNBC Technology",
    "bolge": "Global",
    "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
@@ -1946,12 +2210,44 @@
    "tarih": "2026-12-16T16:39:42.000Z"
   },
   {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "OpenAI thinks AI agents need to get simpler",
+   "ozet": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "tarih": "2026-12-16T16:33:19.000Z"
+  },
+  {
    "kaynak": "BBC Middle East",
    "bolge": "Middle East",
    "baslik": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
    "ozet": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
    "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-16T16:02:12.000Z"
+  },
+  {
+   "kaynak": "IEEE Spectrum AI",
+   "bolge": "Global",
+   "baslik": "The Solution to AI Slop Code May Be Formal Verification",
+   "ozet": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are also swiftly exposing hidden code vulnerabilities , while hackers increasingly exploit AI to create and circulate vibecoded cyberattacks . The need to prove software accuracy and security has never been more vital. This is where formal verification comes in. It entails writing a mat",
+   "url": "https://spectrum.ieee.org/formal-verification-code",
+   "tarih": "2026-12-16T16:00:02.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+   "ozet": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
+   "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+   "tarih": "2026-12-16T16:00:00.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "Photoshop and Lightroom will let you disable generative AI",
+   "ozet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "tarih": "2026-12-16T15:45:27.000Z"
   },
   {
    "kaynak": "CNBC Personal Finance",
@@ -1976,6 +2272,14 @@
    "ozet": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
    "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
    "tarih": "2026-12-16T14:45:46.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Autonomy for the Europeans: ESA given the go for astro launching",
+   "ozet": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
+   "tarih": "2026-12-16T14:44:00.000Z"
   },
   {
    "kaynak": "US SEC",
@@ -2012,6 +2316,14 @@
    "tarih": "2026-12-16T14:01:05.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Microsoft extends classic Outlook's life support to at least 2035",
+   "ozet": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
+   "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+   "tarih": "2026-12-16T14:00:00.000Z"
+  },
+  {
    "kaynak": "BBC Technology",
    "bolge": "Global",
    "baslik": "Meta launches changes for teens in US following $18bn settlement",
@@ -2028,6 +2340,30 @@
    "tarih": "2026-12-16T13:27:46.000Z"
   },
   {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "NHS board's 5-character password minimum earns it a £103k telling off",
+   "ozet": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
+   "tarih": "2026-12-16T13:15:00.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "ozet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "tarih": "2026-12-16T13:13:06.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "ozet": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "tarih": "2026-12-16T13:00:00.000Z"
+  },
+  {
    "kaynak": "CNBC Technology",
    "bolge": "Global",
    "baslik": "AI oversight bill proposes an FDA-like regulatory agency for industry",
@@ -2042,6 +2378,14 @@
    "ozet": "A family business is helping Kodak's return to the international microfilm market.",
    "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-16T12:39:36.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
+   "ozet": "Ministers cite risks to vital services, while watchdog says other buyers offered a realistic alternative",
+   "url": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
+   "tarih": "2026-12-16T12:33:49.000Z"
   },
   {
    "kaynak": "BBC Business",
@@ -2063,18 +2407,18 @@
    "kaynak": "US FTC",
    "bolge": "North America",
    "resmi": true,
-   "baslik": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-   "ozet": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access.&nbsp; View Press Release",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "baslik": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
+   "ozet": "In a 1-1 vote, the Federal Trade Commission closed its investigation of Sysco Corporation’s acquisition of Jetro Restaurant Depot. The proposed deal would combine the nation’s biggest food and restaurant supply distributor with the nation’s biggest cash-and-carry food wholesaler. View Press Release",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
    "tarih": "2026-12-16T12:00:00.000Z"
   },
   {
    "kaynak": "US FTC",
    "bolge": "North America",
    "resmi": true,
-   "baslik": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
-   "ozet": "In a 1-1 vote, the Federal Trade Commission closed its investigation of Sysco Corporation’s acquisition of Jetro Restaurant Depot. The proposed deal would combine the nation’s biggest food and restaurant supply distributor with the nation’s biggest cash-and-carry food wholesaler. View Press Release",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
+   "baslik": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+   "ozet": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access.&nbsp; View Press Release",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
    "tarih": "2026-12-16T12:00:00.000Z"
   },
   {
@@ -2151,14 +2495,6 @@
    "tarih": "2026-12-16T09:35:20.000Z"
   },
   {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Argentina admitted to Chile it erred on 'joint control' of the Strait of Magellan",
-   "ozet": "Argentina acknowledged to Chile in March 2025 that it had been “an error” to refer to “joint control” of the Strait of Magellan in a 2021 defence decree, according to a diplomatic note that has now come to light amid tension between the two countries over the planned voyage of the cargo ship Danstar from Punta Arenas to the Falkland Islands.",
-   "url": "https://en.mercopress.com/2026/12/16/argentina-admitted-to-chile-it-erred-on-joint-control-of-the-strait-of-magellan?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-16T09:31:00.000Z"
-  },
-  {
    "kaynak": "BBC Business",
    "bolge": "Global",
    "baslik": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -2200,14 +2536,6 @@
    "tarih": "2026-12-16T07:42:40.000Z"
   },
   {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Brazil and India increase bilateral trade and celebrate 80 years of diplomatic relations",
-   "ozet": "Two members of BRICS are improving economic relations with bilateral trade in 2025 reaching US$ 15.2 billion, a 25.4% increase over the previous period. The report is from Brazil’s Ministry of Development, Industry, Trade and Services (MDIC) and the India-Brazil Chamber of Commerce (CCIB) released last week. The publication combines foreign trade data with information on companies and their workforce, providing a comprehensive overview of bilateral trade and opportunities to expand Brazil’s pres",
-   "url": "https://en.mercopress.com/2026/12/16/brazil-and-india-increase-bilateral-trade-and-celebrate-80-years-of-diplomatic-relations?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-16T06:25:00.000Z"
-  },
-  {
    "kaynak": "BBC Technology",
    "bolge": "Global",
    "baslik": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -2224,14 +2552,6 @@
    "tarih": "2026-12-16T06:13:18.000Z"
   },
   {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Cyberattack leaves Brazil’s main port ‘limping’ during several days in November",
-   "ozet": "A cyberattack on Brazil’s busiest port, Santos, in early November is believed to have caused over 100 million Reais in operations losses. The information was released by Folha de Sao Paulo based on information provided by company representatives sources. Apparently a system at the main export gateway for Brazilian goods is yet to be fully restored.",
-   "url": "https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-16T06:10:00.000Z"
-  },
-  {
    "kaynak": "BBC Middle East",
    "bolge": "Middle East",
    "baslik": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
@@ -2246,22 +2566,6 @@
    "ozet": "Police say a man has been arrested overseas and is awaiting extradition to face 29 manslaughter charges.",
    "url": "https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-16T06:00:47.000Z"
-  },
-  {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Falklands, M/V Danstar leaves first week of January for Port Stanley from Punta Arenas",
-   "ozet": "M/V Danstar will be sailing from Punta Arenas to Puerto Stanley, in Falklands/Malvinas the first week of January, according to Jorge Flies, Governor of Magallanes Region and Chilean Antarctica. Governor Flies added the delay was because of maintenance jobs in the vessel at the Asmar dry dock in Punta Arenas and had no relation with the current diplomatic situation with Argentina.",
-   "url": "https://en.mercopress.com/2026/12/16/falklands-m-v-danstar-leaves-first-week-of-january-for-port-stanley-from-punta-arenas?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-16T05:47:00.000Z"
-  },
-  {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Cuba pardons 709 prisoners for Christmas amid US pressure",
-   "ozet": "The Cuban government announced on Tuesday a pardon for 709 prisoners \"before completing their sentence\", in a statement carried by state media that did not say whether political prisoners were among those released.",
-   "url": "https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-16T04:27:00.000Z"
   },
   {
    "kaynak": "CNBC Personal Finance",
@@ -2467,6 +2771,14 @@
    "tarih": "2026-12-15T13:07:23.000Z"
   },
   {
+   "kaynak": "IEEE Spectrum AI",
+   "bolge": "Global",
+   "baslik": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+   "ozet": "3.4 billion people did not have access to mobile internet in 2025, according to an estimate from the GSM Association , a mobile communications industry group. Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income. For them, the first device capable of running AI models will not be a US $1,000 phone. Most everyday tasks, such as medication reminders or navigation, do not need large AI models, says Thomas Kenny , a seni",
+   "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+   "tarih": "2026-12-15T13:00:01.000Z"
+  },
+  {
    "kaynak": "France 24 Business",
    "bolge": "Europe",
    "baslik": "Meta fined €275 million by French watchdog over online advertising practices",
@@ -2478,18 +2790,18 @@
    "kaynak": "US FTC",
    "bolge": "North America",
    "resmi": true,
-   "baslik": "FTC Gives Final Approval to Order Requiring FleetCor to Pay $100 Million for Charging Unauthorized Fees",
-   "ozet": "The Federal Trade Commission has finalized an order requiring FleetCor to pay $100 million to settle an administrative action View Press Release",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+   "baslik": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+   "ozet": "Klarna failed to refund buyers despite advertising buyer protection, the FTC alleges Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides buyer protection on every purchase and full and fast refunds when sellers fail to deliver. View Press Release",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
    "tarih": "2026-12-15T12:00:00.000Z"
   },
   {
    "kaynak": "US FTC",
    "bolge": "North America",
    "resmi": true,
-   "baslik": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
-   "ozet": "Klarna failed to refund buyers despite advertising buyer protection, the FTC alleges Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides buyer protection on every purchase and full and fast refunds when sellers fail to deliver. View Press Release",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+   "baslik": "FTC Gives Final Approval to Order Requiring FleetCor to Pay $100 Million for Charging Unauthorized Fees",
+   "ozet": "The Federal Trade Commission has finalized an order requiring FleetCor to pay $100 million to settle an administrative action View Press Release",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
    "tarih": "2026-12-15T12:00:00.000Z"
   },
   {
@@ -2515,6 +2827,14 @@
    "ozet": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
    "tarih": "2026-12-15T10:00:00.000Z"
+  },
+  {
+   "kaynak": "IEEE Spectrum AI",
+   "bolge": "Global",
+   "baslik": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+   "ozet": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial dep",
+   "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+   "tarih": "2026-12-15T09:00:02.000Z"
   },
   {
    "kaynak": "BBC Asia",
@@ -2615,6 +2935,14 @@
    "tarih": "2026-12-14T22:09:57.000Z"
   },
   {
+   "kaynak": "Ars Technica",
+   "bolge": "Global",
+   "baslik": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "ozet": "The NemesIIS fallout is still very much in play.",
+   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "tarih": "2026-12-14T21:38:06.000Z"
+  },
+  {
    "kaynak": "CNBC Personal Finance",
    "bolge": "North America",
    "baslik": "Principal says customers can view accounts after outage, but full functionality not yet restored",
@@ -2657,7 +2985,7 @@
   {
    "ad": "CNBC Personal Finance",
    "url": "https://www.cnbc.com/id/21324812/device/rss/rss.html",
-   "haber": 10
+   "haber": 11
   },
   {
    "ad": "NPR Business",
@@ -2730,11 +3058,6 @@
    "haber": 25
   },
   {
-   "ad": "MercoPress",
-   "url": "https://en.mercopress.com/rss/",
-   "haber": 10
-  },
-  {
    "ad": "AllAfrica Business",
    "url": "https://allafrica.com/tools/headlines/rdf/business/headlines.rdf",
    "haber": 25
@@ -2743,6 +3066,36 @@
    "ad": "TechCrunch",
    "url": "https://techcrunch.com/feed/",
    "haber": 20
+  },
+  {
+   "ad": "TechCrunch AI",
+   "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "haber": 9
+  },
+  {
+   "ad": "The Verge AI",
+   "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "haber": 10
+  },
+  {
+   "ad": "Ars Technica",
+   "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+   "haber": 1
+  },
+  {
+   "ad": "IEEE Spectrum AI",
+   "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+   "haber": 4
+  },
+  {
+   "ad": "Rest of World",
+   "url": "https://restofworld.org/feed/latest",
+   "haber": 1
+  },
+  {
+   "ad": "The Register",
+   "url": "https://www.theregister.com/headlines.atom",
+   "haber": 25
   },
   {
    "ad": "Federal Reserve",
@@ -2805,5 +3158,7 @@
    "haber": 3
   }
  ],
- "hatalar": []
+ "hatalar": [
+  "MercoPress: fetch failed"
+ ]
 }

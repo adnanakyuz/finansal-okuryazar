@@ -198,6 +198,7 @@ p.src.src{font-size:.82rem;color:var(--dim);margin-top:8px}
 .news h3{font-family:var(--serif);font-weight:700;font-size:1.35rem;line-height:1.22;margin:4px 0 8px}
 .news p{color:var(--ivory2);font-size:.95rem}
 .news .why{margin-top:10px;font-size:.9rem;color:var(--ivory);padding-left:12px;border-left:2px solid var(--gold)}
+.news .lead{grid-column:1/-1;padding-bottom:26px}.news .lead h3{font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.14;max-width:24ch}.news .lead p{font-size:1.05rem;max-width:68ch}
 .news .why b{color:var(--gold);font-weight:600}
 /* Columns */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}
@@ -318,7 +319,7 @@ $("#buyut").onclick = () => { olcek = OLCEK[Math.min(OLCEK.length - 1, OLCEK.ind
 olcekUygula();
 
 /* Sections */
-const BOLUMLER = [["s-two", "In two minutes"], ["s-front", "Front page"], ["s-markets", "Markets"], ["s-outlook", "Price outlook"], ["s-file", "The File"], ["s-world", "The World"], ["s-tech", "AI & Tech"], ["s-lesson", "Daily Lesson"], ["s-desk", "The Desk"], ["s-cartoon", "Cartoon"], ["s-next", "What next"], ["s-cal", "Calendar"], ["s-gloss", "Glossary"], ["s-src", "Sources"]];
+const BOLUMLER = [["s-two", "In two minutes"], ["s-front", "Front page"], ["s-markets", "Markets"], ["s-tech", "AI & Tech"], ["s-outlook", "Price outlook"], ["s-file", "The File"], ["s-world", "The World"], ["s-lesson", "Daily Lesson"], ["s-desk", "The Desk"], ["s-cartoon", "Cartoon"], ["s-next", "What next"], ["s-cal", "Calendar"], ["s-gloss", "Glossary"], ["s-src", "Sources"]];
 const sayfa = (id, baslik, alt) => { const s = el("section", { class: "page", id }); s.append(el("div", { class: "ph" }, el("h2", { text: baslik }), alt ? el("span", { text: alt }) : null)); return s; };
 
 let liste = [], current = null;
@@ -366,6 +367,10 @@ function render(d) {
   fetch("veri/gecmis.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((g) => { if (g && Object.keys(g.seriler || {}).length) gy.append(grafiklerCiz(g)); }).catch(() => {});
   P.append(s2);
 
+  // News
+  const haber = (id, baslik, alt, liste, ek, ekAd, oneCikan) => { const s = sayfa(id, baslik, alt); s.append(el("div", { class: "news" }, liste.map((g, n) => el("article", oneCikan && !n ? { class: "lead" } : null, el("div", { class: "kicker", text: g.bolge ? `${g.bolge}, ${str(g.etiket)}` : str(g.etiket) }), el("h3", { text: str(g.baslik) }), el("p", { text: str(g.metin) }), g[ek] ? el("p", { class: "why" }, el("b", { text: ekAd + " " }), str(g[ek])) : null, kaynaklar(g))))); P.append(s); };
+  if (var_["s-tech"]) haber("s-tech", "AI & Tech", "Artificial intelligence, chips, security and the companies behind them", arr(d.teknoloji), "neden", "Why it matters:", true);
+
   // Price outlook
   if (var_["s-outlook"]) {
     const s = sayfa("s-outlook", "Price outlook", "What the institutions expect. Their words, not ours.");
@@ -380,9 +385,7 @@ function render(d) {
   P.append(s3);
 
   // News
-  const haber = (id, baslik, alt, liste, ek, ekAd) => { const s = sayfa(id, baslik, alt); s.append(el("div", { class: "news" }, liste.map((g) => el("article", null, el("div", { class: "kicker", text: g.bolge ? `${g.bolge}, ${str(g.etiket)}` : str(g.etiket) }), el("h3", { text: str(g.baslik) }), el("p", { text: str(g.metin) }), g[ek] ? el("p", { class: "why" }, el("b", { text: ekAd + " " }), str(g[ek])) : null, kaynaklar(g))))); P.append(s); };
   haber("s-world", "The World", "What happened, region by region", arr(d.gundem), "etki", "What it means for you:");
-  if (var_["s-tech"]) haber("s-tech", "AI & Tech", "Where the money in technology is going", arr(d.teknoloji), "neden", "Why it matters:");
 
   // Daily Lesson
   const Dr = d.ders || {}, Or = Dr.ornek || {};

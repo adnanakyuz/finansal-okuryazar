@@ -130,7 +130,8 @@ export function dogrula(d) {
   const G = Array.isArray(d.gundem) ? d.gundem : [], bolgeler = new Set(G.map((g) => g?.bolge));
   if (bolgeler.size < 4) hata(`gundem: gazete globaldir, en az 4 farklı bölge olmalı (şu an ${bolgeler.size}: ${[...bolgeler].join(", ")})`);
   if (G.filter((g) => g?.bolge === "North America").length * 2 > G.length) hata("gundem: haberlerin yarısından fazlası Kuzey Amerika'dan olamaz");
-  haber(d.teknoloji, "teknoloji", 0, 4, "neden");
+  haber(d.teknoloji, "teknoloji", 4, 8, "neden");
+  if (iki.filter((x) => x?.git === "tech").length < 2) hata('ikiDakika: en az 2 madde yapay zekâ ve teknolojiden olmalı (git: "tech")');
 
   // Fiyat beklentileri: 18 Ekim 2026 sayısından itibaren zorunlu. Her beklentinin "kim diyor" ve kaynağı olmalı.
   if (d.beklentiler == null) {

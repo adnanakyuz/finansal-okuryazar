@@ -101,7 +101,7 @@ Numbers in brackets are how many items are allowed.
   "gundem": [ { "bolge": "Africa", "etiket": "Energy", "baslik": "", "metin": "",          // (5-10)
                 "etki": "What it means for you", "kaynak": {}, "ikinciKaynak": {} } ],
   "teknoloji": [ { "bolge": "", "etiket": "", "baslik": "", "metin": "", "neden": "Why it matters",
-                   "kaynak": {}, "ikinciKaynak": {} } ],                                   // (0-4)
+                   "kaynak": {}, "ikinciKaynak": {} } ],                                   // (4-8) see AI & Tech below
 
   "ders": { "no": 1, "id": "from mufredat.json", "seviye": 1, "baslik": "", "ozet": "",
             "paragraflar": ["(2-4)"],
@@ -121,6 +121,15 @@ Numbers in brackets are how many items are allowed.
   "kaynaklar": [ { "baslik": "CNBC: oil prices and tanker attacks", "url": "" } ]         // (8-60) every link used above
 }
 ```
+
+### AI & Tech
+This is one of the main sections of the paper and stands right after the markets. Give it time: plan at least a quarter of your research here.
+- 4 to 8 items, 6 or more on most days. The first is the lead: the most important story, with a little more text. At least half are about artificial intelligence.
+- Cover different ground: what AI companies and their customers do, rules and court cases, chips and data centres, cyber security, jobs, robots, cars, health, energy. Look beyond the United States: China, Europe, India, Japan, Korea, the Gulf, Africa.
+- `neden` answers a business owner: what does this change for my company, my costs, my staff, my customers or my savings?
+- At least two items of `ikiDakika` point here (`"git": "tech"`).
+- Skip gadget launches, rumours, personal lives and share tips. A company's claim about its own product is a claim: say who says it.
+- This paper is written with Claude, made by Anthropic. When Anthropic is in a story, treat it like any other company and say this in `teyitNotlari`.
 
 ### Daily Lesson
 Evergreen: it must be just as true in five years. No news in it. Stay inside the `kapsam` of the lesson in `mufredat.json` and leave later topics for later. Tax and pension rules differ by country, so explain the idea and tell the reader to check the local rule. The example is made up and says so ("Say you..."). Do every sum twice.

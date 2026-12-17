@@ -26,6 +26,11 @@
    "git": "markets"
   },
   {
+   "konu": "US states take AI companies to court",
+   "metin": "Four states want a court to halt the most powerful AI models until they are shown to be reasonably safe. Everyday AI tools are not the target. Companies that build on these models may face delays.",
+   "git": "tech"
+  },
+  {
    "konu": "India signs major trade agreements",
    "metin": "India signed a free trade deal with the European Union this week and reached an interim one with the United States. The European Parliament still has to agree.",
    "git": "world"
@@ -392,18 +397,59 @@
  ],
  "teknoloji": [
   {
-   "bolge": "Europe",
-   "etiket": "Social media",
-   "baslik": "The European Union fines TikTok €1.91 billion",
-   "metin": "Regulators say endless scrolling and autoplay harm users, above all children, and that TikTok did too little about it. The company strongly disagrees and will appeal.",
-   "neden": "The fine is large, but the order to change the design matters more. Other apps earn their money in the same way.",
+   "bolge": "Global",
+   "etiket": "Artificial intelligence",
+   "baslik": "Four US states ask a court to halt the most advanced AI models",
+   "metin": "Kentucky, New Hampshire, New Mexico and Rhode Island have sued leading AI companies, including OpenAI, Google, Meta, SpaceX and Anthropic, and four Chinese firms. They want independent safety checks, and they want the American companies to stop training and releasing their most powerful models until those are shown to be reasonably safe. They are not asking for fines, and everyday AI tools are not the target. Anthropic said it supports strong oversight but disagrees with the claims.",
+   "neden": "Many companies now build their work on these models. A court order could delay new versions, and the case may decide who pays when an AI system causes harm.",
    "kaynak": {
-    "ad": "European Commission",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+    "ad": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
    },
    "ikinciKaynak": {
-    "ad": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+   }
+  },
+  {
+   "bolge": "North America",
+   "etiket": "Children and privacy",
+   "baslik": "Google will pay a record $1 billion over its AI chatbot and children",
+   "metin": "The US Federal Trade Commission says Google switched on its Gemini chatbot for children under 13 without properly informing parents or asking for their consent. It is the largest penalty ever under the US rule that protects children's privacy online.",
+   "neden": "Consent is becoming expensive to ignore. Any business that adds AI to a service used by families should check what is switched on by default.",
+   "kaynak": {
+    "ad": "US Federal Trade Commission",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+   }
+  },
+  {
+   "bolge": "Global",
+   "etiket": "Cyber security",
+   "baslik": "Attacks made with AI are rising sharply",
+   "metin": "The Dutch privacy authority now receives more than 500 reports of data leaks a week. In all of 2025 it received 2,500. In Australia, sources told the national broadcaster ABC that AI tools were used in last month's attack on the supermarket group Coles, which hampered refunds and deliveries.",
+   "neden": "The Dutch authority advises companies to keep less personal data, install early warning systems and have a plan ready. That advice costs little and applies to small firms too.",
+   "kaynak": {
+    "ad": "Reuters via Channel NewsAsia",
+    "url": "https://www.channelnewsasia.com/business/dutch-watchdog-sees-big-increase-in-ai-assisted-cyberattacks-6722906"
+   },
+   "ikinciKaynak": {
+    "ad": "ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+   }
+  },
+  {
+   "bolge": "North America",
+   "etiket": "AI and prices",
+   "baslik": "A US central banker warns that AI spending is pushing up prices",
+   "metin": "Austan Goolsbee, who heads the Chicago Fed, told CNBC that building AI data centres is creating the kind of demand that overheats an economy. He called it more dangerous than the rise in energy prices because it tends to last longer. He will vote on US interest rates in 2027.",
+   "neden": "Data centres compete with everyone else for builders, cooling equipment and electronics. If he is right, rates could stay high for longer, even after oil gets cheaper.",
+   "kaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+   },
+   "ikinciKaynak": {
+    "ad": "Fortune, on his earlier warning",
+    "url": "https://www.fortune.com/2026/09/02/fed-austan-goolsbee-ai-is-not-far-from-overheating-economy/"
    }
   },
   {
@@ -419,6 +465,36 @@
    "ikinciKaynak": {
     "ad": "DW",
     "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710"
+   }
+  },
+  {
+   "bolge": "Europe",
+   "etiket": "Social media",
+   "baslik": "The European Union fines TikTok €1.91 billion",
+   "metin": "Regulators say endless scrolling and autoplay harm users, above all children, and that TikTok did too little about it. The company strongly disagrees and will appeal.",
+   "neden": "The fine is large, but the order to change the design matters more. Other apps earn their money in the same way.",
+   "kaynak": {
+    "ad": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+   },
+   "ikinciKaynak": {
+    "ad": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+   }
+  },
+  {
+   "bolge": "North America",
+   "etiket": "AI rules",
+   "baslik": "Microsoft and Amazon join the White House pact on AI safety",
+   "metin": "The agreement asks companies to watch their AI models for risks, accept independent audits and give a board committee the task of oversight. OpenAI, Google, Meta, Nvidia, Anthropic and SpaceX's AI unit signed in September. It is not legally binding.",
+   "neden": "Microsoft's president, Brad Smith, told the BBC that technology firms are struggling with cyber attacks and that he expects far more next year. Suppliers may soon be asked to show similar checks.",
+   "kaynak": {
+    "ad": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+   },
+   "ikinciKaynak": {
+    "ad": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
    }
   }
  ],
@@ -607,7 +683,8 @@
   "Reports differ on the number of tankers attacked. CNBC counted at least five from British maritime reports, Reuters at least eight. We used the later and higher count.",
   "The gold forecasts are from a report comparing the banks in late November. We did not see the banks' own papers, and some may have changed their numbers since.",
   "The price of gold differs slightly between sources, by about 0.6% at the time of writing.",
-  "The euro area energy figure of 17.9% is from Eurostat, as reported by CNBC."
+  "The euro area energy figure of 17.9% is from Eurostat, as reported by CNBC.",
+  "This paper is written with the help of Claude, an AI made by Anthropic. Anthropic is one of the companies named in the lawsuit and the White House pact we report on."
  ],
  "kaynaklar": [
   {
@@ -777,6 +854,42 @@
   {
    "baslik": "US Bureau of Economic Analysis",
    "url": "https://www.bea.gov/news/schedule"
+  },
+  {
+   "baslik": "BBC: US states sue AI companies",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+  },
+  {
+   "baslik": "CNBC: US states sue AI companies",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+  },
+  {
+   "baslik": "US Federal Trade Commission: Google settlement",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+  },
+  {
+   "baslik": "Reuters via Channel NewsAsia: AI-assisted attacks",
+   "url": "https://www.channelnewsasia.com/business/dutch-watchdog-sees-big-increase-in-ai-assisted-cyberattacks-6722906"
+  },
+  {
+   "baslik": "ABC News Australia: the Coles attack",
+   "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+  },
+  {
+   "baslik": "CNBC: Austan Goolsbee interview",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+  },
+  {
+   "baslik": "Fortune: Austan Goolsbee in September",
+   "url": "https://www.fortune.com/2026/09/02/fed-austan-goolsbee-ai-is-not-far-from-overheating-economy/"
+  },
+  {
+   "baslik": "BBC: AI safety pact",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+  },
+  {
+   "baslik": "CNBC: AI safety pact",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
   }
  ]
 }
