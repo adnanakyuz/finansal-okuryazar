@@ -26,6 +26,14 @@ function s(tag, attrs) {
   return e;
 }
 
+// Öğe ilk kez ekrana gelince hareketini bir kez oynatır. Hareketi azaltan okur doğrudan son hâli görür.
+export function gorunce(e) {
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return e;
+  e.classList.add("bekle");
+  new IntersectionObserver((es, io) => { if (es.some((x) => x.isIntersecting)) { e.classList.replace("bekle", "canli"); io.disconnect(); } }, { threshold: 0.35 }).observe(e);
+  return e;
+}
+
 const W = 320, H = 132, SOL = 4, SAG = 52, UST = 10, ALT = 22;
 
 function kart(seri, gun) {
@@ -55,7 +63,7 @@ function kart(seri, gun) {
   // Alan ve çizgi
   const yol = p.map(([, v], i) => `${i ? "L" : "M"}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join(" ");
   svg.append(s("path", { d: `${yol} L${X(p.length - 1).toFixed(1)} ${H - ALT} L${SOL} ${H - ALT} Z`, class: "gr-alan" }));
-  svg.append(s("path", { d: yol, class: "gr-cizgi" }));
+  svg.append(s("path", { d: yol, class: "gr-cizgi", pathLength: 1 }));
   svg.append(s("circle", { cx: X(p.length - 1), cy: Y(son), r: 4, class: "gr-uc" }));
   // Üzerine gelme katmanı
   const dikey = s("line", { y1: UST, y2: H - ALT, class: "gr-dikey", visibility: "hidden" });
@@ -122,7 +130,7 @@ export function grafiklerCiz(veri) {
     b.onclick = () => { dugmeler.forEach((x) => x.setAttribute("aria-pressed", String(x === b))); ciz(g); };
     return b;
   });
-  const ciz = (g) => { izgara.textContent = ""; Object.values(veri.seriler).forEach((x) => { if (x.noktalar.length > 2) izgara.append(kart(x, g)); }); };
+  const ciz = (g) => { izgara.textContent = ""; Object.values(veri.seriler).forEach((x) => { if (x.noktalar.length > 2) izgara.append(gorunce(kart(x, g))); }); };
   const guncel = new Date(veri.olusturma).toLocaleDateString("en-US", { day: "numeric", month: "long", timeZone: "America/New_York" });
   kap.append(
     h("div", { class: "gr-ust" }, h("h3", { id: "gr-baslik", text: "How prices moved" }), h("div", { class: "gr-aralik", role: "group", "aria-label": "Time range" }, ...dugmeler)),

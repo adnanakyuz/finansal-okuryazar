@@ -73,6 +73,15 @@
    "spot": "After years of talks, the two sides signed in Brussels. It still needs a yes from the European Parliament."
   }
  ],
+ "gununRakami": {
+  "rakam": "$1 billion",
+  "metin": "What Google will pay over its AI chatbot and children's privacy, the largest penalty ever under that US rule.",
+  "git": "tech",
+  "kaynak": {
+   "ad": "US Federal Trade Commission",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+  }
+ },
  "piyasalar": [
   {
    "ad": "S&P 500",
@@ -306,7 +315,8 @@
    "ikinciKaynak": {
     "ad": "Al Jazeera, citing Reuters",
     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
-   }
+   },
+   "harita": "GULF"
   },
   {
    "bolge": "Europe",
@@ -321,7 +331,8 @@
    "ikinciKaynak": {
     "ad": "CNBC",
     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-   }
+   },
+   "harita": "GB"
   },
   {
    "bolge": "Asia",
@@ -336,7 +347,8 @@
    "ikinciKaynak": {
     "ad": "CNBC",
     "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
-   }
+   },
+   "harita": "IN"
   },
   {
    "bolge": "Asia",
@@ -351,7 +363,8 @@
    "ikinciKaynak": {
     "ad": "Jiji Press",
     "url": "https://jen.jiji.com/business/economy/2026121001130/"
-   }
+   },
+   "harita": "JP"
   },
   {
    "bolge": "Africa",
@@ -366,7 +379,8 @@
    "ikinciKaynak": {
     "ad": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours"
-   }
+   },
+   "harita": "NG"
   },
   {
    "bolge": "Latin America",
@@ -377,7 +391,8 @@
    "kaynak": {
     "ad": "World Trade Organization",
     "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
-   }
+   },
+   "harita": "BR"
   },
   {
    "bolge": "North America",
@@ -392,7 +407,8 @@
    "ikinciKaynak": {
     "ad": "BBC",
     "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
-   }
+   },
+   "harita": "US"
   }
  ],
  "teknoloji": [
@@ -585,11 +601,12 @@
   "baslik": "Only a dip",
   "altyazi": "“The analysts say it is only a dip, sir.”",
   "dayanak": "The S&P 500 nearly lost its whole 2026 gain this week, before two days of buying.",
-  "cizim": "Inside a grand drawing room that is flooding, water up to the seat of the armchair. Mr. Ashford sits calmly in the armchair reading a newspaper. Hobbs the butler stands beside him knee-deep in water, holding a silver tray with a teacup. A goldfish swims past.",
+  "cizim": "A flooded drawing room. Mr. Ashford sits calmly in his armchair reading a newspaper while the water covers the floor. Hobbs stands in the water with tea on a silver tray. Two goldfish swim past.",
   "karakterler": [
    "ashford",
    "hobbs"
-  ]
+  ],
+  "gorsel": "karikatur/only-a-dip.webp"
  },
  "koseYazilari": [
   {

@@ -82,6 +82,10 @@ Numbers in brackets are how many items are allowed.
   "manset": { "ustBaslik": "", "baslik": "Plain, no hype", "spot": "", "ozet": ["(2-5)"] },
   "ikinciMansetler": [ { "ustBaslik": "", "baslik": "", "spot": "" } ],              // (2-3)
 
+  // The big number between the lead and the markets. At most 13 characters, and the same figure must appear elsewhere
+  // in the issue. Choose the one that surprises and teaches, not the largest. The text (30-150) says what it is.
+  "gununRakami": { "rakam": "$1 billion", "metin": "", "git": "tech", "kaynak": {"ad":"","url":""}, "ikinciKaynak": {} },
+
   "piyasalar": [ { "ad": "Gold, per ounce", "deger": "$3,709", "degisim": "2.5%",     // (6-16) no sign in degisim
                    "yon": "up|down|flat", "neden": "Why it moved and what it means",
                    "anahtar": "gold", "kaynak": {"ad":"","url":""}, "ikinciKaynak": {"ad":"","url":""} } ],
@@ -99,6 +103,8 @@ Numbers in brackets are how many items are allowed.
              "kutular": [ { "baslik": "What is ...?", "metin": "" } ] },                 // (0-4)
 
   "gundem": [ { "bolge": "Africa", "etiket": "Energy", "baslik": "", "metin": "",          // (5-10)
+                "harita": "NG",   // where it happened, for the map: two-letter country code, or EU, GULF (Strait of Hormuz), RED_SEA
+                                  // for a story about two countries, the one it matters most to. Leave out only when "bolge" is Global
                 "etki": "What it means for you", "kaynak": {}, "ikinciKaynak": {} } ],
   "teknoloji": [ { "bolge": "", "etiket": "", "baslik": "", "metin": "", "neden": "Why it matters",
                    "kaynak": {}, "ikinciKaynak": {} } ],                                   // (4-8) see AI & Tech below

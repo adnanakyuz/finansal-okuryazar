@@ -1,1 +1,116 @@
-{ "cizimler": [] }
+{
+ "cizimler": [
+  {
+   "gorsel": "karikatur/only-a-dip.webp",
+   "cizim": "A flooded drawing room. Mr. Ashford sits calmly in his armchair reading a newspaper while the water covers the floor. Hobbs stands in the water with tea on a silver tray. Two goldfish swim past.",
+   "karakterler": [
+    "ashford",
+    "hobbs"
+   ],
+   "altyazi": "The analysts say it is only a dip, sir.",
+   "konular": [
+    "falling shares",
+    "market losses",
+    "denial"
+   ]
+  },
+  {
+   "gorsel": "karikatur/the-adviser.webp",
+   "cizim": "The Grim Reaper sits behind a desk as a financial adviser and studies a file, his scythe beside an umbrella. Nora waits on a small chair in front of him.",
+   "karakterler": [
+    "nora"
+   ],
+   "altyazi": "Good news. At this rate, your savings will last the rest of your life.",
+   "konular": [
+    "pensions",
+    "retirement",
+    "savings",
+    "inflation"
+   ]
+  },
+  {
+   "gorsel": "karikatur/up-and-coming.webp",
+   "cizim": "Nora stands on a stepladder in an empty field and looks through a long telescope at a small house on the moon.",
+   "karakterler": [
+    "nora"
+   ],
+   "altyazi": "The agent says it is an up-and-coming area.",
+   "konular": [
+    "house prices",
+    "mortgages",
+    "rent"
+   ]
+  },
+  {
+   "gorsel": "karikatur/the-ladder.webp",
+   "cizim": "Mr. Ashford sits on top of a high wall and pulls the ladder up after him. Nora stands below and looks up.",
+   "karakterler": [
+    "ashford",
+    "nora"
+   ],
+   "altyazi": "Anyone can climb it. I did.",
+   "konular": [
+    "inequality",
+    "wages",
+    "jobs",
+    "wealth"
+   ]
+  },
+  {
+   "gorsel": "karikatur/the-small-print.webp",
+   "cizim": "A mansion burns in the background. Mr. Ashford sits at a garden table and reads a document with a magnifying glass. Hobbs waits with a tiny watering can.",
+   "karakterler": [
+    "ashford",
+    "hobbs"
+   ],
+   "altyazi": "It appears we are covered for everything except fire, sir.",
+   "konular": [
+    "insurance",
+    "climate",
+    "disasters",
+    "contracts"
+   ]
+  },
+  {
+   "gorsel": "karikatur/creative-work.webp",
+   "cizim": "A robot types at Nora's desk. Nora stands beside it with her things in a box and a mop in her hand.",
+   "karakterler": [
+    "nora"
+   ],
+   "altyazi": "They told me it would free me up for more creative work.",
+   "konular": [
+    "artificial intelligence",
+    "jobs",
+    "robots",
+    "layoffs"
+   ]
+  },
+  {
+   "gorsel": "karikatur/healthy-correction.webp",
+   "cizim": "Mr. Ashford lies in a hospital bed, still in his suit. One monitor shows a falling line. A doctor leans over him with a worried face.",
+   "karakterler": [
+    "ashford"
+   ],
+   "altyazi": "The line is falling, but the experts call it a healthy correction.",
+   "konular": [
+    "falling shares",
+    "forecasts",
+    "recession"
+   ]
+  },
+  {
+   "gorsel": "karikatur/customer-service.webp",
+   "cizim": "Five men in suits hold a seance around a boardroom table. They sit in the dark around one candle, and a telephone headset hangs on the chair at the head.",
+   "karakterler": [
+    "ashford"
+   ],
+   "altyazi": "We are trying to reach someone from Customer Service.",
+   "konular": [
+    "banks",
+    "companies",
+    "chatbots",
+    "outages"
+   ]
+  }
+ ]
+}

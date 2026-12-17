@@ -4,6 +4,7 @@
 //           node scripts/dogrula.mjs 2026-10-18 → yalnızca o günü denetle (arşiv yine kontrol edilir)
 import { access, readdir, readFile } from "node:fs/promises";
 import { dogrula, reklamGecerli } from "../sema.js";
+import { YERLER } from "../harita-veri.js";
 
 const KLASOR = new URL("../sayilar/", import.meta.url);
 const hedef = process.argv[2];
@@ -58,6 +59,7 @@ for (const f of dosyalar) {
     if (beklenen && (d.ders.id !== beklenen.id || d.ders.seviye !== beklenen.seviye)) hatalar.push(`ders: müfredatta sıradaki ders "${beklenen.id}" (seviye ${beklenen.seviye}), bu sayıda "${d.ders.id}" var`);
     if (dersTekrar) hatalar.push(`ders: "${d.ders.id}" ${dersTekrar} sayısında zaten işlendi`);
   }
+  (d.gundem || []).forEach((g, i) => { if (g?.harita && !YERLER[g.harita]) hatalar.push(`gundem[${i}].harita: "${g.harita}" haritada yok`); });
   if (cizimTekrar) hatalar.push(`karikatur.gorsel: ${d.karikatur.gorsel} ${cizimTekrar} sayısında zaten kullanıldı`);
   if (d.karikatur?.gorsel && !/^https:/.test(d.karikatur.gorsel)) {
     try { await access(new URL("../" + d.karikatur.gorsel, import.meta.url)); } catch { hatalar.push(`karikatur.gorsel: ${d.karikatur.gorsel} dosyası yok`); }

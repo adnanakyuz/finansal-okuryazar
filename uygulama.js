@@ -1,6 +1,7 @@
 // Mr. Wealth Daily: sayfanin kodu. Sayiyi okur, denetler (sema.js) ve ekrana yazar.
 import { dogrula, reklamGecerli, KOSELER, SEVIYELER, BOLUM_ADI } from "./sema.js";
-import { grafiklerCiz } from "./grafik.js";
+import { grafiklerCiz, gorunce } from "./grafik.js";
+import { haritaCiz } from "./harita.js";
 
 const $ = (s) => document.querySelector(s);
 const arr = (v) => (Array.isArray(v) ? v : []);
@@ -26,7 +27,7 @@ $("#buyut").onclick = () => { olcek = OLCEK[Math.min(OLCEK.length - 1, OLCEK.ind
 olcekUygula();
 
 /* Sections */
-const BOLUMLER = [["s-two", "In two minutes"], ["s-front", "Front page"], ["s-markets", "Markets"], ["s-tech", "AI & Tech"], ["s-outlook", "Price outlook"], ["s-file", "The File"], ["s-world", "The World"], ["s-lesson", "Daily Lesson"], ["s-desk", "The Desk"], ["s-cartoon", "Cartoon"], ["s-next", "What next"], ["s-cal", "Calendar"], ["s-gloss", "Glossary"], ["s-src", "Sources"]];
+const BOLUMLER = [["s-two", "In two minutes"], ["s-front", "Front page"], ["s-markets", "Markets"], ["s-tech", "AI & Tech"], ["s-cartoon", "Cartoon"], ["s-outlook", "Price outlook"], ["s-file", "The File"], ["s-world", "The World"], ["s-lesson", "Daily Lesson"], ["s-desk", "The Desk"], ["s-next", "What next"], ["s-cal", "Calendar"], ["s-gloss", "Glossary"], ["s-src", "Sources"]];
 const sayfa = (id, baslik, alt) => { const s = el("section", { class: "page", id }); s.append(el("div", { class: "ph" }, el("h2", { text: baslik }), alt ? el("span", { text: alt }) : null)); return s; };
 
 /* Advertisements: reklam.json, closed until the owner opens it. Own files only, no third-party code. */
@@ -46,6 +47,15 @@ function reklamKoy() {
 fetch("reklam.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j?.acik === true) { reklamlar = arr(j.reklamlar).filter((x) => !reklamGecerli(x).length); if (current) reklamKoy(); } }).catch(() => {});
 
 let liste = [], current = null;
+
+/* One bar per interest rate, all on the same scale, so the rates can be compared at a glance. A range gets a lighter end. */
+const faizOku = (t) => { const m = str(t).match(/^\s*(\d+(?:\.\d+)?)\s*%?(?:\s*[–-]\s*(\d+(?:\.\d+)?))?\s*%/); return m ? [Number(m[1]), Number(m[2] ?? m[1])] : null; };
+function faizCubugu(metin, hepsi) {
+  const r = faizOku(metin), tum = arr(hepsi).map((f) => faizOku(f.mevcut));
+  if (!r || tum.some((x) => !x)) return null;
+  const en = Math.max(1, ...tum.map((x) => x[1])), y = (v) => (v / en * 100).toFixed(1) + "%";
+  return el("div", { class: "cubuk", "aria-hidden": "true" }, el("i", { style: "width:" + y(r[1]) }), el("i", { style: "width:" + y(r[0]) }));
+}
 function render(d) {
   current = d;
   $("#m-date").textContent = str(d.tarihMetni || d.tarih);
@@ -80,12 +90,16 @@ function render(d) {
     el("div", { class: "side" }, arr(d.ikinciMansetler).map((a) => el("article", null, el("div", { class: "kicker", text: str(a.ustBaslik) }), el("h3", { text: str(a.baslik) }), el("p", { text: str(a.spot) })))));
   P.append(s1);
 
+  // Number of the day
+  const R = d.gununRakami;
+  if (R) P.append(el("aside", { class: "rakam", "aria-label": "Number of the day" }, el("b", { class: "num", text: str(R.rakam) }), el("div", null, el("p", { text: str(R.metin) }), el("p", { class: "src" }, el("a", { href: "#s-" + R.git, text: "Read more in " + BOLUM_ADI[R.git] }), ". Source: ", link(R.kaynak?.url, str(R.kaynak?.ad))))));
+
   // Markets
   const s2 = sayfa("s-markets", "The markets", "What moved, and why it matters");
   s2.append(el("div", { class: "tblwrap" }, el("table", { class: "mk" },
     el("thead", null, el("tr", null, el("th", { text: "Market" }), el("th", { text: "Level", style: "text-align:right" }), el("th", { text: "Change", style: "text-align:right" }), el("th", { class: "w", text: "Why it moved" }))),
     el("tbody", null, arr(d.piyasalar).map((m) => el("tr", null, el("td", { class: "n", text: str(m.ad) }), el("td", { class: "v num", text: str(m.deger) }), el("td", { class: `c num ${m.yon}`, text: `${YON[m.yon] || ""} ${str(m.degisim)}` }), el("td", { class: "w" }, str(m.neden), kaynaklar(m))))))));
-  if (arr(d.faiz).length) s2.append(el("div", { class: "rates" }, arr(d.faiz).map((f) => el("div", { class: "rate" }, el("h4", { text: str(f.kurum) }), el("div", { class: "now num", text: str(f.mevcut) }), el("p", { text: str(f.beklenti) })))));
+  if (arr(d.faiz).length) s2.append(el("div", { class: "rates" }, arr(d.faiz).map((f) => { const c = faizCubugu(f.mevcut, d.faiz), k = el("div", { class: "rate" }, el("h4", { text: str(f.kurum) }), el("div", { class: "now num", text: str(f.mevcut) }), c, el("p", { text: str(f.beklenti) })); return c ? gorunce(k) : k; })));
   const gy = el("div"); s2.append(gy);
   fetch("veri/gecmis.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((g) => { if (g && Object.keys(g.seriler || {}).length) gy.append(grafiklerCiz(g)); }).catch(() => {});
   P.append(s2);
@@ -93,6 +107,14 @@ function render(d) {
   // News
   const haber = (id, baslik, alt, liste, ek, ekAd, oneCikan) => { const s = sayfa(id, baslik, alt); s.append(el("div", { class: "news" }, liste.map((g, n) => el("article", oneCikan && !n ? { class: "lead" } : null, el("div", { class: "kicker", text: g.bolge ? `${g.bolge}, ${str(g.etiket)}` : str(g.etiket) }), el("h3", { text: str(g.baslik) }), el("p", { text: str(g.metin) }), g[ek] ? el("p", { class: "why" }, el("b", { text: ekAd + " " }), str(g[ek])) : null, kaynaklar(g))))); P.append(s); };
   if (var_["s-tech"]) haber("s-tech", "AI & Tech", "Artificial intelligence, chips, security and the companies behind them", arr(d.teknoloji), "neden", "Why it matters:", true);
+
+  // Cartoon
+  if (var_["s-cartoon"]) {
+    const K = d.karikatur;
+    const s = sayfa("s-cartoon", "The cartoon", str(K.baslik));
+    s.append(el("figure", { class: "cartoon" }, el("div", { class: "frame" }, el("img", { src: K.gorsel, alt: str(K.cizim || K.baslik), width: 1184, height: 880, loading: "lazy" })), el("figcaption", { text: str(K.altyazi) }), el("p", { class: "ctx", text: str(K.dayanak) })));
+    s.classList.add("acik"); P.append(s);
+  }
 
   // Price outlook
   if (var_["s-outlook"]) {
@@ -109,6 +131,12 @@ function render(d) {
 
   // News
   haber("s-world", "The World", "What happened, region by region", arr(d.gundem), "etki", "What it means for you:");
+  const dunya = $("#s-world"), kartlar = [...dunya.querySelectorAll(".news article")];
+  const harita = haritaCiz(arr(d.gundem).map((g, i) => ({ no: i + 1, kod: g.harita, baslik: str(g.baslik), git: () => {
+    kartlar.forEach((k) => k.classList.remove("secili")); kartlar[i].classList.add("secili");
+    kartlar[i].tabIndex = -1; kartlar[i].focus({ preventScroll: true }); kartlar[i].scrollIntoView({ block: "center" });
+  } })));
+  if (harita) { dunya.querySelector(".ph").after(harita); kartlar.forEach((k, i) => k.querySelector(".kicker").prepend(el("span", { class: "h-no num", text: i + 1 }))); }
 
   // Daily Lesson
   const Dr = d.ders || {}, Or = Dr.ornek || {};
@@ -118,20 +146,12 @@ function render(d) {
     el("div", null, el("h3", { text: str(Dr.baslik) }), el("p", { class: "sum", text: str(Dr.ozet) }), arr(Dr.paragraflar).map((p) => el("p", { class: "txt", text: str(p) })), kaynak(Dr.kaynak),
       onceki.length ? el("p", { class: "earlier" }, "Earlier lessons: ", onceki.map((x) => el("a", { href: "#" + x.tarih, text: `${x.ders.no}. ${x.ders.baslik}` }))) : null),
     el("aside", null, el("div", { class: "box paper" }, el("h4", { text: str(Or.baslik) }), el("p", { text: str(Or.metin) })), el("div", { class: "box" }, el("h4", { text: "Try this today" }), el("p", { text: str(Dr.bugun) })))), tavsiyeDegil());
-  P.append(sL);
+  sL.classList.add("acik"); P.append(sL);
 
   // The Desk
   const s4 = sayfa("s-desk", "The Desk", "Columns");
   s4.append(el("div", { class: "cols" }, arr(d.koseYazilari).map((c) => el("article", { class: "col" }, el("div", { class: "kicker", text: str(c.kose) }), el("h3", { text: str(c.baslik) }), el("div", { class: "by", text: str(c.imza || KOSELER[c.kose]) }), arr(c.paragraflar).map((p) => el("p", { text: str(p) })), c.ilham ? el("p", { class: "insp" }, "Inspired by ", el("b", { text: str(c.ilham.kisi) }), `, ${str(c.ilham.kim)}: ${str(c.ilham.ne)} `, link(c.ilham.kaynak?.url, "Source")) : null))), tavsiyeDegil());
   P.append(s4);
-
-  // Cartoon
-  if (var_["s-cartoon"]) {
-    const K = d.karikatur;
-    const s = sayfa("s-cartoon", "The cartoon", str(K.baslik));
-    s.append(el("figure", { class: "cartoon" }, el("div", { class: "frame" }, el("img", { src: K.gorsel, alt: str(K.baslik), loading: "lazy" })), el("figcaption", { text: str(K.altyazi) }), el("p", { class: "ctx", text: str(K.dayanak) })));
-    P.append(s);
-  }
 
   // What could happen
   const S = d.senaryolar || {};

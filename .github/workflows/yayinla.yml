@@ -70,7 +70,7 @@ jobs:
       - name: Yalnızca okura gidecek dosyaları topla
         run: |
           mkdir _site
-          cp -r index.html uygulama.js acilis.js sema.js grafik.js reklam.json yazi sw.js manifest.webmanifest coin.webp coin_spin.webm karikatur sayilar _site/
+          cp -r index.html uygulama.js acilis.js sema.js grafik.js harita.js harita-veri.js reklam.json yazi sw.js manifest.webmanifest coin.webp coin_spin.webm karikatur sayilar _site/
           mkdir -p _site/ikonlar && cp ikonlar/ikon-*.png _site/ikonlar/
           mkdir -p _site/veri && cp veri/gecmis.json _site/veri/ 2>/dev/null || true
           if [ -d reklam ]; then cp -r reklam _site/; fi

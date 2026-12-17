@@ -28,6 +28,9 @@ export const BOLUM_ADI = { front: "The lead", markets: "Markets", outlook: "Pric
 // Gazete tamamen globaldir: haberler bu bölgelerden gelir, bir sayıda en az 4 farklı bölge olur.
 export const BOLGELER = ["Global", "North America", "Latin America", "Europe", "Middle East", "Africa", "Asia", "Oceania"];
 
+// Haritadaki yer: iki harfli ülke kodu ya da bu özel yerlerden biri (harita-veri.js ile aynı).
+export const OZEL_YER = ["EU", "GULF", "RED_SEA"];
+
 // Her sayfada sabit duran ibare.
 export const UYARI = "Not investment advice";
 
@@ -117,6 +120,14 @@ export function dogrula(d) {
     metin(a?.ustBaslik, `ikinciMansetler[${i}].ustBaslik`); metin(a?.baslik, `ikinciMansetler[${i}].baslik`, 8); metin(a?.spot, `ikinciMansetler[${i}].spot`, 20);
   });
 
+  // Günün rakamı: kısa, kaynaklı ve sayının başka bir yerinde de aynen geçen bir rakam.
+  const GR = nesne(d.gununRakami, "gununRakami");
+  if (metin(GR.rakam, "gununRakami.rakam", 1) && (GR.rakam.length > 13 || !/\d/.test(GR.rakam))) hata("gununRakami.rakam: en fazla 13 karakter olmalı ve rakam içermeli");
+  if (metin(GR.metin, "gununRakami.metin", 30) && GR.metin.length > 150) hata("gununRakami.metin: en fazla 150 karakter olmalı");
+  if (!(GR.git in BOLUM_ADI)) hata(`gununRakami.git: ${Object.keys(BOLUM_ADI).join(" / ")} olmalı`);
+  ikiKaynak(GR, "gununRakami");
+  if (GR.rakam && !JSON.stringify({ ...d, gununRakami: null }).includes(GR.rakam)) hata("gununRakami.rakam: bu rakam gazetenin başka bir yerinde aynen geçmiyor");
+
   dizi(d.piyasalar, "piyasalar", 6, 16).forEach((m, i) => {
     const y = `piyasalar[${i}]`;
     metin(m?.ad, `${y}.ad`); metin(m?.deger, `${y}.deger`); metin(m?.degisim, `${y}.degisim`); metin(m?.neden, `${y}.neden`, 20);
@@ -141,6 +152,10 @@ export function dogrula(d) {
     ikiKaynak(g, y);
   });
   haber(d.gundem, "gundem", 5, 10, "etki");
+  // Harita: yeri belli her dünya haberi haritada numarasıyla durur.
+  (Array.isArray(d.gundem) ? d.gundem : []).forEach((g, i) => {
+    if (g?.harita == null ? g?.bolge !== "Global" : !/^[A-Z]{2}$/.test(g.harita) && !OZEL_YER.includes(g.harita)) hata(`gundem[${i}].harita: haberin geçtiği ülkenin iki harfli kodu (NG, JP...) ya da ${OZEL_YER.join(" / ")} olmalı`);
+  });
   const G = Array.isArray(d.gundem) ? d.gundem : [], bolgeler = new Set(G.map((g) => g?.bolge));
   if (bolgeler.size < 4) hata(`gundem: gazete globaldir, en az 4 farklı bölge olmalı (şu an ${bolgeler.size}: ${[...bolgeler].join(", ")})`);
   if (G.filter((g) => g?.bolge === "North America").length * 2 > G.length) hata("gundem: haberlerin yarısından fazlası Kuzey Amerika'dan olamaz");
