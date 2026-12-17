@@ -1,110 +1,110 @@
 {
-  "olusturma": "2026-12-17T08:58:21.198Z",
+  "olusturma": "2026-12-17T20:26:03.379Z",
   "not": "Otomatik çekildi. Değişimler bir önceki çalıştırmaya göredir.",
   "kalemler": {
     "tcmb_usd": {
       "ad": "USD/TRY (TCMB döviz satış)",
-      "deger": 51.2805,
+      "deger": 51.3053,
       "birim": "TL",
       "kaynak": "TCMB gösterge kuru",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 0,
-      "alis": 51.1883,
-      "bultenTarihi": "16.12.2026"
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 0.05,
+      "alis": 51.2131,
+      "bultenTarihi": "17.12.2026"
     },
     "tcmb_eur": {
       "ad": "EUR/TRY (TCMB döviz satış)",
-      "deger": 54.9839,
+      "deger": 54.8634,
       "birim": "TL",
       "kaynak": "TCMB gösterge kuru",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 0,
-      "alis": 54.885,
-      "bultenTarihi": "16.12.2026"
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": -0.22,
+      "alis": 54.7647,
+      "bultenTarihi": "17.12.2026"
     },
     "tcmb_gbp": {
       "ad": "GBP/TRY (TCMB döviz satış)",
-      "deger": 65.6337,
+      "deger": 65.6642,
       "birim": "TL",
       "kaynak": "TCMB gösterge kuru",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 0,
-      "alis": 65.2933,
-      "bultenTarihi": "16.12.2026"
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 0.05,
+      "alis": 65.3236,
+      "bultenTarihi": "17.12.2026"
     },
     "ecb_usdtry": {
       "ad": "USD/TRY (ECB referans)",
-      "deger": 51.283,
+      "deger": 51.307,
       "birim": "TL",
       "kaynak": "Avrupa Merkez Bankası (Frankfurter)",
       "url": "https://www.frankfurter.app",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 0.06,
-      "gun": "2026-12-16"
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 0.05,
+      "gun": "2026-12-17"
     },
     "ecb_eurusd": {
       "ad": "EUR/USD (ECB referans)",
-      "deger": 1.0704,
+      "deger": 1.0711,
       "birim": "$",
       "kaynak": "Avrupa Merkez Bankası (Frankfurter)",
       "url": "https://www.frankfurter.app",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": -0.27,
-      "gun": "2026-12-16"
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 0.07,
+      "gun": "2026-12-17"
     },
     "btc_usd": {
       "ad": "Bitcoin",
-      "deger": 45073,
+      "deger": 46039,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/tr/coins/bitcoin",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 2.92,
-      "degisim24sYuzde": 1.78,
-      "tl": 2312612
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 2.14,
+      "degisim24sYuzde": 5.35,
+      "tl": 2362245
     },
     "eth_usd": {
       "ad": "Ethereum",
-      "deger": 1404.36,
+      "deger": 1491.91,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/tr/coins/ethereum",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 2.75,
-      "degisim24sYuzde": 1.64,
-      "tl": 72055
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 6.23,
+      "degisim24sYuzde": 10.49,
+      "tl": 76549
     },
     "ons_altin": {
       "ad": "Ons altın",
-      "deger": 3679.01,
+      "deger": 3708.6699,
       "birim": "$",
       "kaynak": "gold-api.com",
       "url": "https://gold-api.com",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 1.29,
-      "kaynakZamani": "2026-12-17T08:58:06Z"
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 0.81,
+      "kaynakZamani": "2026-12-17T20:25:38Z"
     },
     "ons_gumus": {
       "ad": "Ons gümüş",
-      "deger": 43.298,
+      "deger": 43.626,
       "birim": "$",
       "kaynak": "gold-api.com",
       "url": "https://gold-api.com",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 3.43,
-      "kaynakZamani": "2026-12-17T08:58:06Z"
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 0.76,
+      "kaynakZamani": "2026-12-17T20:26:07Z"
     },
     "gram_altin": {
       "ad": "Gram altın (hesaplanan)",
-      "deger": 6065.9029,
+      "deger": 6117.6674,
       "birim": "TL",
       "kaynak": "Hesap: ons altın × USD/TRY ÷ 31,10",
       "url": "https://gold-api.com",
-      "zaman": "2026-12-17T08:58:21.198Z",
-      "degisimYuzde": 1.36,
+      "zaman": "2026-12-17T20:26:03.379Z",
+      "degisimYuzde": 0.85,
       "hesap": true
     }
   },
