@@ -46,6 +46,20 @@ const GUNLER = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"
 const AYLAR = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const kelime = (t) => String(t || "").trim().split(/\s+/).filter(Boolean).length;
 
+// Reklam kuralları (Better Ads + AdSense yerleşim ilkeleri + gazetenin güveni). Boş liste = geçerli.
+export const REKLAM_YERLERI = ["ozet", "teknoloji", "ders"];
+const REKLAM_YASAK = /\b(crypto|bitcoin|token|presale|forex|fx trading|cfds?|binary options?|casino|betting|gambl\w*|payday|get rich|guaranteed|risk[- ]free|double your|signals?)\b/i;
+export function reklamGecerli(r) {
+  const h = [], yazi = (k, en) => { if (typeof r?.[k] !== "string" || !r[k].trim() || r[k].length > en) h.push(`${k}: 1-${en} karakter olmalı`); };
+  yazi("reklamveren", 60); yazi("baslik", 70); yazi("metin", 160);
+  if (!REKLAM_YERLERI.includes(r?.yer)) h.push(`yer: ${REKLAM_YERLERI.join(" / ")} olmalı`);
+  if (!/^https:\/\/[^\s]+\.[^\s]+/.test(r?.url || "")) h.push("url: https:// ile başlamalı");
+  if (r?.gorsel != null && !/^reklam\/[\w-]+\.(webp|png|jpg)$/.test(r.gorsel)) h.push("gorsel: reklam/ klasöründe bir resim olmalı");
+  if (!TARIH.test(r?.baslangic || "") || !TARIH.test(r?.bitis || "") || r.baslangic > r.bitis) h.push("baslangic ve bitis: YYYY-AA-GG olmalı");
+  if (REKLAM_YASAK.test([r?.reklamveren, r?.baslik, r?.metin].join(" "))) h.push("yasak konu: kripto, forex, kumar ya da kazanç vaadi");
+  return h;
+}
+
 export function dogrula(d) {
   const hatalar = [], uyarilar = [];
   const hata = (m) => hatalar.push(m), uyari = (m) => uyarilar.push(m);
@@ -162,7 +176,7 @@ export function dogrula(d) {
     const KR = nesne(d.karikatur, "karikatur");
     metin(KR.baslik, "karikatur.baslik", 3); metin(KR.dayanak, "karikatur.dayanak", 20);
     if (metin(KR.altyazi, "karikatur.altyazi", 4) && KR.altyazi.length > 140) hata("karikatur.altyazi: en fazla 140 karakter olmalı");
-    if (KR.gorsel != null && !/^(karikatur\/[\w.-]+\.(webp|png|jpg|svg)|https:\/\/.+)$/.test(KR.gorsel)) hata("karikatur.gorsel: karikatur/ klasöründe bir görsel ya da https:// adresi olmalı");
+    if (KR.gorsel != null && !/^karikatur\/[\w-]+\.(webp|png|jpg)$/.test(KR.gorsel)) hata("karikatur.gorsel: karikatur/ klasöründe bir görsel olmalı");
     if (KR.gorsel == null) uyari("karikatur.gorsel: çizim henüz yok, bölüm sayfada görünmez");
     if (metin(KR.cizim, "karikatur.cizim", 60) && /\b(coins?|banknotes?|dollar bills?|cash|money)\b/i.test(KR.cizim)) hata("karikatur.cizim: çizimde para olmaz (para kuralı: yalnızca bizim W coin)");
     dizi(KR.karakterler, "karikatur.karakterler", 0, 2).forEach((k) => { if (!KARAKTERLER.includes(k)) hata(`karikatur.karakterler: "${k}" yok; ${KARAKTERLER.join(" / ")} olmalı`); });

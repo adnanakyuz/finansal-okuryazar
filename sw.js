@@ -1,8 +1,8 @@
 // Çevrimdışı okuma: her dosya önce internetten istenir, gelen kopya cihaza kaydedilir;
 // internet yoksa cihazdaki son kopya okunur. Sürüm değişince eski önbellek silinir
 // (Türkçe gazeteden kalan "fo-v9" dahil).
-const SURUM = "mwd-v2";
-const ISKELET = ["./", "index.html", "sema.js", "grafik.js", "manifest.webmanifest", "coin.webp", "ikonlar/ikon-64.png", "ikonlar/ikon-192.png"];
+const SURUM = "mwd-v3";
+const ISKELET = ["./", "index.html", "uygulama.js", "acilis.js", "sema.js", "grafik.js", "yazi/yazi.css", "yazi/playfair-latin.woff2", "yazi/inter-latin.woff2", "manifest.webmanifest", "coin.webp", "ikonlar/ikon-64.png", "ikonlar/ikon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(SURUM).then((c) => c.addAll(ISKELET)).then(() => self.skipWaiting()));
@@ -24,18 +24,11 @@ async function onceAg(req) {
   }
 }
 
-async function onceOnbellek(req) {
-  const c = await caches.open(SURUM);
-  const eski = await c.match(req);
-  const yeni = fetch(req).then((r) => { if (r.status === 200 || r.type === "opaque") c.put(req, r.clone()).catch(() => {}); return r; }).catch(() => eski);
-  return eski || yeni;
-}
-
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   // Para videosu parça parça istenir (Range); ona dokunma, tarayıcı kendi halletsin.
   if (req.method !== "GET" || req.headers.has("range")) return;
   const u = new URL(req.url);
-  if (u.origin === location.origin) { e.respondWith(onceAg(req)); return; }
-  if (u.hostname === "fonts.googleapis.com" || u.hostname === "fonts.gstatic.com") e.respondWith(onceOnbellek(req));
+  // Sürüm bilgisi her zaman internetten gelir, saklanmaz.
+  if (u.origin === location.origin && !u.pathname.endsWith("/surum.json")) e.respondWith(onceAg(req));
 });

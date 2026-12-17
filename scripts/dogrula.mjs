@@ -3,7 +3,7 @@
 // Kullanım: node scripts/dogrula.mjs            → hepsini denetle
 //           node scripts/dogrula.mjs 2026-10-18 → yalnızca o günü denetle (arşiv yine kontrol edilir)
 import { access, readdir, readFile } from "node:fs/promises";
-import { dogrula } from "../sema.js";
+import { dogrula, reklamGecerli } from "../sema.js";
 
 const KLASOR = new URL("../sayilar/", import.meta.url);
 const hedef = process.argv[2];
@@ -75,6 +75,17 @@ for (let i = 1; i < sirali.length; i++) {
   const [t0, n0] = sirali[i - 1], [t1, n1] = sirali[i];
   if (n1 <= n0) { yaz("✗", `${t1}: sayı numarası (${n1}) bir önceki sayıdan (${t0}: ${n0}) büyük olmalı`); hataVar = true; }
 }
+
+// Reklamlar (reklam.json): her biri kurallara uymalı, aynı yer ve tarihte iki reklam olmamalı.
+try {
+  const rk = JSON.parse(await readFile(new URL("../reklam.json", import.meta.url), "utf8")), l = Array.isArray(rk.reklamlar) ? rk.reklamlar : [];
+  for (const [i, r] of l.entries()) {
+    const h = reklamGecerli(r);
+    if (l.some((x, j) => j < i && x.yer === r.yer && x.baslangic <= r.bitis && r.baslangic <= x.bitis)) h.push(`${r.yer} yerinde aynı tarihte başka reklam var`);
+    if (r.gorsel) try { await access(new URL("../" + r.gorsel, import.meta.url)); } catch { h.push(`${r.gorsel} dosyası yok`); }
+    for (const x of h) { yaz("✗", `reklam.json [${i}]: ${x}`); hataVar = true; }
+  }
+} catch (e) { yaz("✗", `reklam.json okunamadı (${e.message})`); hataVar = true; }
 
 // Arşiv listesi dosyalarla birebir aynı olmalı.
 try {

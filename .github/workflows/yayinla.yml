@@ -23,12 +23,21 @@ jobs:
   denetle:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
+      # Güvenlik: sabah yazarı (Claude) yalnızca sayilar/ klasörüne yazabilir. Okuduğu bir haber sayfası onu
+      # kandırıp site kodunu değiştirtse bile yayın burada durur. Sahibi dosyayı yeniden kaydedince açılır.
+      - name: Yazar yalnızca sayı dosyalarına dokunmuş mu?
+        run: |
+          kotu=0
+          while IFS= read -r f; do
+            if [ "$(git log -1 --format=%ae -- "$f")" = "noreply@anthropic.com" ]; then echo "::error::$f dosyasını yazar değiştirmiş"; kotu=1; fi
+          done < <(git -c core.quotepath=off ls-files | grep -Ev '^(sayilar|arsiv-tr)/')
+          exit $kotu
       - name: Sayıları denetle
         run: node scripts/dogrula.mjs
       - name: Claude dalını main'e birleştir ve yayını başlat
@@ -57,24 +66,26 @@ jobs:
       name: github-pages
       url: ${{ steps.dagit.outputs.page_url || steps.dagit2.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Yalnızca okura gidecek dosyaları topla
         run: |
           mkdir _site
-          cp -r index.html sema.js grafik.js sw.js manifest.webmanifest coin.webp coin_spin.webm karikatur sayilar _site/
+          cp -r index.html uygulama.js acilis.js sema.js grafik.js reklam.json yazi sw.js manifest.webmanifest coin.webp coin_spin.webm karikatur sayilar _site/
           mkdir -p _site/ikonlar && cp ikonlar/ikon-*.png _site/ikonlar/
           mkdir -p _site/veri && cp veri/gecmis.json _site/veri/ 2>/dev/null || true
+          if [ -d reklam ]; then cp -r reklam _site/; fi
+          echo "{\"surum\":\"$(TZ=America/New_York date +%Y.%m.%d)-${{ github.run_number }}\"}" > _site/surum.json
           touch _site/.nojekyll
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: _site
       # GitHub bazen az önce yüklenen paketi hemen bulamıyor (17 Aralık 2026): bekle, bir kez daha dene.
       - id: dagit
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
         continue-on-error: true
       - if: steps.dagit.outcome == 'failure'
         run: sleep 45
       - id: dagit2
         if: steps.dagit.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
