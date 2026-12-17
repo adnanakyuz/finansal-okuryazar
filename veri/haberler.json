@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-17T20:32:18.172Z",
+ "olusturma": "2026-12-17T20:34:36.829Z",
  "not": "News from the last 72 hours, collected from free public feeds.",
  "haberler": [
   {
@@ -10,6 +10,14 @@
    "ozet": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "tarih": "2026-12-17T20:30:00.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Iranian FM visits western Africa to build trade and security relations",
+   "ozet": "Sahel region countries are changing their alliances with Western powers.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+   "tarih": "2026-12-17T20:20:31.000Z"
   },
   {
    "kaynak": "Al Jazeera",
@@ -914,14 +922,6 @@
    "tarih": "2026-12-17T13:30:36.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-   "ozet": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
-   "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-   "tarih": "2026-12-17T13:20:28.000Z"
-  },
-  {
    "kaynak": "European Central Bank",
    "bolge": "Europe",
    "resmi": true,
@@ -1031,6 +1031,15 @@
    "kaynak": "Bank of England",
    "bolge": "Europe",
    "resmi": true,
+   "baslik": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "ozet": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "tarih": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "kaynak": "Bank of England",
+   "bolge": "Europe",
+   "resmi": true,
    "baslik": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
    "ozet": "Exchange of letters between the Governor and the Chancellor",
    "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
@@ -1046,29 +1055,12 @@
    "tarih": "2026-12-17T12:00:00.000Z"
   },
   {
-   "kaynak": "Bank of England",
-   "bolge": "Europe",
-   "resmi": true,
-   "baslik": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-   "ozet": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-   "tarih": "2026-12-17T12:00:00.000Z"
-  },
-  {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Rwanda: Swisscontact Convenes Industry Leaders to Address Barriers to Business Growth in Rwanda",
    "ozet": "[New Times] As Rwanda pursues its target of creating 1.25 million productive and decent jobs by 2029, greater coordination between government, financial institutions, businesses and development partners could help address persistent barriers to enterprise growth and employment creation.",
    "url": "https://allafrica.com/stories/202612170363.html",
    "tarih": "2026-12-17T11:58:59.000Z"
-  },
-  {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Uganda: Government Plans 170km Railway to Link Soroti, Katakwi and Moroto",
-   "ozet": "[Nile Post] Government is preparing to develop a 170-kilometre railway connecting Soroti, Katakwi and Moroto in a move aimed at opening up the mineral-rich Karamoja sub-region to trade, industrial investment and wider economic activity.",
-   "url": "https://allafrica.com/stories/202612170352.html",
-   "tarih": "2026-12-17T11:55:15.000Z"
   },
   {
    "kaynak": "AllAfrica Business",
@@ -1566,6 +1558,14 @@
    "ozet": "The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors.",
    "url": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988",
    "tarih": "2026-12-17T02:39:45.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "Nigeria: Nigeria - AfDB Approves U.S.$400 Million to Expand Reliable Electricity Access to 7.5 Million Additional Nigerians",
+   "ozet": "[African Development Bank (AfDB)] On 15 December 2026 in Abidjan, the Board of Directors of the African Development Bank Group approved a US$400 million loan to expand reliable electricity access to about 7.5 million Nigerians, under the first phase of the Desert to Power programme in Nigeria. The financing will boost economic activity and strengthen essential services in underserved communities.",
+   "url": "https://allafrica.com/stories/202612170023.html",
+   "tarih": "2026-12-17T02:30:09.000Z"
   },
   {
    "kaynak": "BBC Business",
@@ -2478,18 +2478,18 @@
    "kaynak": "US FTC",
    "bolge": "North America",
    "resmi": true,
-   "baslik": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
-   "ozet": "Klarna failed to refund buyers despite advertising buyer protection, the FTC alleges Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides buyer protection on every purchase and full and fast refunds when sellers fail to deliver. View Press Release",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+   "baslik": "FTC Gives Final Approval to Order Requiring FleetCor to Pay $100 Million for Charging Unauthorized Fees",
+   "ozet": "The Federal Trade Commission has finalized an order requiring FleetCor to pay $100 million to settle an administrative action View Press Release",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
    "tarih": "2026-12-15T12:00:00.000Z"
   },
   {
    "kaynak": "US FTC",
    "bolge": "North America",
    "resmi": true,
-   "baslik": "FTC Gives Final Approval to Order Requiring FleetCor to Pay $100 Million for Charging Unauthorized Fees",
-   "ozet": "The Federal Trade Commission has finalized an order requiring FleetCor to pay $100 million to settle an administrative action View Press Release",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+   "baslik": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+   "ozet": "Klarna failed to refund buyers despite advertising buyer protection, the FTC alleges Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides buyer protection on every purchase and full and fast refunds when sellers fail to deliver. View Press Release",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
    "tarih": "2026-12-15T12:00:00.000Z"
   },
   {
