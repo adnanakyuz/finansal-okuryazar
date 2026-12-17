@@ -1,7 +1,7 @@
 // Çevrimdışı okuma: her dosya önce internetten istenir, gelen kopya cihaza kaydedilir;
 // internet yoksa cihazdaki son kopya okunur. Sürüm değişince eski önbellek silinir
 // (Türkçe gazeteden kalan "fo-v9" dahil).
-const SURUM = "mwd-v1";
+const SURUM = "mwd-v2";
 const ISKELET = ["./", "index.html", "sema.js", "grafik.js", "manifest.webmanifest", "coin.webp", "ikonlar/ikon-64.png", "ikonlar/ikon-192.png"];
 
 self.addEventListener("install", (e) => {
