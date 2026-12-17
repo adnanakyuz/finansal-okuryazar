@@ -55,7 +55,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.dagit.outputs.page_url }}
+      url: ${{ steps.dagit.outputs.page_url || steps.dagit2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Yalnızca okura gidecek dosyaları topla
@@ -69,5 +69,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub bazen az önce yüklenen paketi hemen bulamıyor (17 Aralık 2026): bekle, bir kez daha dene.
       - id: dagit
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.dagit.outcome == 'failure'
+        run: sleep 45
+      - id: dagit2
+        if: steps.dagit.outcome == 'failure'
         uses: actions/deploy-pages@v4
