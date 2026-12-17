@@ -20,6 +20,8 @@ How it should sound: a trusted adviser who has known the reader for years and re
 - Calm. No panic, no cheering, no exclamation marks, no slang.
 - Never write: "delve", "buckle up", "game-changer", "in today's fast-paced world", "let's dive in", "it's important to note", "in conclusion". Avoid "it's not X, it's Y" and three adjectives in a row.
 - Use "could", "may", "is expected to". Never "will" for prices.
+- **Say each thing once.** The two-minute briefing is the only summary. After that, a story is told in full in one place only: the lead, The File, AI & Tech or The World. The File goes deeper than the lead and adds what the lead did not say. A figure already explained is not explained again.
+- Short beats long. A busy reader should finish the whole paper in about 15 minutes.
 - The reader can be in Lagos, Delhi or Toronto. Say "in Britain", "in the United States". Do not write "we" or "our economy" about one country.
 
 ## 1. Accuracy comes first
@@ -86,7 +88,7 @@ Numbers in brackets are how many items are allowed.
   // in the issue. Choose the one that surprises and teaches, not the largest. The text (30-150) says what it is.
   "gununRakami": { "rakam": "$1 billion", "metin": "", "git": "tech", "kaynak": {"ad":"","url":""}, "ikinciKaynak": {} },
 
-  "piyasalar": [ { "ad": "Gold, per ounce", "deger": "$3,709", "degisim": "2.5%",     // (6-16) no sign in degisim
+  "piyasalar": [ { "ad": "Gold, per ounce", "deger": "$3,709", "degisim": "2.5%",     // (6-12) no sign in degisim
                    "yon": "up|down|flat", "neden": "Why it moved and what it means",
                    "anahtar": "gold", "kaynak": {"ad":"","url":""}, "ikinciKaynak": {"ad":"","url":""} } ],
   // Usual order: S&P 500, Nasdaq, a European, a Japanese and a Chinese or Indian index, Brent, gold,
@@ -94,7 +96,7 @@ Numbers in brackets are how many items are allowed.
 
   "faiz": [ { "kurum": "US Federal Reserve", "mevcut": "4.00–4.25%", "beklenti": "" } ],   // (3-8)
 
-  // Price outlook: what institutions expect (4-8). Think of gold, homes, rates, the dollar, oil, shares, cars, food.
+  // Price outlook: what institutions expect (4-6). Think of gold, homes, rates, the dollar, oil, shares, cars, food.
   "beklentiler": [ { "konu": "", "yon": "yukari|asagi|yatay|belirsiz", "vade": "2027", "ozet": "", "neden": "",
                      "kimDiyor": "Who says it, when, and who disagrees", "kaynak": {"ad":"","url":""} } ],
 
@@ -102,12 +104,12 @@ Numbers in brackets are how many items are allowed.
              "paragraflar": ["(3-8), at least 80 characters each"],
              "kutular": [ { "baslik": "What is ...?", "metin": "" } ] },                 // (0-4)
 
-  "gundem": [ { "bolge": "Africa", "etiket": "Energy", "baslik": "", "metin": "",          // (5-10)
+  "gundem": [ { "bolge": "Africa", "etiket": "Energy", "baslik": "", "metin": "",          // (5-8)
                 "harita": "NG",   // where it happened, for the map: two-letter country code, or EU, GULF (Strait of Hormuz), RED_SEA
                                   // for a story about two countries, the one it matters most to. Leave out only when "bolge" is Global
                 "etki": "What it means for you", "kaynak": {}, "ikinciKaynak": {} } ],
   "teknoloji": [ { "bolge": "", "etiket": "", "baslik": "", "metin": "", "neden": "Why it matters",
-                   "kaynak": {}, "ikinciKaynak": {} } ],                                   // (4-8) see AI & Tech below
+                   "kaynak": {}, "ikinciKaynak": {} } ],                                   // (4-7) see AI & Tech below
 
   "ders": { "no": 1, "id": "from mufredat.json", "seviye": 1, "baslik": "", "ozet": "",
             "paragraflar": ["(2-4)"],
@@ -123,6 +125,9 @@ Numbers in brackets are how many items are allowed.
   "senaryolar": { "olumlu": ["(1-5)"], "olumsuz": ["(1-5)"], "riskler": "", "uyari": "see section 1" },
   "ajanda": [ { "gun": "Wednesday, 23 Dec", "olay": "", "onem": "yuksek|orta" } ],        // (1-12)
   "sozluk": [ { "terim": "", "aciklama": "" } ],      // (2-6) words from today's news, none from the last 30 days
+  // Corrections (0-5). We never edit an old issue. If you find an error in an earlier issue, say so here, plainly:
+  // "On 17 December we wrote X. The correct figure is Y." The reader sees this at the top of the paper.
+  "duzeltmeler": [ { "tarih": "2026-12-17", "metin": "" } ],
   "teyitNotlari": ["What is uncertain, disputed or single-sourced, in plain words"],      // (0-15) readers see these
   "kaynaklar": [ { "baslik": "CNBC: oil prices and tanker attacks", "url": "" } ]         // (8-60) every link used above
 }
@@ -130,7 +135,7 @@ Numbers in brackets are how many items are allowed.
 
 ### AI & Tech
 This is one of the main sections of the paper and stands right after the markets. Give it time: plan at least a quarter of your research here.
-- 4 to 8 items, 6 or more on most days. The first is the lead: the most important story, with a little more text. At least half are about artificial intelligence.
+- 4 to 7 items, 5 or more on most days. The first is the lead: the most important story, with a little more text. At least half are about artificial intelligence.
 - Cover different ground: what AI companies and their customers do, rules and court cases, chips and data centres, cyber security, jobs, robots, cars, health, energy. Look beyond the United States: China, Europe, India, Japan, Korea, the Gulf, Africa.
 - `neden` answers a business owner: what does this change for my company, my costs, my staff, my customers or my savings?
 - At least two items of `ikiDakika` point here (`"git": "tech"`).

@@ -17,6 +17,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Mr. Wealth Daily" href="https://adnanakyuz.github.io/mr-wealth-daily/feed.xml">
 <link rel="canonical" href="https://adnanakyuz.github.io/mr-wealth-daily/">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="ikonlar/ikon-64.png" type="image/png">
@@ -292,6 +293,15 @@ footer{margin-top:50px;border-top:3px double var(--gold);padding:30px 0 60px;col
 .news article.secili{box-shadow:-14px 0 0 var(--bg2),14px 0 0 var(--bg2);background:var(--bg2);outline:0}
 @media (max-width:900px){.rakam{flex-direction:column;align-items:flex-start;gap:12px;padding:28px 0}.page.acik{padding:42px 0 46px}.harita{margin:0 -10px 14px}}
 
+/* About, corrections */
+.about{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:22px;scroll-margin-top:60px}
+.about>h2{margin-bottom:14px}.about-in{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.about h3{font-family:var(--serif);color:var(--ivory);font-size:1.1rem;margin-bottom:6px}.about p{color:var(--ivory2);font-size:.92rem;line-height:1.6}
+.fixes{border-left:3px solid var(--gold);background:var(--bg2);padding:12px 16px;margin:0 0 22px}
+.fixes h3{font:600 .95rem var(--sans);color:var(--gold);margin-bottom:4px}.fixes p{color:var(--ivory);font-size:.95rem}.fixes p+p{margin-top:6px}
+.srcs-k summary{cursor:pointer;font-weight:600;color:var(--ivory2);margin-bottom:12px}
+@media (max-width:900px){.about-in{grid-template-columns:1fr;gap:16px}}
+
 /* New version bar */
 .yeni{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:16px;background:var(--ivory,#ECE4D3);color:#131B29;padding:12px 14px 12px 20px;border-radius:4px;box-shadow:0 12px 34px rgba(0,0,0,.5);font-size:.95rem;width:max-content;max-width:calc(100vw - 28px)}
 .yeni[hidden]{display:none}
@@ -331,11 +341,25 @@ footer{margin-top:50px;border-top:3px double var(--gold);padding:30px 0 60px;col
   <div class="foot">
     <div>
       <h2>Pass it on</h2>
-      <p>Know someone who should read this every morning? Send them the paper. It is free.</p>
+      <p>Know someone who should read this every morning? Send them today's issue. It is free.</p>
       <div class="btns"><button type="button" id="paylas">Share</button><button type="button" id="kopyala" class="alt">Copy link</button></div>
     </div>
-    <div><p>Watch the stories come to life on YouTube: <a href="https://www.youtube.com/@mrwealthdaily" target="_blank" rel="noopener">@mrwealthdaily</a></p></div>
-    <p class="fine">Mr. Wealth Daily is written with the help of AI and checked against public sources. It can make mistakes. <b>This is not investment advice.</b> Nothing here is a recommendation to buy or sell; check official sources before any money decision. EST. 2001.</p>
+    <div>
+      <h2>Every morning</h2>
+      <p>A new issue is ready before 7 a.m. New York time.</p>
+      <div class="btns"><button type="button" id="kur" hidden>Install the app</button></div>
+      <p id="kur-ios" class="small" hidden>On iPhone or iPad: tap Share, then <b>Add to Home Screen</b>.</p>
+      <p class="small"><a href="feed.xml">RSS feed</a> · <a href="arsiv/">Every issue</a> · Watch the stories on YouTube: <a href="https://www.youtube.com/@mrwealthdaily" target="_blank" rel="noopener">@mrwealthdaily</a></p>
+    </div>
+    <section class="about" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About this paper</h2>
+      <div class="about-in">
+        <div><h3>Who makes it</h3><p>Mr. Wealth Daily is an independent, free newspaper from the team behind the Mr. Wealth channel on YouTube. No bank, broker or company pays for what we write, and we sell nothing in these pages.</p></div>
+        <div><h3>How it is made</h3><p>Each issue is written with the help of AI, from public sources that are opened and read. Every figure needs two sources from different organizations, or one official source. Market figures are compared automatically with data collected the same morning, and a second, separate check re-reads the most important figures about an hour after publication. What we could not confirm is listed under <a href="#s-src">Sources and checks</a>.</p></div>
+        <div><h3>Corrections</h3><p>We do not quietly change old issues. When we get something wrong, the correction is printed at the top of the next issue, and in the issue itself when we catch it the same day. Found a mistake? Tell us in the comments under our latest video on <a href="https://www.youtube.com/@mrwealthdaily" target="_blank" rel="noopener">YouTube</a>.</p></div>
+      </div>
+    </section>
+    <p class="fine">Mr. Wealth Daily is written with the help of AI and checked against public sources. It can make mistakes. <b>This is not investment advice.</b> Nothing here is a recommendation to buy or sell; check official sources before any money decision.</p>
     <p class="fine">No account, no cookies, no tracking. <span id="surum"></span></p>
   </div>
 </footer>

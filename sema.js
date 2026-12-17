@@ -128,7 +128,7 @@ export function dogrula(d) {
   ikiKaynak(GR, "gununRakami");
   if (GR.rakam && !JSON.stringify({ ...d, gununRakami: null }).includes(GR.rakam)) hata("gununRakami.rakam: bu rakam gazetenin başka bir yerinde aynen geçmiyor");
 
-  dizi(d.piyasalar, "piyasalar", 6, 16).forEach((m, i) => {
+  dizi(d.piyasalar, "piyasalar", 6, 12).forEach((m, i) => {
     const y = `piyasalar[${i}]`;
     metin(m?.ad, `${y}.ad`); metin(m?.deger, `${y}.deger`); metin(m?.degisim, `${y}.degisim`); metin(m?.neden, `${y}.neden`, 20);
     if (!["up", "down", "flat"].includes(m?.yon)) hata(`${y}.yon: up, down veya flat olmalı`);
@@ -151,7 +151,7 @@ export function dogrula(d) {
     if (!BOLGELER.includes(g?.bolge)) hata(`${y}.bolge: ${BOLGELER.join(" / ")} olmalı`);
     ikiKaynak(g, y);
   });
-  haber(d.gundem, "gundem", 5, 10, "etki");
+  haber(d.gundem, "gundem", 5, 8, "etki");
   // Harita: yeri belli her dünya haberi haritada numarasıyla durur.
   (Array.isArray(d.gundem) ? d.gundem : []).forEach((g, i) => {
     if (g?.harita == null ? g?.bolge !== "Global" : !/^[A-Z]{2}$/.test(g.harita) && !OZEL_YER.includes(g.harita)) hata(`gundem[${i}].harita: haberin geçtiği ülkenin iki harfli kodu (NG, JP...) ya da ${OZEL_YER.join(" / ")} olmalı`);
@@ -159,13 +159,13 @@ export function dogrula(d) {
   const G = Array.isArray(d.gundem) ? d.gundem : [], bolgeler = new Set(G.map((g) => g?.bolge));
   if (bolgeler.size < 4) hata(`gundem: gazete globaldir, en az 4 farklı bölge olmalı (şu an ${bolgeler.size}: ${[...bolgeler].join(", ")})`);
   if (G.filter((g) => g?.bolge === "North America").length * 2 > G.length) hata("gundem: haberlerin yarısından fazlası Kuzey Amerika'dan olamaz");
-  haber(d.teknoloji, "teknoloji", 4, 8, "neden");
+  haber(d.teknoloji, "teknoloji", 4, 7, "neden");
   if (iki.filter((x) => x?.git === "tech").length < 2) hata('ikiDakika: en az 2 madde yapay zekâ ve teknolojiden olmalı (git: "tech")');
 
   // Fiyat beklentileri: 18 Ekim 2026 sayısından itibaren zorunlu. Her beklentinin "kim diyor" ve kaynağı olmalı.
   if (d.beklentiler == null) {
     if (typeof d.tarih === "string") hata("beklentiler: bu bölüm zorunlu (en az 4 konu)");
-  } else dizi(d.beklentiler, "beklentiler", 4, 8).forEach((b, i) => {
+  } else dizi(d.beklentiler, "beklentiler", 4, 6).forEach((b, i) => {
     const y = `beklentiler[${i}]`;
     metin(b?.konu, `${y}.konu`); metin(b?.ozet, `${y}.ozet`, 30); metin(b?.neden, `${y}.neden`, 20); metin(b?.kimDiyor, `${y}.kimDiyor`, 5); metin(b?.vade, `${y}.vade`);
     if (!["yukari", "asagi", "yatay", "belirsiz"].includes(b?.yon)) hata(`${y}.yon: yukari, asagi, yatay veya belirsiz olmalı`);
@@ -226,6 +226,11 @@ export function dogrula(d) {
 
   dizi(d.sozluk, "sozluk", 2, 6).forEach((s, i) => { metin(s?.terim, `sozluk[${i}].terim`); metin(s?.aciklama, `sozluk[${i}].aciklama`, 30); });
 
+  // Düzeltmeler: eski sayılar sessizce değiştirilmez; yanlış, sonraki sayıda (ya da aynı gün bu sayıda) açıkça düzeltilir.
+  if (d.duzeltmeler != null) dizi(d.duzeltmeler, "duzeltmeler", 0, 5).forEach((x, i) => {
+    metin(x?.metin, `duzeltmeler[${i}].metin`, 25);
+    if (!TARIH.test(x?.tarih || "") || (typeof d.tarih === "string" && x.tarih > d.tarih)) hata(`duzeltmeler[${i}].tarih: YYYY-AA-GG olmalı ve sayının tarihinden sonra olamaz`);
+  });
   dizi(d.teyitNotlari, "teyitNotlari", 0, 15).forEach((n, i) => metin(n, `teyitNotlari[${i}]`, 10));
 
   const urller = new Set();

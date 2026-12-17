@@ -27,7 +27,7 @@ $("#buyut").onclick = () => { olcek = OLCEK[Math.min(OLCEK.length - 1, OLCEK.ind
 olcekUygula();
 
 /* Sections */
-const BOLUMLER = [["s-two", "In two minutes"], ["s-front", "Front page"], ["s-markets", "Markets"], ["s-tech", "AI & Tech"], ["s-cartoon", "Cartoon"], ["s-outlook", "Price outlook"], ["s-file", "The File"], ["s-world", "The World"], ["s-lesson", "Daily Lesson"], ["s-desk", "The Desk"], ["s-next", "What next"], ["s-cal", "Calendar"], ["s-gloss", "Glossary"], ["s-src", "Sources"]];
+const BOLUMLER = [["s-two", "In two minutes"], ["s-front", "Front page"], ["s-markets", "Markets"], ["s-tech", "AI & Tech"], ["s-cartoon", "Cartoon"], ["s-outlook", "Price outlook"], ["s-file", "The File"], ["s-world", "The World"], ["s-lesson", "Daily Lesson"], ["s-desk", "The Desk"], ["s-src", "Sources"]];
 const sayfa = (id, baslik, alt) => { const s = el("section", { class: "page", id }); s.append(el("div", { class: "ph" }, el("h2", { text: baslik }), alt ? el("span", { text: alt }) : null)); return s; };
 
 /* Advertisements: reklam.json, closed until the owner opens it. Own files only, no third-party code. */
@@ -74,7 +74,8 @@ function render(d) {
 
   // Two-minute briefing
   const s0 = el("section", { class: "page two", id: "s-two" });
-  s0.append(el("h2", { text: "Everything you need, in two minutes" }), el("p", { class: "open", text: str(d.gununOzeti) }),
+  const fx = arr(d.duzeltmeler);
+  s0.append(el("h2", { text: "Everything you need, in two minutes" }), fx.length ? el("div", { class: "fixes", role: "note" }, el("h3", { text: fx.length > 1 ? "Corrections" : "Correction" }), fx.map((x) => el("p", { text: str(x.metin) }))) : null, el("p", { class: "open", text: str(d.gununOzeti) }),
     el("ul", null, arr(d.ikiDakika).map((x) => el("li", null, el("a", { href: "#s-" + x.git, title: "Read more: " + BOLUM_ADI[x.git], text: str(x.konu) }), str(x.metin)))));
   P.append(s0);
 
@@ -172,7 +173,7 @@ function render(d) {
 
   // Sources
   const s8 = sayfa("s-src", "Sources and checks", "Every figure in this issue, and where it came from");
-  s8.append(el("ol", { class: "srcs" }, arr(d.kaynaklar).map((k) => el("li", null, link(k.url, str(k.baslik))))));
+  s8.append(el("details", { class: "srcs-k" }, el("summary", { text: `Show all ${arr(d.kaynaklar).length} sources` }), el("ol", { class: "srcs" }, arr(d.kaynaklar).map((k) => el("li", null, link(k.url, str(k.baslik)))))));
   if (arr(d.teyitNotlari).length) s8.append(el("h3", { class: "kicker", style: "margin-top:24px", text: "What we could not confirm" }), el("ul", { class: "notes" }, arr(d.teyitNotlari).map((n) => el("li", { text: str(n) }))));
   P.append(s8);
 
@@ -218,8 +219,18 @@ addEventListener("online", durumYaz); addEventListener("offline", durumYaz);
 })();
 
 /* Share */
-$("#paylas").onclick = async () => { try { await navigator.share({ title: "Mr. Wealth Daily", url: location.origin + location.pathname }); } catch { $("#kopyala").click(); } };
-$("#kopyala").onclick = async (e) => { try { await navigator.clipboard.writeText(location.origin + location.pathname); e.target.textContent = "Link copied"; setTimeout(() => (e.target.textContent = "Copy link"), 2000); } catch {} };
+// The link opens today's issue page, whose preview shows the day's headline.
+const paylasimAdresi = () => location.origin + location.pathname + (current ? `sayi/${current.tarih}/` : "");
+$("#paylas").onclick = async () => { try { await navigator.share({ title: current?.manset?.baslik ? `${current.manset.baslik} | Mr. Wealth Daily` : "Mr. Wealth Daily", url: paylasimAdresi() }); } catch { $("#kopyala").click(); } };
+$("#kopyala").onclick = async (e) => { try { await navigator.clipboard.writeText(paylasimAdresi()); e.target.textContent = "Link copied"; setTimeout(() => (e.target.textContent = "Copy link"), 2000); } catch {} };
+
+/* Install: browsers that support it show a button; iPhone gets a one-line hint. Nothing shows once installed. */
+const kurulu = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+let kurIstek = null;
+addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); kurIstek = e; if (!kurulu) $("#kur").hidden = false; });
+$("#kur").onclick = async () => { if (!kurIstek) return; kurIstek.prompt(); await kurIstek.userChoice.catch(() => {}); kurIstek = null; $("#kur").hidden = true; };
+addEventListener("appinstalled", () => { $("#kur").hidden = true; });
+if (!kurulu && /iPhone|iPad|iPod/.test(navigator.userAgent)) $("#kur-ios").hidden = false;
 
 /* New version: surum.json is written at every publish. An open page looks again when the reader returns, and every 15 minutes. */
 let surum = null;

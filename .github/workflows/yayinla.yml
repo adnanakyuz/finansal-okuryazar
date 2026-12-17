@@ -67,6 +67,9 @@ jobs:
       url: ${{ steps.dagit.outputs.page_url || steps.dagit2.outputs.page_url }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
       - name: Yalnızca okura gidecek dosyaları topla
         run: |
           mkdir _site
@@ -75,6 +78,7 @@ jobs:
           mkdir -p _site/veri && cp veri/gecmis.json _site/veri/ 2>/dev/null || true
           if [ -d reklam ]; then cp -r reklam _site/; fi
           echo "{\"surum\":\"$(TZ=America/New_York date +%Y.%m.%d)-${{ github.run_number }}\"}" > _site/surum.json
+          node scripts/sayfalar.mjs _site
           touch _site/.nojekyll
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
