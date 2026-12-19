@@ -1,5 +1,5 @@
 {
-  "olusturma": "2026-12-19T10:02:49.457Z",
+  "olusturma": "2026-12-19T10:16:41.916Z",
   "not": "Automatic. 'degisim' is against the previous business day where 'oncekiGun' is given, otherwise against the previous run or 24 hours; see 'degisimTuru'.",
   "kalemler": {
     "us2y": {
@@ -37,114 +37,35 @@
     },
     "btc": {
       "ad": "Bitcoin",
-      "deger": 47005,
+      "deger": 46970,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/en/coins/bitcoin",
-      "zaman": "2026-12-19T10:02:49.457Z",
-      "degisim": 6.12,
+      "zaman": "2026-12-19T10:16:41.916Z",
+      "degisim": 6.16,
       "degisimTuru": "% over 24 hours",
       "ikinciKaynak": {
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/bitcoin",
-        "deger": 46976.55,
-        "farkYuzde": -0.06
+        "deger": 46970.64,
+        "farkYuzde": 0
       }
     },
     "eth": {
       "ad": "Ethereum",
-      "deger": 1565.86,
+      "deger": 1565.66,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/en/coins/ethereum",
-      "zaman": "2026-12-19T10:02:49.457Z",
-      "degisim": 9.95,
+      "zaman": "2026-12-19T10:16:41.916Z",
+      "degisim": 9.93,
       "degisimTuru": "% over 24 hours",
       "ikinciKaynak": {
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/ethereum",
-        "deger": 1564.78,
-        "farkYuzde": -0.07
+        "deger": 1565.34,
+        "farkYuzde": -0.02
       }
-    },
-    "fed_faiz": {
-      "ad": "Effective federal funds rate",
-      "deger": 4.14,
-      "birim": "%",
-      "kaynak": "Federal Reserve Bank of New York",
-      "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
-      "gun": "2026-12-17",
-      "hedefAralik": "4.00–4.25%"
-    },
-    "us_enflasyon": {
-      "ad": "US inflation, 12 months (CPI)",
-      "deger": 3.7,
-      "birim": "%",
-      "kaynak": "US Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/cpi/",
-      "donem": "November 2026"
-    },
-    "us_issizlik": {
-      "ad": "US unemployment rate",
-      "deger": 4,
-      "birim": "%",
-      "kaynak": "US Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/cps/",
-      "donem": "November 2026"
-    },
-    "gold": {
-      "ad": "Gold, per ounce",
-      "deger": 3657.75,
-      "birim": "$",
-      "kaynak": "gold-api.com",
-      "url": "https://gold-api.com",
-      "zaman": "2026-12-19T10:02:41Z",
-      "degisim": 0.27,
-      "degisimTuru": "% over about 24 hours",
-      "izler": [
-        {
-          "zaman": "2026-12-18T10:46:09Z",
-          "deger": 3648
-        },
-        {
-          "zaman": "2026-12-18T15:52:09Z",
-          "deger": 3632.040039
-        },
-        {
-          "zaman": "2026-12-19T10:02:41Z",
-          "deger": 3657.75
-        }
-      ],
-      "ikinciKaynak": {
-        "ad": "CoinGecko (PAX Gold, one token per ounce)",
-        "url": "https://www.coingecko.com/en/coins/pax-gold",
-        "deger": 3633.56,
-        "farkYuzde": -0.66
-      }
-    },
-    "silver": {
-      "ad": "Silver, per ounce",
-      "deger": 42.9065,
-      "birim": "$",
-      "kaynak": "gold-api.com",
-      "url": "https://gold-api.com",
-      "zaman": "2026-12-19T10:02:40Z",
-      "degisim": 0.84,
-      "degisimTuru": "% over about 24 hours",
-      "izler": [
-        {
-          "zaman": "2026-12-18T10:46:08Z",
-          "deger": 42.548
-        },
-        {
-          "zaman": "2026-12-18T15:52:08Z",
-          "deger": 42.306499
-        },
-        {
-          "zaman": "2026-12-19T10:02:40Z",
-          "deger": 42.906502
-        }
-      ]
     },
     "eurusd": {
       "ad": "Euro in dollars",
@@ -211,6 +132,93 @@
       "oncekiGun": "2026-12-17",
       "degisim": -0.03,
       "degisimTuru": "% vs previous business day"
+    },
+    "fed_faiz": {
+      "ad": "Effective federal funds rate",
+      "deger": 4.14,
+      "birim": "%",
+      "kaynak": "Federal Reserve Bank of New York",
+      "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+      "gun": "2026-12-17",
+      "hedefAralik": "4.00–4.25%"
+    },
+    "silver": {
+      "ad": "Silver, per ounce",
+      "deger": 42.9065,
+      "birim": "$",
+      "kaynak": "gold-api.com",
+      "url": "https://gold-api.com",
+      "zaman": "2026-12-19T10:16:40Z",
+      "degisim": 0.84,
+      "degisimTuru": "% over about 24 hours",
+      "izler": [
+        {
+          "zaman": "2026-12-18T10:46:08Z",
+          "deger": 42.548
+        },
+        {
+          "zaman": "2026-12-18T15:52:08Z",
+          "deger": 42.306499
+        },
+        {
+          "zaman": "2026-12-19T10:02:40Z",
+          "deger": 42.906502
+        },
+        {
+          "zaman": "2026-12-19T10:16:40Z",
+          "deger": 42.906502
+        }
+      ]
+    },
+    "gold": {
+      "ad": "Gold, per ounce",
+      "deger": 3657.75,
+      "birim": "$",
+      "kaynak": "gold-api.com",
+      "url": "https://gold-api.com",
+      "zaman": "2026-12-19T10:16:41Z",
+      "degisim": 0.27,
+      "degisimTuru": "% over about 24 hours",
+      "izler": [
+        {
+          "zaman": "2026-12-18T10:46:09Z",
+          "deger": 3648
+        },
+        {
+          "zaman": "2026-12-18T15:52:09Z",
+          "deger": 3632.040039
+        },
+        {
+          "zaman": "2026-12-19T10:02:41Z",
+          "deger": 3657.75
+        },
+        {
+          "zaman": "2026-12-19T10:16:41Z",
+          "deger": 3657.75
+        }
+      ],
+      "ikinciKaynak": {
+        "ad": "CoinGecko (PAX Gold, one token per ounce)",
+        "url": "https://www.coingecko.com/en/coins/pax-gold",
+        "deger": 3633.58,
+        "farkYuzde": -0.66
+      }
+    },
+    "us_enflasyon": {
+      "ad": "US inflation, 12 months (CPI)",
+      "deger": 3.7,
+      "birim": "%",
+      "kaynak": "US Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/cpi/",
+      "donem": "November 2026"
+    },
+    "us_issizlik": {
+      "ad": "US unemployment rate",
+      "deger": 4,
+      "birim": "%",
+      "kaynak": "US Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/cps/",
+      "donem": "November 2026"
     },
     "ecb_faiz": {
       "ad": "ECB deposit facility rate",

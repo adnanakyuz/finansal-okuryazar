@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-19T10:02:51.776Z",
+ "olusturma": "2026-12-19T10:16:44.501Z",
  "not": "News from the last 72 hours, collected from free public feeds.",
  "haberler": [
   {
@@ -17,6 +17,14 @@
    "ozet": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
    "tarih": "2026-12-19T09:46:52.000Z"
+  },
+  {
+   "kaynak": "Economic Times India",
+   "bolge": "Asia",
+   "baslik": "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
+   "ozet": "Ashishkumar Chauhan told a Mumbai forum that India’s progress relies on turning savings into productive investment. He highlighted the importance of building capital and committing funds for the long term, noting that roads, hospitals, factories and digital networks embody generations of investment. Savings from income not spent can fuel this process, while the securities market, valued at about Rs 510 lakh crore, gives businesses another way to raise funds.",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms",
+   "tarih": "2026-12-19T09:42:07.000Z"
   },
   {
    "kaynak": "Economic Times India",
@@ -57,14 +65,6 @@
    "ozet": "Marcellus Mutual Fund has filed its draft papers with SEBI for its first offering, a flexi cap fund. Managed by Krishnan V R, the scheme will use a rule-based stock selection strategy, forensic screening and invest across market capitalisations.",
    "url": "https://economictimes.indiatimes.com/mf/mf-news/saurabh-mukherjea-led-marcellus-mutual-fund-files-draft-document-with-sebi-for-its-first-fund-a-flexi-cap-fund/articleshow/136872732.cms",
    "tarih": "2026-12-19T09:12:42.000Z"
-  },
-  {
-   "kaynak": "Economic Times India",
-   "bolge": "Asia",
-   "baslik": "Wall Street’s value trade faces shakeup in best year since 2000",
-   "ozet": "Value investing is witnessing its strongest year since 2000, prompting S&P Dow Jones Indices and FTSE Russell to reassess stock classification methods. Proposed changes could reshape technology exposure, index composition and investment strategies amid the artificial intelligence boom and evolving corporate valuations.",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms",
-   "tarih": "2026-12-19T09:00:05.000Z"
   },
   {
    "kaynak": "Al Jazeera",
@@ -2539,20 +2539,20 @@
    "tarih": "2026-12-17T03:28:01.000Z"
   },
   {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "Nigeria: Nigeria - AfDB Approves U.S.$400 Million to Expand Reliable Electricity Access to 7.5 Million Additional Nigerians",
+   "ozet": "[African Development Bank (AfDB)] On 15 December 2026 in Abidjan, the Board of Directors of the African Development Bank Group approved a US$400 million loan to expand reliable electricity access to about 7.5 million Nigerians, under the first phase of the Desert to Power programme in Nigeria. The financing will boost economic activity and strengthen essential services in underserved communities.",
+   "url": "https://allafrica.com/stories/202612170023.html",
+   "tarih": "2026-12-17T02:30:09.000Z"
+  },
+  {
    "kaynak": "BBC Technology",
    "bolge": "Global",
    "baslik": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
    "ozet": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-17T02:23:09.000Z"
-  },
-  {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Africa: Visa-Free Travel for Africans Reaches Historic High in Africa Says 2026 Visa Openness Index",
-   "ozet": "[African Development Bank (AfDB)] For the first time in more than a decade of tracking visa openness, Africans can travel without a visa for nearly one-third of all intra-African travel scenarios, according to the 2026 Visa Openness Index.",
-   "url": "https://allafrica.com/stories/202612170010.html",
-   "tarih": "2026-12-17T02:21:23.000Z"
   },
   {
    "kaynak": "AllAfrica Business",
